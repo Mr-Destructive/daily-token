@@ -1,6 +1,6 @@
 # The Daily Token
 
-Edition: 2026-12-10
+Edition: 2026-12-11
 
 ## Editor's Note
 A quiet day in AI.
