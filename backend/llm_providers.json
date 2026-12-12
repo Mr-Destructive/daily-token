@@ -1,0 +1,24 @@
+{
+  "_comment": "One row per OpenAI-compatible provider. A row is used only when its key_env is set. To add a provider, add a row. catalog: how to read models_url ('openai' = {data:[{id}]}, 'openrouter' = free models only, 'github' = GitHub Models catalog). prefer: regexes, earlier = tried first. static_models: used if the catalog cannot be read.",
+  "providers": [
+    {"name": "github", "base_url": "https://models.github.ai/inference", "key_env": "GITHUB_TOKEN",
+     "models_url": "https://models.github.ai/catalog/models", "catalog": "github",
+     "headers": {"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
+     "prefer": ["gpt-4\\.1-mini", "gpt-4o-mini", "llama-3\\.3-70b", "mistral-(small|medium)", "gpt-4\\.1$", "gpt-4o$"],
+     "static_models": ["openai/gpt-4.1-mini", "openai/gpt-4o-mini"], "batch": 6},
+    {"name": "groq", "base_url": "https://api.groq.com/openai/v1", "key_env": "GROQ_API_KEY", "catalog": "openai",
+     "prefer": ["llama-3\\.3-70b", "llama-4", "qwen", "gpt-oss-120b", "gpt-oss"], "static_models": ["llama-3.3-70b-versatile"], "batch": 5},
+    {"name": "cerebras", "base_url": "https://api.cerebras.ai/v1", "key_env": "CEREBRAS_API_KEY", "catalog": "openai",
+     "prefer": ["llama-3\\.3-70b", "qwen", "gpt-oss", "llama"], "static_models": ["llama-3.3-70b"], "batch": 5},
+    {"name": "gemini", "base_url": "https://generativelanguage.googleapis.com/v1beta/openai", "key_env": "GEMINI_API_KEY", "catalog": "openai",
+     "strip_prefix": "models/", "prefer": ["gemini-[\\d.]+-flash$", "gemini-[\\d.]+-flash-lite$", "flash"], "static_models": ["gemini-2.5-flash"], "batch": 6},
+    {"name": "mistral", "base_url": "https://api.mistral.ai/v1", "key_env": "MISTRAL_API_KEY", "catalog": "openai",
+     "prefer": ["mistral-small-latest", "mistral-medium-latest", "open-mistral-nemo"], "static_models": ["mistral-small-latest"], "batch": 5},
+    {"name": "openrouter", "base_url": "https://openrouter.ai/api/v1", "key_env": "OPENROUTER_API_KEY", "model_env": "OPENROUTER_MODEL",
+     "catalog": "openrouter", "prefer": ["llama-3\\.3-70b-instruct", "deepseek-(chat|v3)", "qwen3?-.*(instruct|\\d+b)", "gemma-\\d+-\\d+b", "mistral-(small|medium)", "gpt-oss"], "static_models": [], "batch": 5},
+    {"name": "huggingface", "base_url": "https://router.huggingface.co/v1", "key_env": "HF_TOKEN", "model_env": "HF_MODEL", "catalog": "openai",
+     "prefer": ["Llama-3\\.3-70B-Instruct", "Qwen3?-.*Instruct", "DeepSeek-V3", "gemma"], "static_models": ["meta-llama/Llama-3.3-70B-Instruct"], "batch": 5},
+    {"name": "custom", "base_url_env": "LLM_BASE_URL", "key_env": "LLM_API_KEY", "model_env": "LLM_MODEL", "catalog": "openai",
+     "prefer": [], "static_models": [], "batch": 5}
+  ]
+}
