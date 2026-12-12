@@ -43,7 +43,7 @@ def main_cli(argv=None) -> int:
     p.add_argument("--force", action="store_true", help="also rebuild editions that have stories")
     p.add_argument("--no-ai", action="store_true")
     p.add_argument("--min-stories", type=int, default=8)
-    p.add_argument("--min-sources", type=int, default=2, help="old dates have few RSS items left; 2 is realistic")
+    p.add_argument("--min-sources", type=int, default=1, help="RSS feeds only keep recent posts, so old dates are mostly Hacker News")
     p.add_argument("--site-dir", default=str(main.REPO / "docs"))
     p.add_argument("--state-dir", default=str(main.REPO / "output"))
     args = p.parse_args(argv)
