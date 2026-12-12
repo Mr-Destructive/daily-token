@@ -312,6 +312,13 @@ def slop_problems(text: str) -> list[str]:
     lower = (text or "").lower()
     if "—" in text or " – " in text:
         problems.append("em dash")
+    for sentence in split_sentences(text or "") or [text or ""]:
+        if _JUNK_SENTENCE.search(sentence):
+            problems.append("boilerplate or profanity")
+            break
+        if _shouting(sentence):
+            problems.append("shouting")
+            break
     for phrase in BANNED_PHRASES:
         if re.search(r"(?<![a-z])" + re.escape(phrase) + r"(?![a-z])", lower):
             problems.append(f"banned phrase: {phrase}")

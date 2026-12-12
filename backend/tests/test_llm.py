@@ -224,6 +224,8 @@ class ValidationTests(unittest.TestCase):
             "empty": {"headline": "", "summary": ""},
             "fragment": {"headline": "Acme releases Model1 today", "summary": "Acme released Model1, an open-weight model with a context window of"},
             "not a dict": "garbage",
+            "shouting": {"headline": "Acme releases Model1 today", "summary": "ACME RELEASED MODEL1, AN OPEN-WEIGHT MODEL ON HUGGING FACE!"},
+            "profanity": {"headline": "Acme releases Model1 today", "summary": "Acme released the damn fucking Model1 on Hugging Face."},
         }
         for name, out in cases.items():
             ok, why = llm.validate(s, out)
