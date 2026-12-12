@@ -59,3 +59,6 @@ DEPLOYMENT_SUMMARY.txt
 GITHUB_SETUP.txt
 GITHUB_PAGES_CONFIG.txt
 ARCHITECTURE.txt
+
+# Per-run scratch written by backend/main.py (health.json and llm_health.json are committed)
+output/raw_news.json
