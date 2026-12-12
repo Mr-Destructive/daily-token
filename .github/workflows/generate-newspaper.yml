@@ -2,82 +2,90 @@ name: Generate Daily AI Newspaper
 
 on:
   schedule:
-    # Run every day at 8 AM IST (2:30 AM UTC)
-    - cron: '30 2 * * *'
+    # Two attempts a day. GitHub often starts scheduled runs hours late or drops
+    # them; the second run is a no-op if the first already published today's edition.
+    - cron: '17 3 * * *'
+    - cron: '47 14 * * *'
   workflow_dispatch:
+    inputs:
+      date:
+        description: 'Edition date YYYY-MM-DD (blank = today, UTC). Use for backfills.'
+        required: false
+      force:
+        description: 'Rebuild even if the edition exists'
+        type: boolean
+        default: false
+
+concurrency:
+  group: daily-newspaper
+  cancel-in-progress: false
+
+permissions:
+  contents: write   # commit the edition (GitHub Pages deploys from main:/docs on push)
+  models: read      # GitHub Models: free AI writing with GITHUB_TOKEN, no extra secret
 
 jobs:
   generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    permissions:
-      contents: write
-      pages: write
-      id-token: write
-    env:
-      HF_TOKEN: ${{ secrets.HF_TOKEN }}
-      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-      OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL }}
-
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
         with:
-          fetch-depth: 0
+          python-version: '3.12'
+          cache: pip
 
-      - name: Set up Python
-        uses: actions/setup-python@v4
-        with:
-          python-version: '3.11'
-          cache: 'pip'
+      - name: Install pinned dependencies
+        run: pip install -r requirements.txt
 
-      - name: Install dependencies
+      - name: Unit tests (no network)
+        run: python -m unittest discover -s backend/tests
+
+      - name: Build edition
+        id: build
+        env:
+          # AI providers are optional; any that have a secret set are discovered and used.
+          GITHUB_TOKEN: ${{ github.token }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: ${{ secrets.OPENROUTER_MODEL }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          INPUT_DATE: ${{ inputs.date }}
+          INPUT_FORCE: ${{ inputs.force }}
         run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
-
-      - name: Create backend .env from secrets (safe, no values echoed)
-        run: |
-          mkdir -p backend
-          # Use printf to avoid introducing leading spaces
-          printf "OPENROUTER_API_KEY=%s\n" "${{ secrets.OPENROUTER_API_KEY }}" > backend/.env
-          printf "OPENROUTER_MODEL=%s\n" "${{ secrets.OPENROUTER_MODEL }}" >> backend/.env
-          printf "HF_TOKEN=%s\n" "${{ secrets.HF_TOKEN }}" >> backend/.env
-          chmod 600 backend/.env
-
-      - name: Verify secrets are present (no values printed)
-        run: |
-          python - <<'PY'
-          import os, sys
-          needed = ["HF_TOKEN","OPENROUTER_API_KEY","OPENROUTER_MODEL"]
-          missing = [k for k in needed if not os.environ.get(k)]
-          if missing:
-              print("Missing secrets:", ", ".join(missing))
-              sys.exit(1)
-          print("All required secrets are present")
-          PY
-
-      - name: Generate newspaper
-        run: |
-          cd backend
-          python main.py
-        continue-on-error: true
-
-      - name: Copy to docs folder for GitHub Pages
-        run: |
-          mkdir -p docs
-          cp -r output/current/* docs/ || true
-          if [ -d "output/images" ]; then
-            cp -r output/images docs/
+          args=()
+          if [ -n "$INPUT_DATE" ]; then
+            [[ "$INPUT_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] || { echo "bad date: $INPUT_DATE"; exit 1; }
+            args+=(--date "$INPUT_DATE")
           fi
-          if [ -d "output/archive" ]; then
-            cp -r output/archive docs/
-          fi
-          cp -f docs/newspaper.html docs/index.html || true
+          if [ "$INPUT_FORCE" = "true" ]; then args+=(--force); fi
+          python backend/main.py "${args[@]}"
 
-      - name: Commit and push
+      - name: Check every internal link
+        run: python backend/check_links.py docs
+
+      # Runs even when the build failed its sanity gate, so the run log reaches the repo
+      # (and the repo stays active, which keeps the schedule enabled). The site itself is
+      # only committed when the build and the link check succeeded.
+      - name: Commit
+        if: ${{ !cancelled() }}
+        env:
+          OUTCOME: ${{ job.status }}
         run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add -A output/ docs/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Daily newspaper: $(date +'%Y-%m-%d')" && git push)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$OUTCOME" = "success" ]; then
+            git add docs output/health.json output/llm_health.json
+            msg="Daily newspaper: $(date -u +%Y-%m-%d)"
+          else
+            git add output/health.json output/llm_health.json 2>/dev/null || true
+            msg="Run log: edition NOT published $(date -u +%Y-%m-%d)"
+          fi
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "$msg"
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
