@@ -1,0 +1,321 @@
+{
+ "format": 2,
+ "date": "2026-11-01",
+ "generated_at": "2026-12-12T13:36:43+00:00",
+ "brief": "18 stories from 1 sources.",
+ "stories": [
+  {
+   "headline": "Anthropic blocks users for anything touching training larger models",
+   "kicker": "",
+   "summary": "Shame on @DarioAmodei / Anthropic. I never distilled Claude, rollouts came from a strong open-source model; Claude just helped submit jobs and run analysis.",
+   "url": "https://twitter.com/jiahaoshao1/status/2116475922190922088",
+   "source_title": "Anthropic blocks users for anything touching training larger models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50319358",
+   "hn_points": 497,
+   "hn_comments": 273,
+   "published": "2026-10-31T19:39:19+00:00",
+   "score": 6.592,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing",
+   "kicker": "",
+   "summary": "Two lawyers hid a white-on-white instruction inside a court filing telling the AI to go easy on their case. The court's AI caught it. The fine was $16,000.",
+   "url": "https://jetstream.security/insights/brazilian-court-sanctions-prompt-injection-filing/",
+   "source_title": "Brazilian Court Sanctions Lawyers for Prompt Injection in Court Filing",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50322173",
+   "hn_points": 348,
+   "hn_comments": 220,
+   "published": "2026-11-01T02:19:53+00:00",
+   "score": 6.487,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "ChatGPT and Codex usage limits merging",
+   "kicker": "",
+   "summary": "Learn how ChatGPT and Codex share a usage allowance on Plus, Pro, and Business plans, and what to do if you reach your limit.",
+   "url": "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+   "source_title": "ChatGPT and Codex usage limits merging",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50320588",
+   "hn_points": 236,
+   "hn_comments": 175,
+   "published": "2026-10-31T21:49:07+00:00",
+   "score": 6.128,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Malware uses LLMs to rank victims by how much they're worth",
+   "kicker": "",
+   "summary": "The self-deleting VOLTA infostealer steals credentials, sessions, and cryptocurrency wallets. Then, it uses LLMs to profile victims and rank their most valuable assets.",
+   "url": "https://blog.talosintelligence.com/appraisal-by-ai-model-driven-victim-prioritization-in-the-volta-infostealer/",
+   "source_title": "Malware uses LLMs to rank victims by how much they're worth",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50316531",
+   "hn_points": 264,
+   "hn_comments": 136,
+   "published": "2026-10-31T14:29:03+00:00",
+   "score": 6.01,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The AI cost of JavaScript frameworks",
+   "kicker": "",
+   "summary": "",
+   "url": "https://nolanlawson.com/2026/10/28/the-ai-cost-of-javascript-frameworks/",
+   "source_title": "The AI cost of JavaScript frameworks",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50323088",
+   "hn_points": 479,
+   "hn_comments": 403,
+   "published": "2026-11-01T06:06:19+00:00",
+   "score": 6.836,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic takes steps to block Claude from reverse-engineering video games",
+   "kicker": "",
+   "summary": "The restrictions are so broad that they're even hurting legitimate game developers and preventing basic troubleshooting tasks.",
+   "url": "https://mashable.com/tech/anthropic-takes-steps-to-block-video-game-cloning-and-reverse-engineering",
+   "source_title": "Anthropic takes steps to block Claude from reverse-engineering video games",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50320255",
+   "hn_points": 196,
+   "hn_comments": 124,
+   "published": "2026-10-31T13:25:00+00:00",
+   "score": 5.796,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI text watermarking and quality loss",
+   "kicker": "",
+   "summary": "After the EU AI Act’s transparency guidelines went into effect, and following the announcement that most major AI labs will soon be watermarking their text output to comply, there has been some debate about how much of an impact this is going to have, if any, on the quality of the text produced by AI models.",
+   "url": "https://blog.keyvan.net/p/ai-text-watermarking-and-quality",
+   "source_title": "AI text watermarking and quality loss",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50320599",
+   "hn_points": 77,
+   "hn_comments": 16,
+   "published": "2026-10-31T21:50:13+00:00",
+   "score": 5.148,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "A language model that lives in a boot sector",
+   "kicker": "Show HN",
+   "summary": "All the ideas came from the boot sector demo scene where people had been writing chess and BASIC games in 512 bytes, even a C compiler. I wondered what one can do using a neural network instead of a program and generating boot logs for non-existent hardware was something fun to try.",
+   "url": "https://github.com/kerlenton/bootgpt",
+   "source_title": "Show HN: A language model that lives in a boot sector",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50315782",
+   "hn_points": 109,
+   "hn_comments": 6,
+   "published": "2026-10-31T12:58:29+00:00",
+   "score": 5.057,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI startup hacks Anthropic, gains access to employee details, internal messages",
+   "kicker": "",
+   "summary": "An AI startup hacked Anthropic within 12 hours and accessed employee details and internal messages. The breach exposed both personnel information and private company communications.",
+   "url": "https://www.indiatoday.in/technology/news/story/ai-startup-hacks-anthropic-in-12-hours-gains-access-to-employee-details-and-internal-messages-3025452-2026-10-26",
+   "source_title": "AI startup hacks Anthropic, gains access to employee details, internal messages",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50315990",
+   "hn_points": 75,
+   "hn_comments": 18,
+   "published": "2026-10-31T13:25:10+00:00",
+   "score": 4.971,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Hermantown approves controversial Google Data Center during late night meeting",
+   "kicker": "",
+   "summary": "The Hermantown City Council unanimously approved six key measures Friday night allowing a Google data center to move forward in a rural area just outside Duluth. The proposal still faces three outstanding lawsuits.",
+   "url": "https://www.mprnews.org/story/2026/10/31/hermantown-approves-controversial-google-data-center-during-late-night-meeting",
+   "source_title": "Hermantown approves controversial Google Data Center during late night meeting",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50322155",
+   "hn_points": 40,
+   "hn_comments": 39,
+   "published": "2026-11-01T02:15:59+00:00",
+   "score": 4.961,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Why Anthropic's filing crushed tech stocks",
+   "kicker": "",
+   "summary": "The trillion dollar Anthropic IPO will enrich Google and Amazon, who are ostensibly competitors. How does that make sense? It doesn’t, unless Anthropic is four flailing monopolies in a trench coat.",
+   "url": "https://www.thebignewsletter.com/p/why-anthropics-filing-crushed-tech",
+   "source_title": "Why Anthropic's filing crushed tech stocks",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50315574",
+   "hn_points": 55,
+   "hn_comments": 79,
+   "published": "2026-10-31T12:32:10+00:00",
+   "score": 4.955,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "GPT-5.6 Sol can beat Factorio on peaceful mode",
+   "kicker": "",
+   "summary": "",
+   "url": "https://ryanmadden.net/gpt-56-beats-factorio/",
+   "source_title": "GPT-5.6 Sol can beat Factorio on peaceful mode",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50318871",
+   "hn_points": 178,
+   "hn_comments": 190,
+   "published": "2026-10-31T18:50:34+00:00",
+   "score": 5.906,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Sam Altman says DRAM capacity should go to data centers, not personal computers",
+   "kicker": "",
+   "summary": "OpenAI CEO Sam Altman said in a podcast interview that \"it's quite terrible\" for people to have RAM in their own PCs when it could go into AI data centers.",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/openai-ceo-says-its-quite-terrible-for-your-pc-to-have-ram-sam-altman-says-data-centers-offer-better-utilization",
+   "source_title": "Sam Altman says DRAM capacity should go to data centers, not personal computers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50324267",
+   "hn_points": 66,
+   "hn_comments": 81,
+   "published": "2026-10-30T16:34:48+00:00",
+   "score": 4.651,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "The Impact of Generative AI on Critical Thinking: Self-Reported (2025)",
+   "kicker": "",
+   "summary": "",
+   "url": "https://dl.acm.org/doi/full/10.1145/3706598.3713778",
+   "source_title": "The Impact of Generative AI on Critical Thinking: Self-Reported (2025)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50318401",
+   "hn_points": 82,
+   "hn_comments": 56,
+   "published": "2026-10-31T18:02:29+00:00",
+   "score": 5.264,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenIDEA: The IDE you know, rebuilt in Rust",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/l0ng-ai/openidea",
+   "source_title": "OpenIDEA: The IDE you know, rebuilt in Rust",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50323848",
+   "hn_points": 41,
+   "hn_comments": 58,
+   "published": "2026-11-01T09:15:26+00:00",
+   "score": 5.104,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How AI may drive union-resistant tech workers to the bargaining table",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/technology/2026/jul/21/ai-tech-workers-unionize",
+   "source_title": "How AI may drive union-resistant tech workers to the bargaining table",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50321734",
+   "hn_points": 31,
+   "hn_comments": 6,
+   "published": "2026-11-01T00:49:23+00:00",
+   "score": 4.553,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Computer Science Programs Lose Students as AI Replaces Jobs",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-10-29/computer-science-degree-programs-lose-students-as-ai-takes-jobs",
+   "source_title": "Computer Science Programs Lose Students as AI Replaces Jobs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50321065",
+   "hn_points": 32,
+   "hn_comments": 20,
+   "published": "2026-10-31T22:57:27+00:00",
+   "score": 4.376,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Amazon sends chills through its workforce with mixed message memo about AI use",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theregister.com/ai-and-ml/2026/10/31/amazon-sends-chills-through-its-workforce-with-mixed-message-memo-about-ai-use-corey-quinn/5306804",
+   "source_title": "Amazon sends chills through its workforce with mixed message memo about AI use",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50318063",
+   "hn_points": 24,
+   "hn_comments": 12,
+   "published": "2026-10-31T17:21:16+00:00",
+   "score": 4.328,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 227,
+  "clusters": 30,
+  "enriched": 23,
+  "ai_by_model": {},
+  "rule_based": 18
+ }
+}

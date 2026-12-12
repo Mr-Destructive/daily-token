@@ -1,0 +1,207 @@
+{
+ "date": "2026-12-12",
+ "ran_at": "2026-12-12T13:42:11+00:00",
+ "published": true,
+ "gate": "36 stories from 10 sources",
+ "stories": 36,
+ "enriched": 16,
+ "ai": {
+  "by_model": {},
+  "rules": 36,
+  "calls": 0,
+  "candidates": null
+ },
+ "feeds": [
+  {
+   "source": "openai",
+   "url": "https://openai.com/news/rss.xml",
+   "status": "ok",
+   "http": 200,
+   "items": 60,
+   "in_window": 6,
+   "error": "",
+   "seconds": 1.4
+  },
+  {
+   "source": "deepmind",
+   "url": "https://deepmind.google/blog/rss.xml",
+   "status": "ok",
+   "http": 200,
+   "items": 60,
+   "in_window": 3,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "source": "google_ai",
+   "url": "https://blog.google/technology/ai/rss/",
+   "status": "ok",
+   "http": 200,
+   "items": 20,
+   "in_window": 4,
+   "error": "",
+   "seconds": 0.9
+  },
+  {
+   "source": "google_research",
+   "url": "https://research.google/blog/rss/",
+   "status": "ok",
+   "http": 200,
+   "items": 60,
+   "in_window": 1,
+   "error": "",
+   "seconds": 1.1
+  },
+  {
+   "source": "huggingface",
+   "url": "https://huggingface.co/blog/feed.xml",
+   "status": "ok",
+   "http": 200,
+   "items": 60,
+   "in_window": 5,
+   "error": "",
+   "seconds": 0.8
+  },
+  {
+   "source": "microsoft_ai",
+   "url": "https://news.microsoft.com/source/topics/ai/feed/",
+   "status": "ok",
+   "http": 200,
+   "items": 10,
+   "in_window": 0,
+   "error": "",
+   "seconds": 0.1
+  },
+  {
+   "source": "nvidia_press",
+   "url": "https://nvidianews.nvidia.com/releases.xml",
+   "status": "ok",
+   "http": 200,
+   "items": 20,
+   "in_window": 0,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "source": "nvidia_developer",
+   "url": "https://developer.nvidia.com/blog/feed",
+   "status": "ok",
+   "http": 200,
+   "items": 60,
+   "in_window": 3,
+   "error": "",
+   "seconds": 1.6
+  },
+  {
+   "source": "aws_ai",
+   "url": "https://aws.amazon.com/blogs/machine-learning/feed/",
+   "status": "ok",
+   "http": 200,
+   "items": 20,
+   "in_window": 9,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "source": "bair",
+   "url": "https://bair.berkeley.edu/blog/feed.xml",
+   "status": "ok",
+   "http": 200,
+   "items": 10,
+   "in_window": 0,
+   "error": "",
+   "seconds": 2.9
+  },
+  {
+   "source": "techcrunch_ai",
+   "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+   "status": "ok",
+   "http": 200,
+   "items": 20,
+   "in_window": 15,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "source": "verge_ai",
+   "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+   "status": "ok",
+   "http": 200,
+   "items": 10,
+   "in_window": 10,
+   "error": "",
+   "seconds": 0.2
+  },
+  {
+   "source": "ars_ai",
+   "url": "https://arstechnica.com/ai/feed/",
+   "status": "ok",
+   "http": 200,
+   "items": 20,
+   "in_window": 2,
+   "error": "",
+   "seconds": 2.0
+  },
+  {
+   "source": "techreview_ai",
+   "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+   "status": "ok",
+   "http": 200,
+   "items": 10,
+   "in_window": 1,
+   "error": "",
+   "seconds": 0.5
+  },
+  {
+   "source": "wired_ai",
+   "url": "https://www.wired.com/feed/tag/ai/latest/rss",
+   "status": "ok",
+   "http": 200,
+   "items": 10,
+   "in_window": 7,
+   "error": "",
+   "seconds": 0.3
+  },
+  {
+   "source": "register_ai",
+   "url": "https://www.theregister.com/software/ai_ml/headlines.atom",
+   "status": "ok",
+   "http": 200,
+   "items": 50,
+   "in_window": 0,
+   "error": "",
+   "seconds": 2.2
+  },
+  {
+   "source": "simonwillison",
+   "url": "https://simonwillison.net/atom/everything/",
+   "status": "ok",
+   "http": 200,
+   "items": 30,
+   "in_window": 7,
+   "error": "",
+   "seconds": 0.4
+  },
+  {
+   "source": "arxiv_ai",
+   "url": "https://rss.arxiv.org/rss/cs.AI",
+   "status": "ok",
+   "http": 200,
+   "items": 60,
+   "in_window": 60,
+   "error": "",
+   "seconds": 1.7
+  },
+  {
+   "source": "hackernews",
+   "url": "hn.algolia.com",
+   "status": "ok",
+   "http": 200,
+   "items": 195,
+   "in_window": 195,
+   "error": "",
+   "seconds": 1.9
+  }
+ ],
+ "seconds": 6.0
+}

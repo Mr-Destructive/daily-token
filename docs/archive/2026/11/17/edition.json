@@ -1,0 +1,424 @@
+{
+ "format": 2,
+ "date": "2026-11-17",
+ "generated_at": "2026-12-12T13:39:04+00:00",
+ "brief": "24 stories from 3 sources.",
+ "stories": [
+  {
+   "headline": "Strengthening the fight against online child sexual abuse with new tools and support",
+   "kicker": "",
+   "summary": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
+   "url": "https://openai.com/index/strengthening-online-child-safety",
+   "source_title": "Strengthening the fight against online child sexual abuse with new tools and support",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50520804",
+   "hn_points": 126,
+   "hn_comments": 323,
+   "published": "2026-11-16T17:00:00+00:00",
+   "score": 9.228,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Windows 11 is collecting data on which coding agents and developer tools you use",
+   "kicker": "",
+   "summary": "Reverse engineering Windows 11's MissionControlAggregator reveals coding-agent and developer-tool usage bits in a diagnostic ETW report.",
+   "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
+   "source_title": "Windows 11 is collecting data on which coding agents and developer tools you use",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50524736",
+   "hn_points": 738,
+   "hn_comments": 626,
+   "published": "2026-11-16T22:58:20+00:00",
+   "score": 6.993,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How the Claude Code team thinks about verification",
+   "kicker": "",
+   "summary": "How end-to-end, property and differential tests let coding agents verify their work with evidence, and what the Claude Code team does to keep its verifiers honest.",
+   "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+   "source_title": "How the Claude Code team thinks about verification",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50529612",
+   "hn_points": 300,
+   "hn_comments": 236,
+   "published": "2026-11-17T10:20:40+00:00",
+   "score": 6.482,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenCode Browse",
+   "kicker": "",
+   "summary": "Browse lets OpenCode and other MCP clients use your real browser. Agents read, click, type, take screenshots, record tabs and hand logins and 2FA back to you.",
+   "url": "https://opencode.ai/product/browse",
+   "source_title": "OpenCode Browse",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50523459",
+   "hn_points": 338,
+   "hn_comments": 223,
+   "published": "2026-11-16T21:20:37+00:00",
+   "score": 6.367,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Running coding agents without handing them my credentials",
+   "kicker": "",
+   "summary": "I built lend to let remote agents use tools on my laptop with my approval. Here's how it fits into my workflow. I use agents heavily these days as part of my toolchain.",
+   "url": "https://blog.antonio.cx/running-agents-with-lend",
+   "source_title": "Running coding agents without handing them my credentials",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50526152",
+   "hn_points": 134,
+   "hn_comments": 121,
+   "published": "2026-11-17T01:18:56+00:00",
+   "score": 5.811,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Mem Is Shutting Down",
+   "kicker": "",
+   "summary": "Mem closes on January 15, 2027. Read the announcement, key dates, what happens to your subscription, and how to move your notes.",
+   "url": "https://get.mem.ai/blog/mem-is-shutting-down",
+   "source_title": "Mem Is Shutting Down",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50526537",
+   "hn_points": 79,
+   "hn_comments": 127,
+   "published": "2026-11-17T02:13:41+00:00",
+   "score": 5.518,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Tech leaders are convinced that Jensen Huang's exit was a plot against him",
+   "kicker": "",
+   "summary": "David Sacks, Tim Sweeney, and other prominent leaders in tech are raising questions about Jensen Huang’s departure as the CEO of Nvidia, theorizing that it was part of a bigger plot against him.",
+   "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
+   "source_title": "Tech leaders are convinced that Jensen Huang's exit was a plot against him",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50527905",
+   "hn_points": 47,
+   "hn_comments": 41,
+   "published": "2026-11-17T05:50:41+00:00",
+   "score": 5.137,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Claude Mythos slashed software work to onboard AMD GPUs to around three days",
+   "kicker": "",
+   "summary": "Anthropic says Claude Mythos Preview brought up prompt processing for one model on AMD Instinct MI355X GPUs in about three days.",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropic-says-claude-mythos-slashed-software-work-to-onboard-amd-gpus-from-up-to-12-months-to-around-three-days-writing-almost-100-percent-of-kernels-autonomously-chips-away-at-nvidias-cuda-moat",
+   "source_title": "Claude Mythos slashed software work to onboard AMD GPUs to around three days",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50526264",
+   "hn_points": 55,
+   "hn_comments": 22,
+   "published": "2026-11-17T01:35:16+00:00",
+   "score": 5.064,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Caltech professor no longer grades homework's because everyone uses AI",
+   "kicker": "",
+   "summary": "I attended an introductory math class at Caltech, an elite STEM university in Pasadena, where the professor no longer grades homework.",
+   "url": "https://www.businessinsider.com/ai-math-class-university-homework-caltech-careers-2026-11",
+   "source_title": "Caltech professor no longer grades homework's because everyone uses AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50523022",
+   "hn_points": 49,
+   "hn_comments": 61,
+   "published": "2026-11-16T20:47:53+00:00",
+   "score": 5.025,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Generative AI Usage in the Games Industry",
+   "kicker": "",
+   "summary": "Generative AI (GenAI) is harming the games industry, its workers and the games they produce. If we do nothing, this harm will grow to impact more companies, more workers, and more games.",
+   "url": "https://www.gameworkers.co.uk/ai-manifesto/",
+   "source_title": "Generative AI Usage in the Games Industry",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50519043",
+   "hn_points": 44,
+   "hn_comments": 99,
+   "published": "2026-11-16T15:59:48+00:00",
+   "score": 4.923,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "First phase of embedded assessments at OpenAI",
+   "kicker": "",
+   "summary": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
+   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/",
+   "source_title": "First phase of embedded assessments at OpenAI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50519153",
+   "hn_points": 60,
+   "hn_comments": 21,
+   "published": "2026-11-16T16:07:20+00:00",
+   "score": 4.913,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "ChatGPT Wallet",
+   "kicker": "",
+   "summary": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections.",
+   "url": "https://openai.com/index/introducing-chatgpt-wallet/",
+   "source_title": "ChatGPT Wallet",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50518501",
+   "hn_points": 46,
+   "hn_comments": 80,
+   "published": "2026-11-16T15:17:56+00:00",
+   "score": 4.907,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "FBI says Artex AI open-source hacking tool used to breach networks",
+   "kicker": "",
+   "summary": "The FBI says that the open source hacking tool was used in cyberattacks targeting a U.S. IT giant and the South Korean financial industry.",
+   "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
+   "source_title": "FBI says Artex AI open-source hacking tool used to breach networks",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50520796",
+   "hn_points": 52,
+   "hn_comments": 15,
+   "published": "2026-11-16T18:12:21+00:00",
+   "score": 4.83,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Coral: Open-source gateway where agents write their own tools",
+   "kicker": "Show HN",
+   "summary": "Hi HN, I'm James, one of the co-founders of Coral. Coral is an open-source, self-hosted gateway that sits between your agents and the systems they work on. Agents call tools by writing short TypeScript programs that they can save as custom tools to reuse.",
+   "url": "https://github.com/withcoral/coral",
+   "source_title": "Show HN: Coral – Open-source gateway where agents write their own tools",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50517803",
+   "hn_points": 52,
+   "hn_comments": 24,
+   "published": "2026-11-16T14:14:51+00:00",
+   "score": 4.805,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Tokendoctor: See what your Claude Code use overpays",
+   "kicker": "",
+   "summary": "Localix Lab plugins: one marketplace for our Claude Code plugins. tokendoctor, awake and localix-loop. Add it once, then install the ones you want.",
+   "url": "https://github.com/localixai/tokendoctor",
+   "source_title": "Tokendoctor – See what your Claude Code use overpays",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50526584",
+   "hn_points": 35,
+   "hn_comments": 18,
+   "published": "2026-11-17T02:19:50+00:00",
+   "score": 4.786,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Fed Is Worried AI Agents Could Trigger a Bank Run",
+   "kicker": "",
+   "summary": "The Fed warns AI agents could trigger rapid bank runs, while billions in AI infrastructure debt are finding their way into life insurance.",
+   "url": "https://gizmodo.com/the-fed-is-worried-ai-agents-could-trigger-a-bank-run-2000840566",
+   "source_title": "The Fed Is Worried AI Agents Could Trigger a Bank Run",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50523346",
+   "hn_points": 27,
+   "hn_comments": 15,
+   "published": "2026-11-16T21:12:02+00:00",
+   "score": 4.504,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Reverse-Engineering Kevin J. Lang's Lost OCaml Code in Apache DataSketches",
+   "kicker": "",
+   "summary": "Another feat from Gemini 4 Carbon Orchestrator + Swarm: reconstructing the magic lookup table generators behind CpcSketch in Apache DataSketches.",
+   "url": "https://www.tisonkun.io/posts/ai-repair-program/",
+   "source_title": "Reverse-Engineering Kevin J. Lang's Lost OCaml Code in Apache DataSketches",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50517657",
+   "hn_points": 47,
+   "hn_comments": 3,
+   "published": "2026-11-16T13:58:56+00:00",
+   "score": 4.501,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Just 400 US Data Centers Use More Electricity Than Michigan",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wired.com/story/data-centers-use-more-electricity-than-michigan/",
+   "source_title": "Just 400 US Data Centers Use More Electricity Than Michigan",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50520697",
+   "hn_points": 95,
+   "hn_comments": 104,
+   "published": "2026-11-16T18:04:55+00:00",
+   "score": 5.433,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Introducing ChatGPT for Sales",
+   "kicker": "",
+   "summary": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
+   "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+   "source_title": "Introducing ChatGPT for Sales",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-17T08:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Strengthening NATO and allied cyber defenses with AI",
+   "kicker": "",
+   "summary": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
+   "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+   "source_title": "Strengthening NATO and allied cyber defenses with AI",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-17T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Astra for Law leads in legal intelligence",
+   "kicker": "",
+   "summary": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
+   "url": "https://openai.com/index/astra-law-6-2",
+   "source_title": "Astra for Law leads in legal intelligence",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-17T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "How Billions in Safe Insurance Money Is Being Bet on A.I. Debt",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/11/16/business/insurance-ai-debt.html",
+   "source_title": "How Billions in Safe Insurance Money Is Being Bet on A.I. Debt",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50520148",
+   "hn_points": 92,
+   "hn_comments": 53,
+   "published": "2026-11-16T17:25:35+00:00",
+   "score": 5.014,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Accelerate Molecular Dynamics Simulations with Accurate, Flexible Primitives Using NVIDIA cuPotential",
+   "kicker": "",
+   "summary": "Molecular dynamics (MD) is an indispensable tool across physics, chemistry, biology, and materials science.",
+   "url": "https://developer.nvidia.com/blog/accelerate-molecular-dynamics-simulations-with-accurate-flexible-primitives-using-nvidia-cupotential/",
+   "source_title": "Accelerate Molecular Dynamics Simulations with Accurate, Flexible Primitives Using NVIDIA cuPotential",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-16T22:30:00+00:00",
+   "score": 2.344,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0",
+   "kicker": "",
+   "summary": "Agentic workloads are demanding more from inference systems.",
+   "url": "https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/",
+   "source_title": "NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-16T16:00:00+00:00",
+   "score": 2.208,
+   "written_by": "rules",
+   "section": "releases"
+  }
+ ],
+ "stats": {
+  "items": 250,
+  "clusters": 34,
+  "enriched": 20,
+  "ai_by_model": {},
+  "rule_based": 24
+ }
+}

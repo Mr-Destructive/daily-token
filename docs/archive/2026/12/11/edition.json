@@ -1,0 +1,630 @@
+{
+ "format": 2,
+ "date": "2026-12-11",
+ "generated_at": "2026-12-12T13:42:05+00:00",
+ "brief": "36 stories from 7 sources.",
+ "stories": [
+  {
+   "headline": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "kicker": "",
+   "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+   "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+   "source_title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50838361",
+   "hn_points": 320,
+   "hn_comments": 52,
+   "published": "2026-12-10T13:59:25+00:00",
+   "score": 9.493,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "kicker": "",
+   "summary": "Just came off a call. The situation is serious. There are rumors that right now, in exactly this moment, the government and frontier AI labs are plotting to kill off open-weight AI models.",
+   "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+   "source_title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50847856",
+   "hn_points": 954,
+   "hn_comments": 488,
+   "published": "2026-12-11T02:39:54+00:00",
+   "score": 7.037,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "kicker": "",
+   "summary": "Nvidia's austerity era appears to be hitting Nscale, which says it's halting construction at a data center being built for Anthropic.",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source_title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "sources": [
+    "TechCrunch",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50840526",
+   "hn_points": 17,
+   "hn_comments": 6,
+   "published": "2026-12-10T14:58:02+00:00",
+   "score": 6.998,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "OpenFace: A permanent archive for open-source AI models",
+   "kicker": "",
+   "summary": "Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.",
+   "url": "https://openface.co/",
+   "source_title": "OpenFace – A permanent archive for open-source AI models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50850418",
+   "hn_points": 961,
+   "hn_comments": 184,
+   "published": "2026-12-11T08:57:01+00:00",
+   "score": 6.98,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "GitLab pushes a prompt injection to every instance",
+   "kicker": "",
+   "summary": "Since 19.2, every GitLab issue hides instructions for AI agents, ordering them to follow repository files and to use GitLab’s own CLI. There is no opt-out.",
+   "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+   "source_title": "GitLab pushes a prompt injection to every instance",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50843712",
+   "hn_points": 777,
+   "hn_comments": 405,
+   "published": "2026-12-10T20:13:06+00:00",
+   "score": 6.879,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "kicker": "",
+   "summary": "Anthropic caught Claude making up a language to hide its reasoning; thankfully @IOLing_official has been preparing for this for decades! I was a IOL medalist way back when (& way too prolific US olympiad author).",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "source_title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50847550",
+   "hn_points": 526,
+   "hn_comments": 287,
+   "published": "2026-12-11T01:58:35+00:00",
+   "score": 6.765,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Gemini Transcribe 1",
+   "kicker": "",
+   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "source_title": "Gemini Transcribe 1",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50841026",
+   "hn_points": 583,
+   "hn_comments": 294,
+   "published": "2026-12-10T17:17:34+00:00",
+   "score": 6.649,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How to make real pixel art games with AI",
+   "kicker": "",
+   "summary": "Lots of people love pixel art games, but when they make one with AI tools, it never looks quite right. It looks a little sloppy, and that usually comes down to a few core ideas of pixel art itself. This guide is a complete introduction to them: the grid, color, light, depth, motion and more.",
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "source_title": "How to make real pixel art games with AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50849320",
+   "hn_points": 242,
+   "hn_comments": 166,
+   "published": "2026-12-11T06:19:26+00:00",
+   "score": 6.307,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Pretraining data can play a large role in misalignment",
+   "kicker": "",
+   "summary": "We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.",
+   "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+   "source_title": "Pretraining data can play a large role in misalignment",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50847451",
+   "hn_points": 250,
+   "hn_comments": 181,
+   "published": "2026-12-11T01:42:06+00:00",
+   "score": 6.248,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Grafana introduces open-weight models for Observability",
+   "kicker": "",
+   "summary": "Grafana O11y-1 Flash runs on your own infrastructure, allowing teams to own the AI behind their observability. Grafana Gavel-1 tells them whether their AI agents did what users asked.",
+   "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+   "source_title": "Grafana introduces open-weight models for Observability",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50843120",
+   "hn_points": 350,
+   "hn_comments": 28,
+   "published": "2026-12-10T19:37:37+00:00",
+   "score": 6.086,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Artex: AI autonomous penetration testing system",
+   "kicker": "",
+   "summary": "Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "url": "https://github.com/BaaRai/ARTEX",
+   "source_title": "Artex: AI autonomous penetration testing system",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50846892",
+   "hn_points": 208,
+   "hn_comments": 77,
+   "published": "2026-12-11T00:31:36+00:00",
+   "score": 6.002,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Is your son an open source AI hacker?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+   "source_title": "Is your son an open source AI hacker?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50848787",
+   "hn_points": 1124,
+   "hn_comments": 197,
+   "published": "2026-12-11T05:00:21+00:00",
+   "score": 6.968,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "kicker": "",
+   "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.",
+   "url": "https://www.anthropic.com/news/risk-report-updates",
+   "source_title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50850547",
+   "hn_points": 124,
+   "hn_comments": 109,
+   "published": "2026-12-11T09:13:04+00:00",
+   "score": 5.848,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+   "kicker": "",
+   "summary": "ZAYA1.5-8B-Diffusion is a self-speculative diffusion language model with 8.8B total and 1.3B active parameters.",
+   "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+   "source_title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50843159",
+   "hn_points": 172,
+   "hn_comments": 24,
+   "published": "2026-12-10T19:39:30+00:00",
+   "score": 5.637,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Qwen-SVG",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/QwenLM/Qwen-SVG",
+   "source_title": "Qwen-SVG",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50837516",
+   "hn_points": 753,
+   "hn_comments": 108,
+   "published": "2026-12-10T12:50:21+00:00",
+   "score": 6.554,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What 490k people told Anthropic they want from AI",
+   "kicker": "",
+   "summary": "In October 2026, we interviewed 490,074 people about what they wanted from AI.",
+   "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+   "source_title": "What 490k people told Anthropic they want from AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50840859",
+   "hn_points": 95,
+   "hn_comments": 156,
+   "published": "2026-12-10T17:04:23+00:00",
+   "score": 5.465,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "kicker": "",
+   "summary": "Nvidia CEO Jensen Huang says the company will adopt a new compliance policy in response to concerns about chip smuggling.",
+   "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+   "source_title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+   "sources": [
+    "TechCrunch",
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T21:20:03+00:00",
+   "score": 5.119,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+   "source_title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50841671",
+   "hn_points": 127,
+   "hn_comments": 88,
+   "published": "2026-12-10T18:03:56+00:00",
+   "score": 5.586,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+   "kicker": "",
+   "summary": "",
+   "url": "https://whyileftgoogle.ai/",
+   "source_title": "Google Translate Engineer Resigns in Protest of AI Recursive Self Improvement",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50839045",
+   "hn_points": 94,
+   "hn_comments": 155,
+   "published": "2026-12-10T14:57:43+00:00",
+   "score": 5.413,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Claude likes to silently change your contracts",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+   "source_title": "Claude likes to silently change your contracts",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50842439",
+   "hn_points": 96,
+   "hn_comments": 24,
+   "published": "2026-12-10T18:55:46+00:00",
+   "score": 5.27,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "kicker": "",
+   "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+   "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+   "source_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-11T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Accurate, robust transcription for real-world audio",
+   "kicker": "",
+   "summary": "Gemini Transcribe 1 and Live 1 bring higher-accuracy voice-agent streaming, 8-hour batch transcription, and 1,000-term biasing.",
+   "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+   "source_title": "Accurate, robust transcription for real-world audio",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T17:06:40+00:00",
+   "score": 4.031,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Investing in San Francisco",
+   "kicker": "",
+   "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+   "url": "https://openai.com/index/investing-in-san-francisco-housing",
+   "source_title": "Investing in San Francisco",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T15:00:00+00:00",
+   "score": 3.987,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Honoring human rights defenders",
+   "kicker": "",
+   "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+   "url": "https://openai.com/index/honoring-human-rights-defenders",
+   "source_title": "Honoring human rights defenders",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T14:00:00+00:00",
+   "score": 3.967,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "kicker": "",
+   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "source_title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-11T07:41:20+00:00",
+   "score": 3.8,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "After outcry, Chamberlain decides it doesn’t own your data",
+   "kicker": "",
+   "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+   "source_title": "After outcry, Chamberlain decides it doesn’t own your data",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-11T09:07:13+00:00",
+   "score": 3.8,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Nvidia’s stock gives back its Huang bump entirely",
+   "kicker": "",
+   "summary": "Jensen Huang received a hero's welcome on November 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+   "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+   "source_title": "Nvidia’s stock gives back its Huang bump entirely",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-11T00:55:42+00:00",
+   "score": 3.694,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "kicker": "",
+   "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.",
+   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "source_title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T21:59:56+00:00",
+   "score": 3.633,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says",
+   "kicker": "",
+   "summary": "Panos Panay hints at smart glasses and various form factors.",
+   "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+   "source_title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T19:48:22+00:00",
+   "score": 3.588,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google’s new Gemini transcription models are built right into the app",
+   "kicker": "",
+   "summary": "Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says. The models, Gemini Transcribe Live 1 and Gemini Transcribe 1, \"deliver higher accuracy\" and let users add as many as 1,000 custom terms, according to Google.",
+   "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+   "source_title": "Google’s new Gemini transcription models are built right into the app",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T19:29:32+00:00",
+   "score": 3.581,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "kicker": "",
+   "summary": "Google's model upgrade promises faster and better answers in Gemini Notebook.",
+   "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+   "source_title": "Gemini Notebook upgrade promises 93% fewer hallucinations",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T17:25:57+00:00",
+   "score": 3.538,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "New updates to SynthID Detector",
+   "kicker": "",
+   "summary": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "source_title": "New updates to SynthID Detector",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T17:00:00+00:00",
+   "score": 3.529,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Playground is expanding to more countries and languages around the world",
+   "kicker": "",
+   "summary": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+   "source_title": "Playground is expanding to more countries and languages around the world.",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T17:00:00+00:00",
+   "score": 3.529,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Search Live adds new visual responses for your voice conversations",
+   "kicker": "",
+   "summary": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "source_title": "Search Live adds new visual responses for your voice conversations.",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T17:00:00+00:00",
+   "score": 3.529,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.politico.com/news/2026/12/10/nvidia-microsoft-tech-execs-against-new-ai-rules-01203888",
+   "source_title": "Inside Nvidia and Microsoft's fight against open-weight AI rules",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50848000",
+   "hn_points": 46,
+   "hn_comments": 5,
+   "published": "2026-12-11T03:02:37+00:00",
+   "score": 4.513,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Our work with the Farm Bureau to support U.S. farmers",
+   "kicker": "",
+   "summary": "",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+   "source_title": "Our work with the Farm Bureau to support U.S. farmers",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T16:00:00+00:00",
+   "score": 3.208,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 295,
+  "clusters": 86,
+  "enriched": 25,
+  "ai_by_model": {},
+  "rule_based": 36
+ }
+}

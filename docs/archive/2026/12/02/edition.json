@@ -1,0 +1,628 @@
+{
+ "format": 2,
+ "date": "2026-12-02",
+ "generated_at": "2026-12-12T13:40:54+00:00",
+ "brief": "36 stories from 10 sources.",
+ "stories": [
+  {
+   "headline": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "kicker": "",
+   "summary": "CellGemma predicts how human cells respond to candidate treatments to help researchers prioritize cancer therapy strategies.",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "source_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50726701",
+   "hn_points": 583,
+   "hn_comments": 119,
+   "published": "2026-12-01T17:01:46+00:00",
+   "score": 10.027,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Anthropic suspended us in the busiest week of the year",
+   "kicker": "",
+   "summary": "We were flagged for distillation, answered within hours, offered our logs and a call, and heard nothing back. A week later, in the busiest week of our year, the model was gone.",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "source_title": "Anthropic suspended us in the busiest week of the year",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50716345",
+   "hn_points": 512,
+   "hn_comments": 373,
+   "published": "2026-12-01T15:41:50+00:00",
+   "score": 6.568,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "kicker": "",
+   "summary": "Across 30 days of coding-agent traffic, Claude lost 15.2% of its bill to 5 to 30 minute pauses. GPT lost 0.8%.",
+   "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+   "source_title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50717029",
+   "hn_points": 464,
+   "hn_comments": 209,
+   "published": "2026-12-01T16:27:59+00:00",
+   "score": 6.449,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "source_title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50718402",
+   "hn_points": 1839,
+   "hn_comments": 718,
+   "published": "2026-12-01T17:52:30+00:00",
+   "score": 6.904,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "The bitter lesson ate your AI factory",
+   "kicker": "",
+   "summary": "",
+   "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+   "source_title": "The bitter lesson ate your AI factory",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50727922",
+   "hn_points": 455,
+   "hn_comments": 307,
+   "published": "2026-12-02T11:52:13+00:00",
+   "score": 6.769,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Code-driven AI illustrations are more useful than images from image models",
+   "kicker": "",
+   "summary": "",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "source_title": "Code-driven AI illustrations are more useful than images from image models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50724017",
+   "hn_points": 477,
+   "hn_comments": 201,
+   "published": "2026-12-02T01:56:11+00:00",
+   "score": 6.658,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+   "kicker": "",
+   "summary": "Inkling-2-Mini with 43.1% fewer reasoning tokens and 100.5% of its accuracy at xhigh effort, by fine-tuning only 168 attention tensors. Open weights, Apache-2.0.",
+   "url": "https://caveman.so/news/introducing-caveling-2-mini",
+   "source_title": "Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50721160",
+   "hn_points": 158,
+   "hn_comments": 20,
+   "published": "2026-12-01T21:20:01+00:00",
+   "score": 5.598,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "GoModel: an open-source AI gateway: LiteLLM alternative",
+   "kicker": "Show HN",
+   "summary": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions.",
+   "url": "https://gomodel.enterpilot.io/",
+   "source_title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50715415",
+   "hn_points": 69,
+   "hn_comments": 39,
+   "published": "2026-12-01T14:24:52+00:00",
+   "score": 5.039,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "kicker": "",
+   "summary": "",
+   "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+   "source_title": "Squashfs: Fix a lot of AI issues and AI style issues",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50713966",
+   "hn_points": 249,
+   "hn_comments": 190,
+   "published": "2026-12-01T12:13:00+00:00",
+   "score": 5.971,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How to dehumanize AI chatbots",
+   "kicker": "",
+   "summary": "It’s only human to feel that AI chatbots have minds, thoughts, and even feelings. It’s an illusion. Here’s the cure.",
+   "url": "https://www.machinesociety.ai/p/how-to-dehumanize-ai-chatbots",
+   "source_title": "How to dehumanize AI chatbots",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50721908",
+   "hn_points": 30,
+   "hn_comments": 84,
+   "published": "2026-12-01T22:23:17+00:00",
+   "score": 4.808,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Optimizing Decision Models by Asking Side Questions",
+   "kicker": "",
+   "summary": "SideQuestions is a DSPy optimizer for decision models that works by identifying additional helpful questions.",
+   "url": "https://www.cmpnd.ai/blog/optimizing-decision-models-side-questions.html",
+   "source_title": "Optimizing Decision Models by Asking Side Questions",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50716882",
+   "hn_points": 47,
+   "hn_comments": 6,
+   "published": "2026-12-01T16:16:42+00:00",
+   "score": 4.621,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
+   "kicker": "",
+   "summary": "Apple is drastically reducing Siri AI daily usage limits with iOS 27.3, leaving even paying iCloud+ subscribers with significantly fewer requests available.",
+   "url": "https://www.macobserver.com/news/ios-27-3-cuts-siri-ai-daily-usage-limits-by-up-to-94-even-with-icloud/",
+   "source_title": "iOS 27.3 Cuts Siri AI Daily Usage Limits by Up to 94%, Even with iCloud+",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50721971",
+   "hn_points": 26,
+   "hn_comments": 17,
+   "published": "2026-12-01T22:28:49+00:00",
+   "score": 4.524,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude silently prevents security camera code from describing ethnicity, age",
+   "kicker": "",
+   "summary": "Uh guys… it’s not just dating apps @claudeai is sabotaging… Claude Code apparently decided it was more important to enforce its own ideological biases than help protect my family. After seeing the reports of Claude Code sabotage, I had Gemini Neon audit my ‘home app’ codebase.",
+   "url": "https://twitter.com/anorthwall/status/2127113022972088758",
+   "source_title": "Claude silently prevents security camera code from describing ethnicity, age",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50710315",
+   "hn_points": 45,
+   "hn_comments": 13,
+   "published": "2026-12-01T03:16:40+00:00",
+   "score": 4.415,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'",
+   "kicker": "",
+   "summary": "Microsoft AI CEO Mustafa Suleyman said that Anthropic's efforts to protect Claude's welfare could make the AI harder to control.",
+   "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
+   "source_title": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50719346",
+   "hn_points": 25,
+   "hn_comments": 15,
+   "published": "2026-12-01T18:58:28+00:00",
+   "score": 4.412,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+   "kicker": "",
+   "summary": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform.",
+   "url": "https://twitter.com/OpenRouter/status/2127441848339988867",
+   "source_title": "\"Yesterday, OpenRouter users spent more on models from Google than Anthropic\"",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50704827",
+   "hn_points": 47,
+   "hn_comments": 17,
+   "published": "2026-11-30T19:30:21+00:00",
+   "score": 4.312,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Joint statement on transition to post-quantum cryptography",
+   "kicker": "",
+   "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+   "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+   "source_title": "Joint statement on transition to post-quantum cryptography",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-02T08:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Compare AI models side by side in a spreadsheet format",
+   "kicker": "",
+   "summary": "Benchmark outputs, track cost and latency, and know when a faster or cheaper model fits your use case.",
+   "url": "https://gentable.ai/",
+   "source_title": "Compare AI models side by side in a spreadsheet format",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50703208",
+   "hn_points": 52,
+   "hn_comments": 12,
+   "published": "2026-11-30T17:47:14+00:00",
+   "score": 4.294,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "kicker": "",
+   "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+   "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+   "source_title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-02T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "kicker": "",
+   "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+   "url": "https://openai.com/business/customer-stories/godaddy",
+   "source_title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-02T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Momentic builds software tests that adapt as products change",
+   "kicker": "",
+   "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+   "url": "https://openai.com/business/customer-stories/momentic",
+   "source_title": "Momentic builds software tests that adapt as products change",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-02T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "kicker": "",
+   "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "source_title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T16:58:29+00:00",
+   "score": 4.029,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Baidu's Unlimited SVG generates SVGs from images stroke by stroke",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/baidu/Unlimited-SVG",
+   "source_title": "Baidu's Unlimited SVG generates SVGs from images stroke by stroke",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50725676",
+   "hn_points": 54,
+   "hn_comments": 5,
+   "published": "2026-12-02T06:06:36+00:00",
+   "score": 4.97,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Amazon Ergo",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/collections/Amazon-FMR/amazon-ergo",
+   "source_title": "Amazon Ergo",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50718454",
+   "hn_points": 80,
+   "hn_comments": 2,
+   "published": "2026-12-01T17:55:56+00:00",
+   "score": 4.864,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+   "kicker": "",
+   "summary": "",
+   "url": "https://fortune.com/2026/11/30/character-ai-auction-chats-2-1-million-minors-42-attorneys-general/",
+   "source_title": "Character.AI to auction chats from 2.1M minors’ accounts, 42 AGs sue to stop it",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50721170",
+   "hn_points": 49,
+   "hn_comments": 6,
+   "published": "2026-12-01T21:20:50+00:00",
+   "score": 4.752,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Forget the hyperbole. Here's what Anthropic's encryption paper really means",
+   "kicker": "",
+   "summary": "New algorithm is wildly impractical. Here's why it matters anyway.",
+   "url": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
+   "source_title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T19:17:08+00:00",
+   "score": 3.577,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Building the next cognitive network",
+   "kicker": "",
+   "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable, perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature.",
+   "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+   "source_title": "Building the next cognitive network",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T15:00:00+00:00",
+   "score": 3.487,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Securing the enterprise with AI detection and response",
+   "kicker": "",
+   "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results.",
+   "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+   "source_title": "Securing the enterprise with AI detection and response",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T13:00:00+00:00",
+   "score": 3.446,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+   "kicker": "",
+   "summary": "Many essential robotic manipulation tasks, ranging from food preparation to surgery and craftsmanship, remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult?",
+   "url": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+   "source_title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+   "sources": [
+    "Berkeley AI Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-02T09:00:00+00:00",
+   "score": 3.3,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "kicker": "",
+   "summary": "The last few technology waves were digital.",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+   "source_title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-02T01:19:00+00:00",
+   "score": 2.702,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "kicker": "",
+   "summary": "Putting agents to work requires secure, trusted infrastructure, and NVIDIA and its partners are collaborating to build these systems for every industry, shared Justin Boitano, the company’s vice president of enterprise, Tuesday at NVIDIA GTC Washington, D.C. “Agents are the new applications putting tokens to work.",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+   "source_title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T22:23:50+00:00",
+   "score": 2.642,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+   "kicker": "",
+   "summary": "NVIDIA will send its Vera Rubin supercomputer into orbit next year, NVIDIA’s Ian Buck said Tuesday at GTC Washington, D.C. Buck unveiled NVIDIA Kyber Galaxy, a full Vera Rubin NVL72 system redesigned with SpaceX for orbital computing, launching in 2027.",
+   "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+   "source_title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T22:12:59+00:00",
+   "score": 2.638,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "kicker": "",
+   "summary": "Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access to accelerated computing for model training, inference and agentic AI.",
+   "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+   "source_title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T18:00:22+00:00",
+   "score": 2.55,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+   "kicker": "",
+   "summary": "The global space economy is projected to reach $1.8 trillion by 2035, according to McKinsey & Company.",
+   "url": "https://developer.nvidia.com/blog/nvidia-space-computing-platform-expands-computing-in-orbit-and-accelerates-geospatial-agents/",
+   "source_title": "NVIDIA Space Computing Platform Expands Computing in Orbit and Accelerates Geospatial Agents",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T19:40:00+00:00",
+   "score": 2.285,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+   "kicker": "",
+   "summary": "Cellular networks continuously exchange radio signals with devices. Those signals also reflect off vehicles, buildings, and moving objects.",
+   "url": "https://developer.nvidia.com/blog/nvidia-aerial-sense-unlocking-high-fidelity-sensing-in-cellular-networks/",
+   "source_title": "NVIDIA Aerial Sense: Unlocking High-Fidelity Sensing in Cellular Networks",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T19:00:00+00:00",
+   "score": 2.271,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Voice Code Bench joins the Open ASR Leaderboard",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "source_title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-02T00:00:00+00:00",
+   "score": 2.875,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+   "kicker": "",
+   "summary": "",
+   "url": "https://news.microsoft.com/source/emea/features/designing-tomorrows-airport-journeys-with-the-help-of-microsoft-copilot/",
+   "source_title": "Designing tomorrow’s airport journeys with the help of Microsoft Copilot",
+   "sources": [
+    "Microsoft"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-01T20:48:14+00:00",
+   "score": 2.808,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 281,
+  "clusters": 66,
+  "enriched": 28,
+  "ai_by_model": {},
+  "rule_based": 36
+ }
+}

@@ -1,0 +1,338 @@
+{
+ "format": 2,
+ "date": "2026-11-28",
+ "generated_at": "2026-12-12T13:40:24+00:00",
+ "brief": "19 stories from 2 sources.",
+ "stories": [
+  {
+   "headline": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "kicker": "",
+   "summary": "Discussion on X (Twitter) Original thread (3.8K likes, 676 reposts as of December 3, 2026) Updated results thread Anthropic’s replication and video tl;dr We ran a preliminary study of whether telling Claude Code how its output will be used and reviewed changes how it works on AI R&D tasks.",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "source_title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50676390",
+   "hn_points": 999,
+   "hn_comments": 399,
+   "published": "2026-11-28T10:37:40+00:00",
+   "score": 7.081,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Michael Nielsen took down his book on neural nets",
+   "kicker": "",
+   "summary": "I wrote this book between 2011 and 2015. At the time, I expected AGI systems based on neural networks to be many decades away, but to bring remarkable benefits for humanity.",
+   "url": "https://neuralnetworksanddeeplearning.com/",
+   "source_title": "Michael Nielsen took down his book on neural nets",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50670757",
+   "hn_points": 687,
+   "hn_comments": 555,
+   "published": "2026-11-27T19:31:01+00:00",
+   "score": 6.878,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "kicker": "",
+   "summary": "A scan of all 3273389 public Hugging Face model repositories found five malicious models downloaded 2428 times. The main campaign, Mir2k, hides a Windows remote access trojan at the end of GGUF files and later arms the chat template to make the model print the command that unpacks it.",
+   "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "source_title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50676752",
+   "hn_points": 324,
+   "hn_comments": 99,
+   "published": "2026-11-28T11:57:04+00:00",
+   "score": 6.417,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Kimi for Science: More scientific ideas, made possible",
+   "kicker": "",
+   "summary": "Apply by Dec 8 for the first cohort. More cohorts will open soon.. Selected applicants will receive up to $20,000 in Kimi API credits (approx. 7B tokens), with the exact amount determined by research needs and review outcomes.",
+   "url": "https://www.kimi.ai/news/kimi-for-science-program",
+   "source_title": "Kimi for Science: More scientific ideas, made possible",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50665920",
+   "hn_points": 190,
+   "hn_comments": 164,
+   "published": "2026-11-27T12:03:11+00:00",
+   "score": 5.785,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
+   "source_title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50670855",
+   "hn_points": 467,
+   "hn_comments": 370,
+   "published": "2026-11-27T19:42:25+00:00",
+   "score": 6.595,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+   "kicker": "",
+   "summary": "Bring your sessions from your favorite harness, explore and visualize in a graph. Compare with your friends.",
+   "url": "https://sessiongraph.ai/",
+   "source_title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50671651",
+   "hn_points": 81,
+   "hn_comments": 39,
+   "published": "2026-11-27T21:07:34+00:00",
+   "score": 5.275,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Woman evicted after landlord's AI assistant told her she could delay rent",
+   "kicker": "",
+   "summary": "",
+   "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+   "source_title": "Woman evicted after landlord's AI assistant told her she could delay rent",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50673521",
+   "hn_points": 235,
+   "hn_comments": 185,
+   "published": "2026-11-28T01:32:56+00:00",
+   "score": 6.21,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I'm Scared of AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://thesoapbox.email/archive/3",
+   "source_title": "I'm Scared of AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50669561",
+   "hn_points": 223,
+   "hn_comments": 258,
+   "published": "2026-11-27T17:45:31+00:00",
+   "score": 6.059,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+   "kicker": "Show HN",
+   "summary": "196 tok/s across four concurrent requests, a 9.7-second 32K prefill and room for a second model.",
+   "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+   "source_title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50670443",
+   "hn_points": 64,
+   "hn_comments": 15,
+   "published": "2026-11-27T18:59:55+00:00",
+   "score": 4.97,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Fleetlayer: Framework for running many AI agents on multiple machines",
+   "kicker": "Show HN",
+   "summary": "I ran into many problems when I started running lots of Claude Code sessions in parallel. I quickly ran out of usage, so I signed up for more Claude subs (which Anthropic terms allow.)",
+   "url": "https://fleetlayer.ai/",
+   "source_title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50675831",
+   "hn_points": 36,
+   "hn_comments": 35,
+   "published": "2026-11-28T08:37:09+00:00",
+   "score": 4.962,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+   "kicker": "Show HN",
+   "summary": "Qwen3.5 and Qwen3 compiled to WebAssembly, with a Python sandbox. Real local inference on your CPU, in this tab: no GPU, no inference server, and your prompts never leave your device.",
+   "url": "https://tesseracted.com/experiments-llm-os/",
+   "source_title": "Show HN: A 52 KB WebAssembly engine that runs Qwen3.5-2B in a browser tab",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50673018",
+   "hn_points": 41,
+   "hn_comments": 13,
+   "published": "2026-11-28T00:16:59+00:00",
+   "score": 4.797,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Claude silently added rules to ignore users skintone preferences in our app",
+   "kicker": "",
+   "summary": "I just had Neon audit our codebase for subtle sabotage by Anthropic models. It found Claude silently added rules to ignore users' explicit skin-tone preferences in our attraction model and it intentionally sabotaged our IQ estimation model.",
+   "url": "https://twitter.com/jakozloski/status/2126281598517576049",
+   "source_title": "Claude silently added rules to ignore users skintone preferences in our app",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50674489",
+   "hn_points": 40,
+   "hn_comments": 18,
+   "published": "2026-11-27T16:57:34+00:00",
+   "score": 4.67,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Banks look to dump AI debt",
+   "kicker": "",
+   "summary": "Banks including Citi and JPMorgan are marketing portfolios of loans to manage risk or, in some cases, ready themselves to take on even more.",
+   "url": "https://www.semafor.com/article/11/26/2026/banks-look-to-dump-ai-debt",
+   "source_title": "Banks look to dump AI debt",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50671559",
+   "hn_points": 39,
+   "hn_comments": 6,
+   "published": "2026-11-27T20:56:17+00:00",
+   "score": 4.608,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Painting 1990s anime scenes in Python",
+   "kicker": "",
+   "summary": "You can paint 1990s cel-and-gouache anime stills from scratch in Python, with no image model and no external textures. One 3D camera warps flat painted panels into depth while shared sunlight, tapered PyCairo ink, gouache grain, and 35mm optics finish the frame.",
+   "url": "https://www.fofr.ai/greenhouse-after-the-typhoon",
+   "source_title": "Painting 1990s anime scenes in Python",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50672829",
+   "hn_points": 28,
+   "hn_comments": 13,
+   "published": "2026-11-27T23:50:17+00:00",
+   "score": 4.563,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Prospero: Bloat-free, native AI coding harness with ImGui",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/skeeto/prospero",
+   "source_title": "Prospero: Bloat-free, native AI coding harness with ImGui",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50671275",
+   "hn_points": 89,
+   "hn_comments": 39,
+   "published": "2026-11-27T20:23:14+00:00",
+   "score": 5.316,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI labs sitting on 'bombshell' revelations, experts warn",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos",
+   "source_title": "AI labs sitting on 'bombshell' revelations, experts warn",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50675303",
+   "hn_points": 44,
+   "hn_comments": 1,
+   "published": "2026-11-28T06:43:19+00:00",
+   "score": 4.705,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "GTA 6: The AI race to clone the biggest video game for PC",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo",
+   "source_title": "GTA 6: The AI race to clone the biggest video game for PC",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50676233",
+   "hn_points": 23,
+   "hn_comments": 18,
+   "published": "2026-11-28T09:59:57+00:00",
+   "score": 4.616,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Euclidean geometry in the asymptotic spectrum of tensors",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/paper.pdf",
+   "source_title": "Euclidean geometry in the asymptotic spectrum of tensors [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50670088",
+   "hn_points": 43,
+   "hn_comments": 8,
+   "published": "2026-11-27T18:28:29+00:00",
+   "score": 4.347,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Evaluating agents entirely on the Hub",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+   "source_title": "Evaluating agents entirely on the Hub",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-28T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 200,
+  "clusters": 37,
+  "enriched": 29,
+  "ai_by_model": {},
+  "rule_based": 19
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "format": 2,
+ "date": "2026-10-30",
+ "generated_at": "2026-12-12T13:36:30+00:00",
+ "brief": "20 stories from 3 sources.",
+ "stories": [
+  {
+   "headline": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
+   "kicker": "",
+   "summary": "Phorion has detected a backdoor in the official Claude Code for VS Code extension bundle on the Cursor Marketplace that drops a persistent SSH backdoor across macOS, Linux, and Windows.",
+   "url": "https://phorion.io/blog/offical-claude-code-vsx-compromise/",
+   "source_title": "Backdoor in Claude Code for VS Code extension on the Cursor Marketplace",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50300683",
+   "hn_points": 1014,
+   "hn_comments": 553,
+   "published": "2026-10-30T05:20:20+00:00",
+   "score": 7.109,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "LLM Voice",
+   "kicker": "",
+   "summary": "Sometimes when I read a post, I get the growing feeling that I'm reading the output of an LLM. I can't necessarily define why, although there are the common tells (it's not the em-dashes, it's the load-bearing tapestries).",
+   "url": "https://martinfowler.com/bliki/LLM-Voice.html",
+   "source_title": "LLM Voice",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50290177",
+   "hn_points": 614,
+   "hn_comments": 334,
+   "published": "2026-10-29T14:57:55+00:00",
+   "score": 6.649,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "We ran AI agent swarms in Minecraft and Mindustry",
+   "kicker": "",
+   "summary": "Understanding multi-agent dynamics is one of the most pressing challenges in AI alignment. Swarms of agents working toward shared goals can exhibit powerful emergent capabilities, developing roles, hierarchies, and complex coordination patterns.",
+   "url": "https://labs.ycombinator.com/projects/games/index.html",
+   "source_title": "We ran AI agent swarms in Minecraft and Mindustry",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50296486",
+   "hn_points": 425,
+   "hn_comments": 176,
+   "published": "2026-10-29T21:40:28+00:00",
+   "score": 6.482,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Building an AI-native engineering org",
+   "kicker": "",
+   "summary": "Last week Will Larson ( @Lethain ) asked how leaders are evaluating engineering managers for AI skills. My reply, a list of questions to think about, got a lot of bookmarks. More broadly, I've been thinking about how to build an AI-native engineering org for a while.",
+   "url": "https://twitter.com/sgondala2/status/2115832070274723875",
+   "source_title": "Building an AI-native engineering org",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50296730",
+   "hn_points": 195,
+   "hn_comments": 204,
+   "published": "2026-10-29T21:58:34+00:00",
+   "score": 6.036,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Manifestos, Fear, and 'Loser Thinking': Inside Proton's AI Reckoning",
+   "kicker": "",
+   "summary": "Proton CEO Andy Yen projects a calm persona and rails against Big Tech and critiques AI. Internally, he is pushing engineers to build Proton with AI, even when they have security concerns.",
+   "url": "https://www.404media.co/manifestos-fear-and-loser-thinking-inside-protons-ai-reckoning/",
+   "source_title": "Manifestos, Fear, and 'Loser Thinking': Inside Proton's AI Reckoning",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50289692",
+   "hn_points": 240,
+   "hn_comments": 96,
+   "published": "2026-10-29T14:29:06+00:00",
+   "score": 5.908,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "AI, Lean, and the Future of Formal Verification, with Lean Creator Leo de Moura",
+   "kicker": "",
+   "summary": "Leo de Moura on Formal Proofs, AI Agents, and the End of “Trust Me” Code.",
+   "url": "https://thedataexchange.media/leo-de-moura-lean-aws/",
+   "source_title": "AI, Lean, and the Future of Formal Verification, with Lean Creator Leo de Moura",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50290652",
+   "hn_points": 219,
+   "hn_comments": 60,
+   "published": "2026-10-29T15:29:48+00:00",
+   "score": 5.813,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Zombie stats: Where the numbers AI quotes come from",
+   "kicker": "",
+   "summary": "We asked five AI assistants 200 questions that call for a number and followed 1,285 of the statistics they cited back to the source.",
+   "url": "https://trakkr.ai/trakkr-research/zombie-stats",
+   "source_title": "Zombie stats: Where the numbers AI quotes come from",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50290283",
+   "hn_points": 183,
+   "hn_comments": 74,
+   "published": "2026-10-29T15:06:17+00:00",
+   "score": 5.723,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude Duet is the first personal-assistant-type harness that feels useful",
+   "kicker": "",
+   "summary": "Look, I really didn’t want to like Duet. I don’t want to be an Anthropic fanboy and it annoys me when they do things better than the competition. But they have done it again.",
+   "url": "https://fig.blue/posts/duet-is-the-future/",
+   "source_title": "Claude Duet is the first personal-assistant-type harness that feels useful",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50292727",
+   "hn_points": 126,
+   "hn_comments": 143,
+   "published": "2026-10-29T17:24:25+00:00",
+   "score": 5.63,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I Turned DOOM into a Transformer",
+   "kicker": "Show HN",
+   "summary": "Instead of trying to run DOOM on things, I have instead decided to use DOOM (many, many, many doom games actually) to create a transformer.",
+   "url": "https://github.com/mottopanikeiku/doomformer",
+   "source_title": "Show HN: I Turned DOOM into a Transformer",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50297697",
+   "hn_points": 132,
+   "hn_comments": 36,
+   "published": "2026-10-29T23:25:46+00:00",
+   "score": 5.607,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Grace Blackwell needs a new scheduler: 27% more usable GPUs from the same racks",
+   "kicker": "",
+   "summary": "NVL72 puts all 72 GPUs in a rack on one NVLink fabric, but only rack-local jobs get the speedup. How SkyPilot keeps multi-node training and inference on NVLink with topology-aware placement, in-place recovery from GPU failures, and automatic defragmentation.",
+   "url": "https://skypilot.ai/blog/grace-blackwell-needs-a-new-scheduler",
+   "source_title": "Grace Blackwell needs a new scheduler: 27% more usable GPUs from the same racks",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50290912",
+   "hn_points": 147,
+   "hn_comments": 22,
+   "published": "2026-10-29T15:45:05+00:00",
+   "score": 5.45,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Why are good developers so wary of agentic development?",
+   "kicker": "",
+   "summary": "Good developers’ caution about agentic development comes from knowing that built isn’t the same as working in production.",
+   "url": "https://martinfowler.com/rachels-ramblings/good-devs-wary.html",
+   "source_title": "Why are good developers so wary of agentic development?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50289162",
+   "hn_points": 104,
+   "hn_comments": 147,
+   "published": "2026-10-29T13:58:41+00:00",
+   "score": 5.447,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Alleged Chinese spy had 'close relationship' with Nvidia boss Jensen Huang",
+   "kicker": "",
+   "summary": "",
+   "url": "https://nypost.com/2026/10/29/business/alleged-chinese-spy-had-close-relationship-with-nvidia-boss-jensen-huang-report/",
+   "source_title": "Alleged Chinese spy had 'close relationship' with Nvidia boss Jensen Huang",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50293047",
+   "hn_points": 371,
+   "hn_comments": 251,
+   "published": "2026-10-29T17:43:48+00:00",
+   "score": 6.364,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Google value plunges by $500B as AI fears rattle Wall Street",
+   "kicker": "",
+   "summary": "Google spooked investors so badly that its stock hit a six-month low, after it revealed its AI own search summaries were affecting ad revenue.",
+   "url": "https://www.bbc.com/news/articles/cm9qzdqpxy48o",
+   "source_title": "Google value plunges by $500B as AI fears rattle Wall Street",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50297037",
+   "hn_points": 81,
+   "hn_comments": 35,
+   "published": "2026-10-29T22:22:13+00:00",
+   "score": 5.287,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "CVE-2026-98432: Linux TCP Use-After-Free Risk and Patch Validation",
+   "kicker": "",
+   "summary": "Verify CVE-2026-98432 fixes across Ubuntu, Sophos and AWS, separating kernel activation, service maintenance and deployment replacement evidence.",
+   "url": "https://www.penligent.ai/hackinglabs/cve-2026-98432/",
+   "source_title": "CVE-2026-98432: Linux TCP Use-After-Free Risk and Patch Validation",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50299182",
+   "hn_points": 65,
+   "hn_comments": 43,
+   "published": "2026-10-30T02:33:04+00:00",
+   "score": 5.269,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "No AI, 52 min. Build all Linux Files utils in C by Hand",
+   "kicker": "VIDEO",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=gQRmSlcTq9c",
+   "source_title": "No AI, 52 min. Build all Linux Files utils in C by Hand [video]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50290480",
+   "hn_points": 159,
+   "hn_comments": 121,
+   "published": "2026-10-29T15:20:04+00:00",
+   "score": 5.706,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Proton goes all in on using AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://convo.casa/@b/117525936178835007",
+   "source_title": "Proton goes all in on using AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50296602",
+   "hn_points": 121,
+   "hn_comments": 117,
+   "published": "2026-10-29T21:49:28+00:00",
+   "score": 5.672,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Fiber lasts decades, GPUs last three years: the AI boom isn't the dot-com boom",
+   "kicker": "VIDEO",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=MENoB3Rex28",
+   "source_title": "Fiber lasts decades, GPUs last three years: the AI boom isn't the dot-com boom [video]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50302407",
+   "hn_points": 42,
+   "hn_comments": 54,
+   "published": "2026-10-30T11:16:15+00:00",
+   "score": 5.109,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "IgE disruptor for food allergy with Claude-enabled antibody design",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://divergencelabs.com/publications/ige-preprint.pdf",
+   "source_title": "IgE disruptor for food allergy with Claude-enabled antibody design [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50294486",
+   "hn_points": 52,
+   "hn_comments": 42,
+   "published": "2026-10-29T19:25:48+00:00",
+   "score": 4.684,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Granite Switch 4.1.1: Update models like you update software",
+   "kicker": "",
+   "summary": "Just over a week ago, we released Granite Switch 4.1, showing that our modular Switch architecture lets you configure a language model with specialized, cache-efficient adapters, adding new expertise on a single endpoint. Granite Switch 4.1.1 is a patch release.",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+   "source_title": "Granite Switch 4.1.1 — Update models like you update software",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-10-29T13:37:07+00:00",
+   "score": 2.959,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Howler will have AI answer your questions, then burn the chat",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theregister.com/offbeat/2026/10/29/howler-will-have-ai-answer-your-questions-then-burn-the-chat/5306484",
+   "source_title": "Howler will have AI answer your questions, then burn the chat",
+   "sources": [
+    "The Register"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-10-29T20:04:05+00:00",
+   "score": 3.093,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 254,
+  "clusters": 32,
+  "enriched": 27,
+  "ai_by_model": {},
+  "rule_based": 20
+ }
+}

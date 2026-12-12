@@ -1,0 +1,338 @@
+{
+ "format": 2,
+ "date": "2026-11-09",
+ "generated_at": "2026-12-12T13:37:55+00:00",
+ "brief": "19 stories from 2 sources.",
+ "stories": [
+  {
+   "headline": "Nvidia CEO Jensen Huang's letter to staff about affair",
+   "kicker": "",
+   "summary": "https://www.axios.com/2026/11/08/nvidia-ceo-jensen-huang-aff..., https://archive.ph/Hxn5h https://www.nytimes.com/2026/11/06/us/politics/chinese-spy-a..., https://archive.ph/atMcp https://www.cnn.com/2026/11/08/business/nvidia-investigation...",
+   "url": "https://nvidianews.nvidia.com/news/a-message-to-our-company",
+   "source_title": "Nvidia CEO Jensen Huang's letter to staff about affair",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50418016",
+   "hn_points": 988,
+   "hn_comments": 1294,
+   "published": "2026-11-08T22:20:09+00:00",
+   "score": 7.074,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "I'm not convinced the AI bubble exists",
+   "kicker": "",
+   "summary": "The AI bubble is a speculative concept that the AI industry is extremely over-valued. If true, the value of most companies involved in AI (several of whom are worth well over a trillion dollars) will collapse, devastating the entire economy.",
+   "url": "https://matteoraso.github.io/im-not-convinced-the-ai-bubble-exists.html#im-not-convinced-the-ai-bubble-exists",
+   "source_title": "I'm not convinced the AI bubble exists",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50418975",
+   "hn_points": 581,
+   "hn_comments": 975,
+   "published": "2026-11-08T23:44:36+00:00",
+   "score": 6.937,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Goldman Sachs is pulling Claude Code from its bankers and traders",
+   "kicker": "",
+   "summary": "In July, Goldman's tech chief was praising the tools traders built with AI coding agents. New internal guidance hands those agents back to the engineers, weeks before Goldman takes Anthropic public.",
+   "url": "https://www.thestateofai.com/news/goldman-sachs-claude-code-traders-bankers",
+   "source_title": "Goldman Sachs is pulling Claude Code from its bankers and traders",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50415628",
+   "hn_points": 905,
+   "hn_comments": 496,
+   "published": "2026-11-08T18:16:07+00:00",
+   "score": 6.865,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Statement from Nvidia board of directors",
+   "kicker": "",
+   "summary": "The NVIDIA Board is initiating an independent investigation in light of recent reporting that founder and CEO Jensen Huang has been the target of a foreign intelligence effort.",
+   "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
+   "source_title": "Statement from Nvidia board of directors",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50416801",
+   "hn_points": 495,
+   "hn_comments": 422,
+   "published": "2026-11-08T20:26:43+00:00",
+   "score": 6.663,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "OpenAI raises $11B at a $1.25T valuation",
+   "kicker": "",
+   "summary": "OpenAI got its money, but not on the terms it wanted, and the gap between its growth story and investor appetite is landing on two giants. One faces a bookkeeping hit, the other a deeper dependency on the funding flow.",
+   "url": "https://247wallst.com/investing/2026/11/07/openai-just-raised-11-billion-at-a-1-25-trillion-valuation-below-the-1-4-trillion-it-first-sought/",
+   "source_title": "OpenAI raises $11B at a $1.25T valuation",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50413822",
+   "hn_points": 191,
+   "hn_comments": 218,
+   "published": "2026-11-08T14:49:23+00:00",
+   "score": 5.883,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "I gave an agent a lakehouse and control of my garden",
+   "kicker": "",
+   "summary": "Or how to produce a €60 lettuce. Eleven sensors, a camera, an old phone and an agent that waters my vegetables.",
+   "url": "https://jatorre.github.io/garden/",
+   "source_title": "I gave an agent a lakehouse and control of my garden",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50415162",
+   "hn_points": 153,
+   "hn_comments": 79,
+   "published": "2026-11-08T17:19:06+00:00",
+   "score": 5.669,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Why I will not be using LLMs in my coding",
+   "kicker": "",
+   "summary": "This is a continuation to the past two blog posts I have made about coding and AI. After quite a lot of soul-searching, I have come to the conclusion that I will actively not be using any LLMs or AI agents in my professional work.",
+   "url": "https://www.polso.info/why-i-will-not-be-using-llms-coding",
+   "source_title": "Why I will not be using LLMs in my coding",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50412591",
+   "hn_points": 119,
+   "hn_comments": 245,
+   "published": "2026-11-08T12:14:10+00:00",
+   "score": 5.558,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Asahi Linux Drops MIT, Goes Full GPL After AI Used to Steal Unreleased Code",
+   "kicker": "",
+   "summary": "Every Asahi Linux repository is moving to GPL v2 or later, after bad actors lifted unreleased code and ran it through LLMs to hide where it came from.",
+   "url": "https://itsfoss.com/news/asahi-linux-drops-mit-for-gpl/",
+   "source_title": "Asahi Linux Drops MIT, Goes Full GPL After AI Used to Steal Unreleased Code",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50420532",
+   "hn_points": 75,
+   "hn_comments": 40,
+   "published": "2026-11-09T03:06:55+00:00",
+   "score": 5.357,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How I'm fighting the AI brain fry",
+   "kicker": "",
+   "summary": "",
+   "url": "https://sergeykuhne.com/blog/fighting-ai-brain-fry",
+   "source_title": "How I'm fighting the AI brain fry",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50416363",
+   "hn_points": 317,
+   "hn_comments": 216,
+   "published": "2026-11-08T19:37:42+00:00",
+   "score": 6.288,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "370 Books in 20 months: South African author defends her use of AI",
+   "kicker": "",
+   "summary": "South African writer Coral Hart has published more than 370 books since February 2025 using artificial intelligence, a process she passionately defends despite criticism and threats.",
+   "url": "https://www.enca.com/lifestyle/370-books-20-months-sa-author-defends-her-use-ai",
+   "source_title": "370 Books in 20 months: South African author defends her use of AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50422181",
+   "hn_points": 45,
+   "hn_comments": 91,
+   "published": "2026-11-09T07:21:33+00:00",
+   "score": 5.217,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Being a meat proxy for AI should be grounds for getting people fired",
+   "kicker": "",
+   "summary": "Devs using AI as a way to escape responsibility for the code they push is hurting software engineering and should be unacceptable.",
+   "url": "https://swiftrocks.com/being-a-meat-proxy-for-ai-should-be-grounds-for-getting-people-fired",
+   "source_title": "Being a meat proxy for AI should be grounds for getting people fired",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50422001",
+   "hn_points": 50,
+   "hn_comments": 44,
+   "published": "2026-11-09T06:55:38+00:00",
+   "score": 5.187,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Apple capped engineers at a $200 daily AI budget",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.stork.ai/newsletter/2026-11-08-apple-capped-engineers-at-a-200-daily-ai-budget",
+   "source_title": "Apple capped engineers at a $200 daily AI budget",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50421426",
+   "hn_points": 114,
+   "hn_comments": 126,
+   "published": "2026-11-09T05:30:11+00:00",
+   "score": 5.806,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Recalc: Spreadsheet where cells can be Claude Code or Codex terminals",
+   "kicker": "Show HN",
+   "summary": "I built this because it was useful for me when building evals/benchmarks, and I decided to put it up for free for others.",
+   "url": "https://github.com/sshah03/recalc",
+   "source_title": "Show HN: Recalc – Spreadsheet where cells can be Claude Code or Codex terminals",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50413970",
+   "hn_points": 37,
+   "hn_comments": 16,
+   "published": "2026-11-08T15:12:07+00:00",
+   "score": 4.573,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "6 Hours of YouTube and 85 handtyped pages of notes on LLM Inference: Start here",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/samir-sarwar/samir-vllm",
+   "source_title": "6 Hours of YouTube and 85 handtyped pages of notes on LLM Inference – Start here",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50424199",
+   "hn_points": 80,
+   "hn_comments": 12,
+   "published": "2026-11-09T11:36:55+00:00",
+   "score": 5.306,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Silicon Valley Promises AI Will Cure Disease. Drugmaker CEOs Aren't Buying It",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/tech/ai/silicon-valley-promises-ai-will-cure-disease-drugmaker-ceos-arent-buying-it-5218511c",
+   "source_title": "Silicon Valley Promises AI Will Cure Disease. Drugmaker CEOs Aren't Buying It",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50415817",
+   "hn_points": 98,
+   "hn_comments": 128,
+   "published": "2026-11-08T18:43:07+00:00",
+   "score": 5.192,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Ginux: A New Kernel Runs Linux Userspace, Made via Human-Directed AI Engineering",
+   "kicker": "",
+   "summary": "",
+   "url": "https://zenodo.org/records/23682548",
+   "source_title": "Ginux: A New Kernel Runs Linux Userspace, Made via Human-Directed AI Engineering",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50424147",
+   "hn_points": 32,
+   "hn_comments": 69,
+   "published": "2026-11-09T11:30:27+00:00",
+   "score": 4.979,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Apple CEO Presses Software Chief to Pursue More Ambitious AI Strategy",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-11-08/apple-explores-turning-siri-ai-into-chatgpt-dots-like-agent-ios-28-shake-up",
+   "source_title": "Apple CEO Presses Software Chief to Pursue More Ambitious AI Strategy",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50414021",
+   "hn_points": 37,
+   "hn_comments": 63,
+   "published": "2026-11-08T15:19:51+00:00",
+   "score": 4.448,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia Board to Probe Spying Case After CEO Admits Affair",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-08/nvidia-board-to-probe-spying-case-after-ceo-jensen-huang-admits-infidelity",
+   "source_title": "Nvidia Board to Probe Spying Case After CEO Admits Affair",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50416679",
+   "hn_points": 43,
+   "hn_comments": 11,
+   "published": "2026-11-08T20:14:16+00:00",
+   "score": 4.421,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "BAIR at CoRL 2026",
+   "kicker": "",
+   "summary": "The Conference on Robot Learning (CoRL) takes place November 9-12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr.",
+   "url": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+   "source_title": "BAIR at CoRL 2026",
+   "sources": [
+    "Berkeley AI Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-09T09:00:00+00:00",
+   "score": 3.3,
+   "written_by": "rules",
+   "section": "research"
+  }
+ ],
+ "stats": {
+  "items": 180,
+  "clusters": 23,
+  "enriched": 15,
+  "ai_by_model": {},
+  "rule_based": 19
+ }
+}

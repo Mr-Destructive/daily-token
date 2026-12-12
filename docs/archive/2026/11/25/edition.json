@@ -1,0 +1,458 @@
+{
+ "format": 2,
+ "date": "2026-11-25",
+ "generated_at": "2026-12-12T13:40:03+00:00",
+ "brief": "26 stories from 6 sources.",
+ "stories": [
+  {
+   "headline": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "kicker": "",
+   "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+   "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+   "source_title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50634658",
+   "hn_points": 360,
+   "hn_comments": 97,
+   "published": "2026-11-24T13:00:00+00:00",
+   "score": 9.624,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "LLM agents work for their parent companies, not for you",
+   "kicker": "",
+   "summary": "I built an Instagram-to-Bandcamp tool with Claude, but when the API broke, the model refused to help me work around it, while happily downloading from YouTube instead, which pays the artist nothing. That hypocrisy exposed why these models can't be trusted: they work for their parent companies, not for me.",
+   "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+   "source_title": "LLM agents work for their parent companies, not for you",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50627340",
+   "hn_points": 1038,
+   "hn_comments": 417,
+   "published": "2026-11-24T12:40:15+00:00",
+   "score": 6.725,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+   "kicker": "",
+   "summary": "A small transformer that writes and sketches from text. The effort was 80% data, 15% speed and 5% architecture: my first project that follows the Bitter Lesson.",
+   "url": "https://greydanus.github.io/2026/11/12/pengpt/",
+   "source_title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50637056",
+   "hn_points": 411,
+   "hn_comments": 78,
+   "published": "2026-11-25T00:54:49+00:00",
+   "score": 6.424,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Old Nvidia and ATI tech demos, running again in the browser",
+   "kicker": "Show HN",
+   "summary": "Graphics card demos by 3dfx, NVIDIA, ATI, Matrox, STMicroelectronics and ELSA from 1997 to 2014, running in the browser.",
+   "url": "https://gpu-demo-gallery.pages.dev/",
+   "source_title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50638503",
+   "hn_points": 358,
+   "hn_comments": 80,
+   "published": "2026-11-25T04:31:48+00:00",
+   "score": 6.419,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "New York Ban AI Chatbot Toys for 5 Years",
+   "kicker": "",
+   "summary": "Governor Hochul signed a bill establishing a five-year pause on AI chatbot toys.",
+   "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
+   "source_title": "New York Ban AI Chatbot Toys for 5 Years",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50635246",
+   "hn_points": 213,
+   "hn_comments": 182,
+   "published": "2026-11-24T21:49:50+00:00",
+   "score": 6.071,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The matrix multiplication exponent is nine fourths",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
+   "source_title": "The matrix multiplication exponent is nine fourths [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50637220",
+   "hn_points": 1082,
+   "hn_comments": 619,
+   "published": "2026-11-25T01:19:26+00:00",
+   "score": 7.04,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
+   "kicker": "",
+   "summary": "Employees at US artificial intelligence company Anthropic openly talk about “overthrowing the US government” and “taking over the world”, a world-renowned physicist has claimed.",
+   "url": "https://novaramedia.com/2026/11/24/anthropic-staff-openly-talk-about-taking-over-the-world-claims-top-mit-physicist/",
+   "source_title": "Anthropic Staff Openly Talk About ‘Taking Over the World’, Claims Max Tegmark",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50631210",
+   "hn_points": 229,
+   "hn_comments": 148,
+   "published": "2026-11-24T17:10:45+00:00",
+   "score": 5.991,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.lesswrong.com/posts/7wzWuLP3HhyBLmKfo/models-can-communicate-via-inference-servers-despite-being",
+   "source_title": "Models Can Communicate via Inference Servers Despite Being Sandboxed",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50637686",
+   "hn_points": 469,
+   "hn_comments": 218,
+   "published": "2026-11-25T02:34:21+00:00",
+   "score": 6.672,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
+   "kicker": "",
+   "summary": "I was curious if it was possible to run inference on self-hosted models using Lambdas. In this case I was very wrong, but it was a good lesson!",
+   "url": "https://noahbuilt.it/writing/qwen-on-5600-lambdas",
+   "source_title": "Serving Qwen via AWS Lambdas for fun and 80x negative profit",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50638070",
+   "hn_points": 138,
+   "hn_comments": 21,
+   "published": "2026-11-25T03:28:06+00:00",
+   "score": 5.65,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Top open problems in mathematics ranked by LLM-assessed importance",
+   "kicker": "",
+   "summary": "Top 500 open problems in mathematics, ranked by LLM-assessed importance, with exact statements, dated status notes, sources, and ranking uncertainty.",
+   "url": "https://www.proofatlas.ai/open-problems/",
+   "source_title": "Top open problems in mathematics ranked by LLM-assessed importance",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50637871",
+   "hn_points": 107,
+   "hn_comments": 56,
+   "published": "2026-11-25T03:01:36+00:00",
+   "score": 5.612,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Working with AI",
+   "kicker": "",
+   "summary": "We interviewed people at 58 companies that use Claude about how AI is changing their work. They described few layoffs but reduced hiring, and said the most valuable uses of AI often involved reorganizing roles and workplaces around it.",
+   "url": "https://www.anthropic.com/research/working-with-ai",
+   "source_title": "Working with AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50634734",
+   "hn_points": 91,
+   "hn_comments": 79,
+   "published": "2026-11-24T21:07:38+00:00",
+   "score": 5.435,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Tidal bans AI-generated music",
+   "kicker": "",
+   "summary": "",
+   "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
+   "source_title": "Tidal bans AI-generated music",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50630309",
+   "hn_points": 339,
+   "hn_comments": 352,
+   "published": "2026-11-24T16:12:38+00:00",
+   "score": 6.321,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Mason: A lightweight Postgres read-replica, built on columnar storage",
+   "kicker": "Show HN",
+   "summary": "TLDR: we’ve built an open-source drop-in replacement for a postgres read-replica, powered by duckdb’s columnar compute engine. It’s very fast. And it looks like postgres.",
+   "url": "https://masondata.ai/",
+   "source_title": "Show HN: Mason – A lightweight Postgres read-replica, built on columnar storage",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50630294",
+   "hn_points": 114,
+   "hn_comments": 23,
+   "published": "2026-11-24T16:11:52+00:00",
+   "score": 5.311,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The KL Divergence Is Never Negative, Except in PyTorch",
+   "kicker": "",
+   "summary": "A Kullback--Leibler (KL) divergence is never negative, yet PyTorch users have reported negative values for years, and the standard advice is to clamp them at zero. The sign is only the visible part of a silent failure.",
+   "url": "https://arxiv.org/abs/2611.30835",
+   "source_title": "The KL Divergence Is Never Negative, Except in PyTorch",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50629962",
+   "hn_points": 97,
+   "hn_comments": 40,
+   "published": "2026-11-24T15:50:22+00:00",
+   "score": 5.277,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.comentr.com/technology/01M88DWQ0R4NCMYR17AFEWRG1F",
+   "source_title": "Gemini refused to give me the lyrics to Twinkle Twinkle Little Star",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50638320",
+   "hn_points": 226,
+   "hn_comments": 176,
+   "published": "2026-11-25T04:03:33+00:00",
+   "score": 6.232,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic breaks below $83 IPO price",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-24/anthropic-breaks-below-83-ipo-price-in-premarket-trading",
+   "source_title": "Anthropic breaks below $83 IPO price",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50627836",
+   "hn_points": 436,
+   "hn_comments": 809,
+   "published": "2026-11-24T13:23:47+00:00",
+   "score": 6.223,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.marginalia.nu/log/a_141_marginalia_update/",
+   "source_title": "Marginalia Search, Money, C++, Rust, AI, Stuff",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50638220",
+   "hn_points": 229,
+   "hn_comments": 82,
+   "published": "2026-11-25T03:47:42+00:00",
+   "score": 6.136,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI reveals they solved VP ≠ VNP before Anthropic",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/openai/math/tree/main/preprints/VP-and-VNP-are-different-November-23-2026",
+   "source_title": "OpenAI reveals they solved VP ≠ VNP before Anthropic",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50632756",
+   "hn_points": 100,
+   "hn_comments": 98,
+   "published": "2026-11-24T18:55:12+00:00",
+   "score": 5.474,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Ex-Nvidia partner Megaspeed hit with U.S. Commerce Department export ban",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.upi.com/Top_News/US/2026/11/24/NVIDIA-partner-Megaspeed/1701795520063/",
+   "source_title": "Ex-Nvidia partner Megaspeed hit with U.S. Commerce Department export ban",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50630245",
+   "hn_points": 132,
+   "hn_comments": 68,
+   "published": "2026-11-24T16:08:29+00:00",
+   "score": 5.236,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "kicker": "",
+   "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+   "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+   "source_title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T13:07:53+00:00",
+   "score": 3.949,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How iFood scales coding agents across 15,000 repositories",
+   "kicker": "",
+   "summary": "The Remote Agents Platform turned engineering tasks into API calls: teams delegate the work, execution takes place in a remote sandbox, and the result comes back as a merge request.",
+   "url": "https://openai.com/business/customer-stories/ifood",
+   "source_title": "How iFood scales coding agents across 15,000 repositories",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T00:00:00+00:00",
+   "score": 3.675,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "How Gemini is changing the game for Golden State's organization and fans",
+   "kicker": "",
+   "summary": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+   "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+   "source_title": "How Gemini is changing the game for Golden State's organization and fans.",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T16:00:00+00:00",
+   "score": 3.508,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+   "kicker": "",
+   "summary": "Running video generation models locally can be challenging when model weights and intermediate data exceed available GPU memory.",
+   "url": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/",
+   "source_title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T18:44:05+00:00",
+   "score": 2.265,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
+   "kicker": "",
+   "summary": "Market data arrives as a stream of trades and quotes: every execution, bid, and ask, timestamped to the microsecond.",
+   "url": "https://developer.nvidia.com/blog/prepare-market-data-for-forecasting-with-nvidia-megatron-core/",
+   "source_title": "Prepare Market Data for Forecasting with NVIDIA Megatron Core",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T17:00:00+00:00",
+   "score": 2.229,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+   "source_title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-25T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
+   "kicker": "",
+   "summary": "Where Winds Meet moves between distant mountain landscapes, bustling streets, and quiet moments with its characters.",
+   "url": "https://developer.nvidia.com/blog/qa-how-everstone-brings-where-winds-meet-to-life-with-nvidia-dlss-5/",
+   "source_title": "Q&A: How Everstone Brings Where Winds Meet to Life with NVIDIA DLSS 5",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T14:00:00+00:00",
+   "score": 2.167,
+   "written_by": "rules",
+   "section": "infra"
+  }
+ ],
+ "stats": {
+  "items": 262,
+  "clusters": 47,
+  "enriched": 25,
+  "ai_by_model": {},
+  "rule_based": 26
+ }
+}

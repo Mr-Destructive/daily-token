@@ -1,0 +1,441 @@
+{
+ "format": 2,
+ "date": "2026-11-18",
+ "generated_at": "2026-12-12T13:39:11+00:00",
+ "brief": "25 stories from 4 sources.",
+ "stories": [
+  {
+   "headline": "Introducing GPT-6.2 Astra and Sol",
+   "kicker": "",
+   "summary": "Introducing GPT-6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
+   "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+   "source_title": "Introducing GPT-6.2 Astra and Sol",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50535230",
+   "hn_points": 1348,
+   "hn_comments": 869,
+   "published": "2026-11-17T17:45:00+00:00",
+   "score": 10.427,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Google's AI answers reducing search traffic by 40%",
+   "kicker": "",
+   "summary": "Google's AI answers are taking clicks from websites in the search results. In a randomized experiment, researchers hid AI Overviews from some US desktop users. Comparing them with users who still saw Overviews shows that an Overview cuts clicks to outside websites by about 40%.",
+   "url": "https://revscope.co/blog/search-seo-geo-2026/",
+   "source_title": "Google's AI answers reducing search traffic by 40%",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50540178",
+   "hn_points": 715,
+   "hn_comments": 564,
+   "published": "2026-11-18T00:17:58+00:00",
+   "score": 7.004,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+   "kicker": "",
+   "summary": "Harvard study: AI coding agents raised code output 30 percent; finished work did not measurably rise, and getting code through review took 49 percent longer.",
+   "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+   "source_title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50538303",
+   "hn_points": 334,
+   "hn_comments": 471,
+   "published": "2026-11-17T21:16:12+00:00",
+   "score": 6.455,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "MAI Code 2 and Code 2 Flash",
+   "kicker": "",
+   "summary": "MAI Code 2 and MAI Code 2 Flash: t wo new coding models built for everyday enterprise coding tasks, delivering leading performance at a fraction of the cost of competing models.",
+   "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+   "source_title": "MAI Code 2 and Code 2 Flash",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50535885",
+   "hn_points": 422,
+   "hn_comments": 172,
+   "published": "2026-11-17T18:25:13+00:00",
+   "score": 6.407,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Energy-Based Reasoners: 385x more efficient inference",
+   "kicker": "",
+   "summary": "One learned energy refines, stops and selects. Over 99% Sudoku-Extreme accuracy with 1.8M parameters, up to 345x fewer inference FLOPs than EqR at comparable accuracy.",
+   "url": "https://energy-based-reasoners.github.io/",
+   "source_title": "Energy-Based Reasoners: 385x more efficient inference",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50543989",
+   "hn_points": 317,
+   "hn_comments": 60,
+   "published": "2026-11-18T09:29:32+00:00",
+   "score": 6.339,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "AI is killing All About Berlin",
+   "kicker": "",
+   "summary": "",
+   "url": "https://nicolasbouliane.com/blog/death-by-ai",
+   "source_title": "AI is killing All About Berlin",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50542705",
+   "hn_points": 823,
+   "hn_comments": 711,
+   "published": "2026-11-18T06:47:26+00:00",
+   "score": 7.156,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude was trained on protein sequences at scale",
+   "kicker": "",
+   "summary": "A next-amino-acid test on little-studied proteins finds that the latest Claude models were trained on protein sequences at scale. Other frontier models show no sign of it.",
+   "url": "http://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/",
+   "source_title": "Claude was trained on protein sequences at scale",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50541619",
+   "hn_points": 181,
+   "hn_comments": 77,
+   "published": "2026-11-18T03:47:43+00:00",
+   "score": 5.986,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Cerebras Disaggregated Inference",
+   "kicker": "",
+   "summary": "Cerebras pairs AMD GPUs for prefill with wafer-scale decode to deliver 5× more tokens per megawatt without reducing token generation speed.",
+   "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
+   "source_title": "Cerebras Disaggregated Inference",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50540472",
+   "hn_points": 109,
+   "hn_comments": 27,
+   "published": "2026-11-18T00:56:23+00:00",
+   "score": 5.487,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Nvidia stopped disclosing Singapore sales as revenues hit $104B",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf",
+   "source_title": "Nvidia stopped disclosing Singapore sales as revenues hit $104B",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50534631",
+   "hn_points": 671,
+   "hn_comments": 300,
+   "published": "2026-11-17T17:12:06+00:00",
+   "score": 6.435,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Nvidia Chair Harvey Jones says board doesn't intend to reinstate Huang as CEO",
+   "kicker": "",
+   "summary": "Nvidia released fiscal third-quarter 2027 results on Tuesday, followed by its first earnings call since Huang's departure.",
+   "url": "https://www.cnbc.com/2026/11/17/nvidia-nvda-earnings-report-q3-2027.html",
+   "source_title": "Nvidia Chair Harvey Jones says board doesn't intend to reinstate Huang as CEO",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50538942",
+   "hn_points": 56,
+   "hn_comments": 47,
+   "published": "2026-11-17T22:08:34+00:00",
+   "score": 5.099,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Advancing computer-use agents for healthcare teams",
+   "kicker": "",
+   "summary": "Healthcare is fragmented, and teams often need to move information between systems manually before a patient can get care.",
+   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams/",
+   "source_title": "Advancing computer-use agents for healthcare teams",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50535898",
+   "hn_points": 53,
+   "hn_comments": 32,
+   "published": "2026-11-17T18:26:05+00:00",
+   "score": 4.94,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Baidu, Xiaomi CEOs warn of growing gap between AI hype and returns",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.scmp.com/tech/big-tech/article/3374774/baidu-xiaomi-ceos-warn-growing-gap-between-ai-hype-and-returns",
+   "source_title": "Baidu, Xiaomi CEOs warn of growing gap between AI hype and returns",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50531751",
+   "hn_points": 191,
+   "hn_comments": 258,
+   "published": "2026-11-17T14:19:59+00:00",
+   "score": 5.894,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Not Everything Needs an LLM",
+   "kicker": "",
+   "summary": "",
+   "url": "https://newsletter.posthog.com/p/decision-models",
+   "source_title": "Not Everything Needs an LLM",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50535740",
+   "hn_points": 188,
+   "hn_comments": 75,
+   "published": "2026-11-17T18:16:18+00:00",
+   "score": 5.807,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "TrnRT: An open-source LLM inference engine for AWS Trainium",
+   "kicker": "Show HN",
+   "summary": "Hi HN, Sanchit here from RunAnywhere (YC W26). We just open-sourced TrnRT: Trainium RunTime, our inference engine for AWS Trainium. We started 3 weeks back, and currently we’re able to serve and run GLM 5.3 flash (FP8) on AWS trn2.48xlarge, and will bring more models support soon.",
+   "url": "https://github.com/RunanywhereAI/trnrt",
+   "source_title": "Show HN: TrnRT – An open-source LLM inference engine for AWS Trainium",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50533270",
+   "hn_points": 54,
+   "hn_comments": 8,
+   "published": "2026-11-17T16:01:04+00:00",
+   "score": 4.731,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Human.md",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.human-md.ai/",
+   "source_title": "Human.md",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50537962",
+   "hn_points": 125,
+   "hn_comments": 77,
+   "published": "2026-11-17T20:47:36+00:00",
+   "score": 5.616,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Bank CEOs, NSA Tell Congress That AI-Driven Patches Are Behind Outages",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.washingtonsun.com/technology/bank-ceos-nsa-tell-congress-ai-driven-patches-behind-outages",
+   "source_title": "Bank CEOs, NSA Tell Congress That AI-Driven Patches Are Behind Outages",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50540836",
+   "hn_points": 98,
+   "hn_comments": 58,
+   "published": "2026-11-18T01:45:11+00:00",
+   "score": 5.537,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Jensen Huang says he’s open to returning in first statement since resignation",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.cnbc.com/2026/11/17/nvidia-jensen-huang-statement.html",
+   "source_title": "Jensen Huang says he’s open to returning in first statement since resignation",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50534044",
+   "hn_points": 100,
+   "hn_comments": 198,
+   "published": "2026-11-17T16:40:38+00:00",
+   "score": 5.518,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Tencent Hy4 Flash",
+   "kicker": "",
+   "summary": "",
+   "url": "https://hy.tencent.ai/research/hy4-flash",
+   "source_title": "Tencent Hy4 Flash",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50538184",
+   "hn_points": 176,
+   "hn_comments": 27,
+   "published": "2026-11-17T21:06:08+00:00",
+   "score": 5.396,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The silent consensus",
+   "kicker": "",
+   "summary": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
+   "url": "https://openai.com/index/the-silent-consensus",
+   "source_title": "The silent consensus",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-18T10:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Research acceleration: The jagged frontier",
+   "kicker": "",
+   "summary": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+   "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+   "source_title": "Research acceleration: The jagged frontier",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-18T08:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+   "kicker": "",
+   "summary": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
+   "url": "https://openai.com/business/customer-stories/sumitomo-life",
+   "source_title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-18T08:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Regulatory Capture by Anthropic Through METR",
+   "kicker": "",
+   "summary": "",
+   "url": "https://nitter.cf/kevinnbass/status/2099621874279817638",
+   "source_title": "Regulatory Capture by Anthropic Through METR",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50530450",
+   "hn_points": 140,
+   "hn_comments": 76,
+   "published": "2026-11-17T12:21:57+00:00",
+   "score": 5.207,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Put Gemini to work for you",
+   "kicker": "",
+   "summary": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+   "source_title": "Put Gemini to work for you",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-17T17:00:00+00:00",
+   "score": 3.529,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
+   "kicker": "",
+   "summary": "Agentic workloads, long documents, and large codebases are pushing context lengths from tens of thousands of tokens to hundreds of thousands.",
+   "url": "https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/",
+   "source_title": "Co-Designing Sparse Attention for Efficient Long-Context Inference",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-17T17:30:00+00:00",
+   "score": 2.24,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Integrating QPUs into Supercomputing Centers Using Slurm HRES Plugins",
+   "kicker": "",
+   "summary": "Quantum processors are being integrated into supercomputing centers worldwide.",
+   "url": "https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins/",
+   "source_title": "Integrating QPUs into Supercomputing Centers Using Slurm HRES Plugins",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-17T17:00:00+00:00",
+   "score": 2.229,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 298,
+  "clusters": 56,
+  "enriched": 27,
+  "ai_by_model": {},
+  "rule_based": 25
+ }
+}

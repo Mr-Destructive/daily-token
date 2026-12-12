@@ -1,0 +1,423 @@
+{
+ "format": 2,
+ "date": "2026-11-06",
+ "generated_at": "2026-12-12T13:37:31+00:00",
+ "brief": "24 stories from 5 sources.",
+ "stories": [
+  {
+   "headline": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
+   "kicker": "",
+   "summary": "Cuban says he has been seeing his own face in scammy AI-generated ads for nonexistent diabetes cures.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/mark-cuban-says-facebook-knowingly-213000020.html",
+   "source_title": "Cuban: Facebook knowingly runs AI deepfake scam ads; docs say $16B fraud revenue",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50385870",
+   "hn_points": 525,
+   "hn_comments": 233,
+   "published": "2026-11-05T23:09:57+00:00",
+   "score": 6.678,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The Hackintosh Reborn",
+   "kicker": "",
+   "summary": "A \"Hackintosh\" is the feat of running macOS on non-Apple hardware, and has a history dating back to the late 1980s. Almost a decade ago, I released a hackintosh guide on running macOS 10.14 through a VM with an x86 host.",
+   "url": "https://www.naut.ca/blog/2026/11/05/the-hackintosh-reborn-with-ai/",
+   "source_title": "The Hackintosh Reborn",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50383057",
+   "hn_points": 414,
+   "hn_comments": 270,
+   "published": "2026-11-05T19:08:22+00:00",
+   "score": 6.469,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "I struggle to believe that AI R&D is ingenious",
+   "kicker": "",
+   "summary": "Comment by Arjun Panickssery - I struggle to believe at an intuitive level that autonomous R&D is so ingenious. I have been monitoring a few side projects: 1. Building a new SOTA engine for Scrabble (current SOTA is not really a neural-network method and doesn't beat the strongest human player) 2.",
+   "url": "https://www.lesswrong.com/posts/DALNiKBjMGMF8grme/arjun-panickssery-s-shortform?commentId=fJtaHHHfx45tD7BSL",
+   "source_title": "I struggle to believe that AI R&D is ingenious",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50388513",
+   "hn_points": 221,
+   "hn_comments": 225,
+   "published": "2026-11-06T05:19:04+00:00",
+   "score": 6.277,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Inkling 2 Small",
+   "kicker": "",
+   "summary": "Today we are introducing the second generation of Inkling models with the release of Inkling 2 Small.",
+   "url": "https://thinkingmachines.ai/news/inkling-2-small/",
+   "source_title": "Inkling 2 Small",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50386338",
+   "hn_points": 298,
+   "hn_comments": 92,
+   "published": "2026-11-06T00:00:24+00:00",
+   "score": 6.232,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "MCP Explained",
+   "kicker": "",
+   "summary": "Every MCP message on the wire, step by step. Transports, auth, tools, sampling, tasks, tool search and codemode. By Runlayer.",
+   "url": "https://mcp-explained.com/",
+   "source_title": "MCP Explained",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50379249",
+   "hn_points": 348,
+   "hn_comments": 136,
+   "published": "2026-11-05T14:08:35+00:00",
+   "score": 6.171,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Hungary: Communist-era files released, up to 60k former agents revealed",
+   "kicker": "",
+   "summary": "Hungary released communist-era secret police files Wednesday, identifying up to 60,000 informants, a path for Hungary in reckoning with its repressive past.",
+   "url": "https://www.euronews.com/2026/11/04/hungary-communist-era-files-opened-up-to-60000-former-agents-revealed",
+   "source_title": "Hungary: Communist-era files released, up to 60k former agents revealed",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50383163",
+   "hn_points": 241,
+   "hn_comments": 74,
+   "published": "2026-11-05T19:16:34+00:00",
+   "score": 5.976,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Claude Code sends your email address to websites",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/anthropics/claude-code/issues/107757",
+   "source_title": "Claude Code sends your email address to websites",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50385272",
+   "hn_points": 1616,
+   "hn_comments": 530,
+   "published": "2026-11-05T22:17:15+00:00",
+   "score": 6.957,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI for scientific discovery: How researchers use Claude",
+   "kicker": "",
+   "summary": "We analyzed 207,000 research sessions to learn how Claude is used in science, why some tasks get more use than others, and how AI could speed up discovery.",
+   "url": "https://www.anthropic.com/research/how-researchers-use-claude",
+   "source_title": "AI for scientific discovery: How researchers use Claude",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50389990",
+   "hn_points": 103,
+   "hn_comments": 39,
+   "published": "2026-11-06T09:13:30+00:00",
+   "score": 5.604,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Rivet (YC W23): Scale and Orchestrate Agents on S3",
+   "kicker": "Launch HN",
+   "summary": "Hey HN, this is Nathan and Nicholas from Rivet (https://rivet.dev), a fast, high-density, and scalable orchestrator for agentic workloads using the actor model. Rather than running a heavyweight sandbox per agent, each agent gets a lightweight actor backed by S3.",
+   "url": "https://github.com/rivet-dev/rivet",
+   "source_title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50381687",
+   "hn_points": 123,
+   "hn_comments": 60,
+   "published": "2026-11-05T17:17:42+00:00",
+   "score": 5.502,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "OpenAI to acquire Pierre Computer Company",
+   "kicker": "",
+   "summary": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code.",
+   "url": "https://openai.com/index/openai-to-acquire-pierre/",
+   "source_title": "OpenAI to acquire Pierre Computer Company",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50366863",
+   "hn_points": 266,
+   "hn_comments": 94,
+   "published": "2026-11-04T15:21:21+00:00",
+   "score": 5.485,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Closed AI models dominate the price-performance frontier",
+   "kicker": "",
+   "summary": "At almost every budget, the best AI model you can buy is closed. An open-weight model wins at just 3% of price points, down from 41% in June.",
+   "url": "https://village.dev/blog/closed-ai-models-now-dominate-the-price-performance-frontier/",
+   "source_title": "Closed AI models dominate the price-performance frontier",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50387546",
+   "hn_points": 77,
+   "hn_comments": 75,
+   "published": "2026-11-06T02:49:56+00:00",
+   "score": 5.447,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Vibe Coding Keypad",
+   "kicker": "",
+   "summary": "Speed up your AI workflow with the Keychron F4 HE 8K Vibe Coding Keypad. Set four keys to send prompts, accept edits, or start voice input with a single press.",
+   "url": "https://www.keychron.com/products/keychron-f4-he-8k-vibe-coding-keypad",
+   "source_title": "Vibe Coding Keypad",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50381302",
+   "hn_points": 93,
+   "hn_comments": 61,
+   "published": "2026-11-05T16:43:16+00:00",
+   "score": 5.323,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A primer on GPUs and kernel optimization",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nabo.dev/blogs/kernel-primer",
+   "source_title": "A primer on GPUs and kernel optimization",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50386246",
+   "hn_points": 191,
+   "hn_comments": 26,
+   "published": "2026-11-05T23:48:04+00:00",
+   "score": 5.797,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Nasdaq Sinks 5% as Investors Retreat from AI Trade After Election",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-05-2026",
+   "source_title": "Nasdaq Sinks 5% as Investors Retreat from AI Trade After Election",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50382179",
+   "hn_points": 163,
+   "hn_comments": 193,
+   "published": "2026-11-05T18:00:01+00:00",
+   "score": 5.537,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "My psychophysics as a bilateral cochlear implant user",
+   "kicker": "",
+   "summary": "",
+   "url": "https://claude.ai/artifact/L8qsMc3SorytGW3LA81nYf",
+   "source_title": "My psychophysics as a bilateral cochlear implant user",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50381033",
+   "hn_points": 189,
+   "hn_comments": 95,
+   "published": "2026-11-05T16:21:12+00:00",
+   "score": 5.501,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Building a Multi-Agent System from Scratch: Architecture Patterns",
+   "kicker": "",
+   "summary": "",
+   "url": "https://kadhar.dev/blog/multi-agent-systems-from-scratch",
+   "source_title": "Building a Multi-Agent System from Scratch: Architecture Patterns",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50380658",
+   "hn_points": 106,
+   "hn_comments": 45,
+   "published": "2026-11-05T15:51:57+00:00",
+   "score": 5.346,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/finance/major-investors-are-skeptical-anthropic-ipo-can-achieve-1-5-trillion-valuation-ca965d8b’",
+   "source_title": "Major Investors Are Skeptical Anthropic IPO Can Achieve $1.5T Valuation",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50386597",
+   "hn_points": 91,
+   "hn_comments": 108,
+   "published": "2026-11-06T00:31:11+00:00",
+   "score": 5.246,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "App Store 2026 in numbers: AI, pricing, abandoned apps",
+   "kicker": "",
+   "summary": "",
+   "url": "https://obelisk.club/research/app-store-2026",
+   "source_title": "App Store 2026 in numbers: AI, pricing, abandoned apps",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50389448",
+   "hn_points": 61,
+   "hn_comments": 55,
+   "published": "2026-11-06T07:59:19+00:00",
+   "score": 5.034,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "kicker": "",
+   "summary": "Gemini Omni 1.2 Flash brings native 15-second video generation and editing, stronger consistency, and 30% lower pricing.",
+   "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
+   "source_title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-05T17:05:16+00:00",
+   "score": 4.031,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "kicker": "",
+   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+   "source_title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-06T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Configure, Certify, and Operate Kubernetes GPU Clusters with NVIDIA DSX OS",
+   "kicker": "",
+   "summary": "One underperforming GPU can slow an entire distributed training job.",
+   "url": "https://developer.nvidia.com/blog/configure-certify-and-operate-kubernetes-gpu-clusters-with-nvidia-dsx-os/",
+   "source_title": "Configure, Certify, and Operate Kubernetes GPU Clusters with NVIDIA DSX OS",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-05T17:00:00+00:00",
+   "score": 2.229,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Five Ways NVIDIA Co-Design Maximizes the Value of Every Byte in the AI Factory",
+   "kicker": "",
+   "summary": "In an AI factory, high bandwidth memory (HBM)is the fastest, most expensive, and most contested memory tier.",
+   "url": "https://developer.nvidia.com/blog/five-ways-nvidia-co-design-maximizes-the-value-of-every-byte-in-the-ai-factory/",
+   "source_title": "Five Ways NVIDIA Co-Design Maximizes the Value of Every Byte in the AI Factory",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-05T16:00:00+00:00",
+   "score": 2.208,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Detecting signs of hypertension using wearable sensors",
+   "kicker": "",
+   "summary": "",
+   "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
+   "source_title": "Detecting signs of hypertension using wearable sensors",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-05T16:01:08+00:00",
+   "score": 2.709,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Agile Deliberation: How AI helps humans define the gray areas",
+   "kicker": "",
+   "summary": "",
+   "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
+   "source_title": "Agile Deliberation: How AI helps humans define the gray areas",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-04T18:07:05+00:00",
+   "score": 2.252,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 287,
+  "clusters": 52,
+  "enriched": 36,
+  "ai_by_model": {},
+  "rule_based": 24
+ }
+}

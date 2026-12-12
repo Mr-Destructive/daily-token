@@ -1,0 +1,630 @@
+{
+ "format": 2,
+ "date": "2026-12-10",
+ "generated_at": "2026-12-12T13:41:57+00:00",
+ "brief": "36 stories from 8 sources.",
+ "stories": [
+  {
+   "headline": "Nvidia just issued a slew of new warnings about problems with its business",
+   "kicker": "",
+   "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source_title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "sources": [
+    "TechCrunch",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50831621",
+   "hn_points": 161,
+   "hn_comments": 93,
+   "published": "2026-12-10T00:38:14+00:00",
+   "score": 8.874,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Try your Google AI Ultra plan in eligible coding agents",
+   "kicker": "",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "source_title": "Try your Google AI Ultra plan in eligible coding agents",
+   "sources": [
+    "Google",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50830140",
+   "hn_points": 95,
+   "hn_comments": 107,
+   "published": "2026-12-09T22:30:00+00:00",
+   "score": 8.529,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "kicker": "",
+   "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source_title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "sources": [
+    "TechCrunch",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50835918",
+   "hn_points": 16,
+   "hn_comments": 6,
+   "published": "2026-12-09T21:48:56+00:00",
+   "score": 7.106,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Theta: A foundation model trained on neural network weights directly",
+   "kicker": "",
+   "summary": "Theta: the first foundation model of neural networks, by Weight Space Labs.",
+   "url": "https://weightspacelabs.ai/theta/",
+   "source_title": "Theta – A foundation model trained on neural network weights directly",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50823377",
+   "hn_points": 605,
+   "hn_comments": 208,
+   "published": "2026-12-09T14:59:58+00:00",
+   "score": 6.579,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "kicker": "",
+   "summary": "I had six bricked Google WiFi pucks. Claude was sure five of them needed a $30 SPI programmer and an older coreboot that nobody publishes. I was poking around the open case looking for any other angle when I noticed a silver screw with a conductive washer next to the H1 chip.",
+   "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+   "source_title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50835309",
+   "hn_points": 212,
+   "hn_comments": 94,
+   "published": "2026-12-10T08:34:00+00:00",
+   "score": 6.153,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "kicker": "",
+   "summary": "Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges, the first open weight model to reach this capability level.",
+   "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "source_title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50826435",
+   "hn_points": 461,
+   "hn_comments": 157,
+   "published": "2026-12-08T20:25:01+00:00",
+   "score": 5.99,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic announces Explore, a Claude artifacts app store",
+   "kicker": "",
+   "summary": "Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "source_title": "Anthropic announces Explore, a Claude artifacts app store",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50829443",
+   "hn_points": 161,
+   "hn_comments": 124,
+   "published": "2026-12-09T21:50:25+00:00",
+   "score": 5.852,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "DeepSeek weighs $250B IPO, filing by February",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+   "source_title": "DeepSeek weighs $250B IPO, filing by February",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50836838",
+   "hn_points": 470,
+   "hn_comments": 441,
+   "published": "2026-12-10T11:40:19+00:00",
+   "score": 6.536,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "A bill to provide for federal oversight of frontier AI",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "source_title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50833479",
+   "hn_points": 446,
+   "hn_comments": 353,
+   "published": "2026-12-10T04:24:35+00:00",
+   "score": 6.442,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "AI's water use is colossal: scientists are now revealing just how big",
+   "kicker": "",
+   "summary": "Data centres already devour vast quantities of water and consumption is only going to increase.",
+   "url": "https://www.nature.com/articles/d41586-026-04017-8",
+   "source_title": "AI's water use is colossal – scientists are now revealing just how big",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50824941",
+   "hn_points": 59,
+   "hn_comments": 57,
+   "published": "2026-12-09T16:43:20+00:00",
+   "score": 5.042,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "NearAuth: Your phone being next to your laptop is the second factor",
+   "kicker": "Show HN",
+   "summary": "Sign-in checks once. NearAuth.ai keeps checking all day that each employee's own phone is next to their own computer, with nothing to type or approve.",
+   "url": "https://nearauth.ai/continuous-authentication",
+   "source_title": "Show HN: NearAuth – Your phone being next to your laptop is the second factor",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50829555",
+   "hn_points": 40,
+   "hn_comments": 51,
+   "published": "2026-12-09T21:57:34+00:00",
+   "score": 4.905,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic tries to block Claude from being used to crack security systems",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+   "source_title": "Anthropic tries to block Claude from being used to crack security systems",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50825328",
+   "hn_points": 235,
+   "hn_comments": 204,
+   "published": "2026-12-09T07:42:20+00:00",
+   "score": 5.851,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "I Love the Nvidia Scandal",
+   "kicker": "",
+   "summary": "The Nvidia story is a strange and terrible hydra, causing massive cognitive dissonance for terrible people in a country being devoured by artifice.",
+   "url": "https://karlbode.com/i-love-the-nvidia-scandal/",
+   "source_title": "I Love the Nvidia Scandal",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50833365",
+   "hn_points": 30,
+   "hn_comments": 7,
+   "published": "2026-12-10T04:08:17+00:00",
+   "score": 4.62,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+   "kicker": "",
+   "summary": "",
+   "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
+   "source_title": "ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50828710",
+   "hn_points": 97,
+   "hn_comments": 40,
+   "published": "2026-12-09T20:56:23+00:00",
+   "score": 5.383,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Additional privacy information for Australian users",
+   "kicker": "",
+   "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+   "url": "https://openai.com/policies/au-privacy-information",
+   "source_title": "Additional privacy information for Australian users",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T12:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Reconstructing molecular structures with AI",
+   "kicker": "",
+   "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "source_title": "Reconstructing molecular structures with AI",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T08:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+   "source_title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50823054",
+   "hn_points": 119,
+   "hn_comments": 177,
+   "published": "2026-12-09T14:33:33+00:00",
+   "score": 5.264,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+   "kicker": "",
+   "summary": "Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November.",
+   "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
+   "source_title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50828418",
+   "hn_points": 22,
+   "hn_comments": 4,
+   "published": "2026-12-09T20:36:24+00:00",
+   "score": 4.22,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Microsoft enabling surveillance of Palestinians via Dutch data center",
+   "kicker": "",
+   "summary": "Rights groups are filing a request for a privacy probe into biometric data of Palestinians they say is held in the Netherlands.",
+   "url": "https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/",
+   "source_title": "Microsoft enabling surveillance of Palestinians via Dutch data center",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50824891",
+   "hn_points": 30,
+   "hn_comments": 1,
+   "published": "2026-12-09T16:40:31+00:00",
+   "score": 4.201,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The Last Boring Slide",
+   "kicker": "",
+   "summary": "",
+   "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
+   "source_title": "The Last Boring Slide",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50829626",
+   "hn_points": 89,
+   "hn_comments": 85,
+   "published": "2026-12-09T22:02:28+00:00",
+   "score": 5.15,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/apple-aiml-research/ml-simplefold",
+   "source_title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50834275",
+   "hn_points": 73,
+   "hn_comments": 5,
+   "published": "2026-12-10T06:20:01+00:00",
+   "score": 5.15,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia 10Q",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
+   "source_title": "Nvidia 10Q",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50829695",
+   "hn_points": 89,
+   "hn_comments": 55,
+   "published": "2026-12-09T22:07:02+00:00",
+   "score": 5.096,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "kicker": "",
+   "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+   "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+   "source_title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T18:00:00+00:00",
+   "score": 4.05,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "kicker": "",
+   "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T16:00:00+00:00",
+   "score": 4.008,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "kicker": "",
+   "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+   "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "source_title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T02:00:00+00:00",
+   "score": 3.717,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Former product chief at X launches trust infrastructure startup called Foil",
+   "kicker": "",
+   "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+   "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "source_title": "Former product chief at X launches trust infrastructure startup called Foil",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T22:26:39+00:00",
+   "score": 3.643,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "kicker": "",
+   "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+   "source_title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T21:15:28+00:00",
+   "score": 3.618,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "We’re co-designing an AI research assistant for policymakers",
+   "kicker": "",
+   "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+   "source_title": "We’re co-designing an AI research assistant for policymakers.",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T17:00:00+00:00",
+   "score": 3.529,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Zerostack Client SDK: the Unix-like library for building agents",
+   "kicker": "",
+   "summary": "",
+   "url": "https://crates.io/crates/zerostack-client-sdk",
+   "source_title": "Zerostack Client SDK – the Unix-like library for building agents",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50829799",
+   "hn_points": 35,
+   "hn_comments": 4,
+   "published": "2026-12-09T22:15:10+00:00",
+   "score": 4.527,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "kicker": "",
+   "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.",
+   "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "source_title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T14:54:05+00:00",
+   "score": 3.485,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Fraud prevention as a catalyst for growth",
+   "kicker": "",
+   "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.",
+   "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "source_title": "Fraud prevention as a catalyst for growth",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T14:22:13+00:00",
+   "score": 3.474,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "kicker": "",
+   "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots, and return Europe to its former industrial glory.",
+   "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+   "source_title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T08:00:00+00:00",
+   "score": 3.3,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "kicker": "",
+   "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.",
+   "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+   "source_title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T22:45:59+00:00",
+   "score": 3.149,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+   "kicker": "",
+   "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+   "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+   "source_title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T21:00:00+00:00",
+   "score": 3.112,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Quoting Claude Model 4",
+   "kicker": "",
+   "summary": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it.",
+   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+   "source_title": "Quoting Claude Model 4",
+   "sources": [
+    "Simon Willison"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-10T07:35:15+00:00",
+   "score": 3.1,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+   "kicker": "",
+   "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "source_title": "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T14:30:39+00:00",
+   "score": 2.977,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 273,
+  "clusters": 70,
+  "enriched": 24,
+  "ai_by_model": {},
+  "rule_based": 36
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "format": 2,
+ "date": "2026-11-03",
+ "generated_at": "2026-12-12T13:37:03+00:00",
+ "brief": "22 stories from 4 sources.",
+ "stories": [
+  {
+   "headline": "Astra can read and write weights to improve Qwen",
+   "kicker": "",
+   "summary": "We find that frontier LLMs are surprisingly good at natively reading and writing neural network weights much like code, sometimes with tools such as a Python kernel and sometimes from the raw weights alone.",
+   "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+   "source_title": "Astra can read and write weights to improve Qwen",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50341174",
+   "hn_points": 2971,
+   "hn_comments": 900,
+   "published": "2026-11-02T18:21:28+00:00",
+   "score": 6.944,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The SEC Should Block Anthropic's IPO to Protect the Public",
+   "kicker": "",
+   "summary": "If Anthropic goes public, workers, retail investors, and retirees will be left holding the bag when its bills come due, writes Matt Scherer.",
+   "url": "https://www.techpolicy.press/the-sec-should-block-anthropics-ipo-to-protect-the-public/",
+   "source_title": "The SEC Should Block Anthropic's IPO to Protect the Public",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50344919",
+   "hn_points": 406,
+   "hn_comments": 324,
+   "published": "2026-11-02T22:30:47+00:00",
+   "score": 6.551,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The Lisp curse, now coming to your ecosystem",
+   "kicker": "",
+   "summary": "The LISP curse is often quoted as the reason why so few libraries and reusable components exist for LISP dialects.",
+   "url": "https://javahippie.net/programming/llm/2026/03/05/the-lisp-curse-coming-to-your-ecosystem.html",
+   "source_title": "The Lisp curse, now coming to your ecosystem",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50349667",
+   "hn_points": 242,
+   "hn_comments": 219,
+   "published": "2026-11-03T08:59:31+00:00",
+   "score": 6.343,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
+   "kicker": "",
+   "summary": "Anthropic's IPO filing reveals a striking milestone: Its internal AI usage is now valued above employee compensation.",
+   "url": "https://www.businessinsider.com/anthropic-claude-internal-ai-use-exceeds-employee-pay-tokens-2026-11",
+   "source_title": "Anthropic's internal AI use, at retail prices, now exceeds its employee pay",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50339494",
+   "hn_points": 353,
+   "hn_comments": 274,
+   "published": "2026-11-02T16:40:29+00:00",
+   "score": 6.323,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Scaling Git at OpenAI",
+   "kicker": "",
+   "summary": "How OpenAI built Pando, a Git-compatible backend designed for the scale of development that Codex makes possible.",
+   "url": "https://openai.com/index/scaling-git-at-openai/",
+   "source_title": "Scaling Git at OpenAI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50345924",
+   "hn_points": 272,
+   "hn_comments": 182,
+   "published": "2026-11-02T23:47:56+00:00",
+   "score": 6.26,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic's growth just flattened",
+   "kicker": "",
+   "summary": "Anthropic shared high-level Q3 financials with investors yesterday, report the NYT’s Andrew Ross Sorkin, Lauren Hirsch, and Sri Muppidi. At first glance, this number seems astonishing. And, in one sense, it is.",
+   "url": "https://www.regenerator1.com/p/anthropics-growth-just-flattened",
+   "source_title": "Anthropic's growth just flattened",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50344958",
+   "hn_points": 228,
+   "hn_comments": 278,
+   "published": "2026-11-02T22:33:20+00:00",
+   "score": 6.182,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Oracle files to sell $20B in new stock, bonds to finance AI buildout",
+   "kicker": "",
+   "summary": "Oracle filed plans on Monday to issue new shares and more debt to finance its artificial intelligence buildout.",
+   "url": "https://www.cnbc.com/2026/11/02/oracle-files-to-sell-20-billion-in-new-stock-bonds-to-finance-ai-buildout.html",
+   "source_title": "Oracle files to sell $20B in new stock, bonds to finance AI buildout",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50342284",
+   "hn_points": 200,
+   "hn_comments": 176,
+   "published": "2026-11-02T19:27:37+00:00",
+   "score": 5.979,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Momentic (YC W24): Agents that catch bugs by using your app",
+   "kicker": "Launch HN",
+   "summary": "Hey HN, we’re Wei-Wei and Jeff. We’re building Momentic, QA agents that autonomously plan, explore, and bug-bash controls and user flows in your web, iOS, Android, and (soon) desktop apps to catch bugs.",
+   "url": "https://momentic.ai/",
+   "source_title": "Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50339913",
+   "hn_points": 168,
+   "hn_comments": 136,
+   "published": "2026-11-02T17:05:25+00:00",
+   "score": 5.791,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "AI delivers 'zero financial payoff' to most companies, Apollo economist says",
+   "kicker": "",
+   "summary": "\"Despite massive investments and widespread hype around artificial intelligence, the technology has delivered zero financial payoff to corporate America outside of tech.\"",
+   "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
+   "source_title": "AI delivers 'zero financial payoff' to most companies, Apollo economist says",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50330456",
+   "hn_points": 247,
+   "hn_comments": 255,
+   "published": "2026-11-01T22:10:45+00:00",
+   "score": 5.712,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "LLMs are not superhuman at reading and writing neural network weights",
+   "kicker": "",
+   "summary": "A recent paper argues that frontier LLMs can work with neural network weights directly. This seems superhuman, but it isn’t.",
+   "url": "https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/",
+   "source_title": "LLMs are not superhuman at reading and writing neural network weights",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50344861",
+   "hn_points": 152,
+   "hn_comments": 23,
+   "published": "2026-11-02T22:26:53+00:00",
+   "score": 5.615,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Anthropic IPO filing: $1.7B quarterly payroll, about $107K per employee monthly",
+   "kicker": "",
+   "summary": "The filing, spotted by Business Insider, shows that Anthropic recorded more than $1.7 billion in personnel expenses from July through to September.",
+   "url": "https://www.techspot.com/news/114428-anthropic-ipo-filing-reveals-17-billion-quarterly-personnel.html",
+   "source_title": "Anthropic IPO filing: $1.7B quarterly payroll, about $107K per employee monthly",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50350560",
+   "hn_points": 84,
+   "hn_comments": 102,
+   "published": "2026-11-03T11:16:07+00:00",
+   "score": 5.605,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Last night an AI agent performed brain surgery on a mouse",
+   "kicker": "",
+   "summary": "We gave it 19 gene therapy vectors in a spreadsheet, a mouse model of epilepsy, access to a motorize surgery rig with cameras and one goal: reduce seizures. It picked the drug. It picked the brain region.",
+   "url": "https://twitter.com/OcanaSantero/status/2115442964574908902",
+   "source_title": "Last night an AI agent performed brain surgery on a mouse",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50336138",
+   "hn_points": 144,
+   "hn_comments": 118,
+   "published": "2026-11-02T12:50:59+00:00",
+   "score": 5.591,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia: open-source auto-ontology",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/NVIDIA/auto-ontology",
+   "source_title": "Nvidia – open-source auto-ontology",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50348962",
+   "hn_points": 292,
+   "hn_comments": 140,
+   "published": "2026-11-03T07:04:50+00:00",
+   "score": 6.398,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Agentic backdoors via pretraining poisoning",
+   "kicker": "",
+   "summary": "Large language models are pretrained on vast, uncurated corpora scraped from the public web. This creates a security risk from attackers who plant poisoned content in the pretraining data.",
+   "url": "https://arxiv.org/abs/2610.37741",
+   "source_title": "Agentic backdoors via pretraining poisoning",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50341334",
+   "hn_points": 109,
+   "hn_comments": 31,
+   "published": "2026-11-02T18:30:58+00:00",
+   "score": 5.37,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
+   "kicker": "",
+   "summary": "",
+   "url": "https://arstechnica.com/gadgets/2026/10/fujifilm-to-boost-tape-production-5x-as-ai-fuels-archiving-demand/",
+   "source_title": "Fujifilm to boost tape production 5x as AI fuels archiving demand",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50336918",
+   "hn_points": 537,
+   "hn_comments": 232,
+   "published": "2026-11-02T14:02:42+00:00",
+   "score": 6.201,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Egoless Mathematics in the AI Era",
+   "kicker": "",
+   "summary": "",
+   "url": "https://terrytao.wordpress.com/2026/11/02/egoless-mathematics-in-the-ai-era/",
+   "source_title": "Egoless Mathematics in the AI Era",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50341736",
+   "hn_points": 186,
+   "hn_comments": 166,
+   "published": "2026-11-02T18:54:44+00:00",
+   "score": 5.916,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Basically no one is using AI agents for their DoorDash orders",
+   "kicker": "",
+   "summary": "",
+   "url": "https://arstechnica.com/ai/2026/10/doordash-says-outside-ai-agents-have-only-led-to-hundreds-of-orders-so-far/",
+   "source_title": "Basically no one is using AI agents for their DoorDash orders",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50338474",
+   "hn_points": 178,
+   "hn_comments": 336,
+   "published": "2026-11-02T15:48:45+00:00",
+   "score": 5.617,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Jobless tech workers are being left out of San Francisco's AI boom",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bloomberg.com/news/features/2026-09-17/san-francisco-s-ai-wealth-boom-skirts-engineers-as-openai-anthropic-ipos-near",
+   "source_title": "Jobless tech workers are being left out of San Francisco's AI boom",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50337454",
+   "hn_points": 188,
+   "hn_comments": 259,
+   "published": "2026-11-02T14:40:05+00:00",
+   "score": 5.592,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Diagnose Distributed AI Workload Failures with NVIDIA Attribution",
+   "kicker": "",
+   "summary": "In distributed AI workloads, a single error can produce a cascade of symptoms.",
+   "url": "https://developer.nvidia.com/blog/diagnose-distributed-ai-workload-failures-with-nvidia-attribution/",
+   "source_title": "Diagnose Distributed AI Workload Failures with NVIDIA Attribution",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-02T23:39:34+00:00",
+   "score": 2.368,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "CWE-bench v2: More coverage, quality, and transparency",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/cwe-bench",
+   "source_title": "CWE-bench v2: More coverage, quality, and transparency",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-03T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Transformers Model Integration Contracts",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/transformers-mic",
+   "source_title": "Transformers Model Integration Contracts",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-03T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "India floats AI plan under which ‘The model travels to the data, rather than the data travelling to the model’",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theregister.com/public-sector/2026/11/02/india-floats-ai-plan-under-which-the-model-travels-to-the-data-rather-than-the-data-travelling-to-the-model/5306872",
+   "source_title": "India floats AI plan under which ‘The model travels to the data, rather than the data travelling to the model’",
+   "sources": [
+    "The Register"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-02T04:39:50+00:00",
+   "score": 2.772,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 237,
+  "clusters": 39,
+  "enriched": 29,
+  "ai_by_model": {},
+  "rule_based": 22
+ }
+}

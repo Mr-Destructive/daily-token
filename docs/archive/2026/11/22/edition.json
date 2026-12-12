@@ -1,0 +1,338 @@
+{
+ "format": 2,
+ "date": "2026-11-22",
+ "generated_at": "2026-12-12T13:39:46+00:00",
+ "brief": "19 stories from 2 sources.",
+ "stories": [
+  {
+   "headline": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+   "kicker": "",
+   "summary": "A case study of Anthropic’s total power use and emissions. We find the company could emit 32 million metric tons of carbon dioxide in 2028.",
+   "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
+   "source_title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50597612",
+   "hn_points": 1044,
+   "hn_comments": 1013,
+   "published": "2026-11-22T08:57:34+00:00",
+   "score": 7.202,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Data Processing Incidents on Inference Providers",
+   "kicker": "",
+   "summary": "OpenRouter off-boarded three providers, removed 125 endpoints from Zero Data Retention eligibility, and notified potentially affected customers after canary token research on inference providers.",
+   "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+   "source_title": "Data Processing Incidents on Inference Providers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50595554",
+   "hn_points": 297,
+   "hn_comments": 99,
+   "published": "2026-11-22T02:14:14+00:00",
+   "score": 6.286,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Mythology of Conscious AI",
+   "kicker": "",
+   "summary": "Why consciousness is more likely a property of life than of computation and why creating conscious, or even conscious-seeming AI, is a bad idea.",
+   "url": "https://www.noemamag.com/the-mythology-of-conscious-ai/",
+   "source_title": "The Mythology of Conscious AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50595537",
+   "hn_points": 181,
+   "hn_comments": 572,
+   "published": "2026-11-22T02:10:02+00:00",
+   "score": 6.212,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
+   "kicker": "",
+   "summary": "Existing studies on gender bias in LLMs have largely focused on stereotypes, occupational associations, or explicit harmful outputs. In this work, we ask whether LLMs apply consistent response standards to the same negative behavior under matched male-actor and female-actor conditions.",
+   "url": "https://arxiv.org/abs/2606.14068",
+   "source_title": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50597743",
+   "hn_points": 95,
+   "hn_comments": 78,
+   "published": "2026-11-22T09:18:36+00:00",
+   "score": 5.644,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Pandex: Official European Law for AI Agents, over MCP",
+   "kicker": "",
+   "summary": "Legal data API and MCP server for AI agents: official legislation and case law, with every past version and citation. Europe is live, the world is next.",
+   "url": "https://www.pandex.io",
+   "source_title": "Pandex – Official European Law for AI Agents, over MCP",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50593481",
+   "hn_points": 141,
+   "hn_comments": 38,
+   "published": "2026-11-21T20:47:41+00:00",
+   "score": 5.599,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "AI Supply Chain Security: What Canary Tokens Found",
+   "kicker": "",
+   "summary": "We seeded two million AI prompts with canary tokens and found three provider breaches, prompt theft, and ignored Zero Data Retention settings.",
+   "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+   "source_title": "AI Supply Chain Security: What Canary Tokens Found",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50596511",
+   "hn_points": 111,
+   "hn_comments": 23,
+   "published": "2026-11-22T05:11:43+00:00",
+   "score": 5.566,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Muru: AI-assisted Rust server for Python apps by mod_WSGI's creator",
+   "kicker": "",
+   "summary": "Graham Dumpleton started mod_wsgi 20 years ago, and has been thinking about the ideal way to serve Python web applications in production ever since.",
+   "url": "https://simonwillison.net/2026/Nov/21/muru/",
+   "source_title": "Muru – AI-assisted Rust server for Python apps by mod_WSGI's creator",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50597959",
+   "hn_points": 81,
+   "hn_comments": 12,
+   "published": "2026-11-22T09:57:01+00:00",
+   "score": 5.314,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Together.ai: Prompt Leakage for Requests",
+   "kicker": "",
+   "summary": "We are notifying customers about a security incident involving a subset of prompts submitted to Together AI’s serverless inference service in June and July 2026.",
+   "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+   "source_title": "Together.ai: Prompt Leakage for Requests",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50595816",
+   "hn_points": 49,
+   "hn_comments": 11,
+   "published": "2026-11-22T03:07:27+00:00",
+   "score": 4.942,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Upload2Shell (CVE-2026-125396)",
+   "kicker": "",
+   "summary": "",
+   "url": "https://pwn.ai/upload2shell",
+   "source_title": "Upload2Shell (CVE-2026-125396)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50592097",
+   "hn_points": 154,
+   "hn_comments": 78,
+   "published": "2026-11-21T18:29:29+00:00",
+   "score": 5.696,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "A Slinky on an Escalator Is a Weirdly Good Test of LLM Intelligence",
+   "kicker": "",
+   "summary": "29 models from 7 labs try the same prompt: a rainbow slinky walking down an up escalator with real physics.",
+   "url": "https://morethanamachine.com/posts/slinky-escalator-benchmark/",
+   "source_title": "A Slinky on an Escalator Is a Weirdly Good Test of LLM Intelligence",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50597156",
+   "hn_points": 31,
+   "hn_comments": 8,
+   "published": "2026-11-22T07:31:41+00:00",
+   "score": 4.693,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Current Efforts Aren't Enough to Slow the AI Cyber Virus",
+   "kicker": "",
+   "summary": "Despite unprecedented efforts to patch vulnerabilities, AI is helping attackers exploit bugs faster than defenders can fix them. With policy responses lagging, we see the pressures lining up for the cyber epidemic to worsen.",
+   "url": "https://www.bridgewater.com/research-and-insights/current-efforts-arent-enough-to-slow-the-ai-cyber-virus",
+   "source_title": "Current Efforts Aren't Enough to Slow the AI Cyber Virus",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50595940",
+   "hn_points": 30,
+   "hn_comments": 12,
+   "published": "2026-11-22T03:28:48+00:00",
+   "score": 4.67,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Perplexity and Intelligence",
+   "kicker": "",
+   "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
+   "url": "https://openai.com/index/perplexity-and-intelligence",
+   "source_title": "Perplexity and Intelligence",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-22T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "International UN talks on controlling use of autonomous weapons collapse",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/technology/2026/nov/21/international-talks-control-ai-autonomous-weapons-collapse",
+   "source_title": "International UN talks on controlling use of autonomous weapons collapse",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50594564",
+   "hn_points": 50,
+   "hn_comments": 38,
+   "published": "2026-11-21T23:10:21+00:00",
+   "score": 5.026,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Since last year, we asked: \"What if AI solved the Riemann Hypothesis?\"",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
+   "source_title": "Since last year, we asked: \"What if AI solved the Riemann Hypothesis?\"",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50595812",
+   "hn_points": 50,
+   "hn_comments": 18,
+   "published": "2026-11-22T03:06:35+00:00",
+   "score": 5.014,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI People Are Extremely Rich",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.noahpinion.blog/p/ai-people-are-very-very-very-very",
+   "source_title": "AI People Are Extremely Rich",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50598277",
+   "hn_points": 26,
+   "hn_comments": 7,
+   "published": "2026-11-22T10:35:49+00:00",
+   "score": 4.575,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Anyone can easily use private, open weight models",
+   "kicker": "",
+   "summary": "",
+   "url": "https://micahflee.com/heres-how-anyone-can-easily-use-private-open-weight-models/",
+   "source_title": "Anyone can easily use private, open weight models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50588396",
+   "hn_points": 29,
+   "hn_comments": 8,
+   "published": "2026-11-21T12:11:54+00:00",
+   "score": 4.283,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "By attacking Chinese Al industry, the US has burst its own Al bubble",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.china-translated.com/p/by-attacking-chinese-ai-industry",
+   "source_title": "By attacking Chinese Al industry, the US has burst its own Al bubble",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50598681",
+   "hn_points": 17,
+   "hn_comments": 3,
+   "published": "2026-11-22T11:35:11+00:00",
+   "score": 4.238,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "A few hours ago Google DeepMind created a math horizon repo",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/google-deepmind/math-horizon",
+   "source_title": "A few hours ago Google DeepMind created a math horizon repo",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50582629",
+   "hn_points": 47,
+   "hn_comments": 32,
+   "published": "2026-11-20T21:42:21+00:00",
+   "score": 4.136,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/finance/stocks/anthropics-ipo-bust-punctuates-4-trillion-ai-wipeout-on-wall-street-f1f1ec90",
+   "source_title": "Anthropic's IPO Bust Deepens $4T AI Wipeout on Wall Street",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50582280",
+   "hn_points": 67,
+   "hn_comments": 5,
+   "published": "2026-11-20T21:18:46+00:00",
+   "score": 4.118,
+   "written_by": "rules",
+   "section": "business"
+  }
+ ],
+ "stats": {
+  "items": 185,
+  "clusters": 24,
+  "enriched": 18,
+  "ai_by_model": {},
+  "rule_based": 19
+ }
+}

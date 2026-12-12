@@ -1,0 +1,373 @@
+{
+ "format": 2,
+ "date": "2026-10-28",
+ "generated_at": "2026-12-12T13:36:12+00:00",
+ "brief": "21 stories from 4 sources.",
+ "stories": [
+  {
+   "headline": "Build specialized multimodal models with LFM3",
+   "kicker": "",
+   "summary": "LFM3 is our new generation of Liquid Foundation Models (LFMs), built to be the starting point for specialized intelligence. It brings text, vision, audio, omni, and decision models onto one shared backbone, all in the 2B parameter range.",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+   "source_title": "Build specialized multimodal models with LFM3",
+   "sources": [
+    "Hugging Face",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50262229",
+   "hn_points": 173,
+   "hn_comments": 67,
+   "published": "2026-10-27T17:04:50+00:00",
+   "score": 8.217,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Anthropic trained Claude on illegally obtained Stanford professors' books",
+   "kicker": "",
+   "summary": "The AI company pirated at least 10 Stanford academics’ work in a $1.5 billion copyright settlement.",
+   "url": "https://stanforddaily.com/2026/10/27/professors-books-pirated-to-train-claude/",
+   "source_title": "Anthropic trained Claude on illegally obtained Stanford professors' books",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50260814",
+   "hn_points": 608,
+   "hn_comments": 298,
+   "published": "2026-10-27T15:28:26+00:00",
+   "score": 6.639,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Survival LLM: AI assistant and emergency library that runs on your own computer",
+   "kicker": "",
+   "summary": "A free AI assistant and survival library (1.5 million offline articles) that runs on your own computer, with no internet. Shows the source of every answer. Mac and Windows.",
+   "url": "https://www.brangus.io/survival-llm",
+   "source_title": "Survival LLM: AI assistant and emergency library that runs on your own computer",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50264853",
+   "hn_points": 546,
+   "hn_comments": 205,
+   "published": "2026-10-27T19:55:06+00:00",
+   "score": 6.617,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Police are using AI to pull over drivers for 'suspicious' behavior",
+   "kicker": "",
+   "summary": "The ACLU warns that police are using license plate data to track drivers and pull them over based on supposedly suspicious travel patterns.",
+   "url": "https://gizmodo.com/police-are-using-ai-to-pull-over-drivers-for-suspicious-behavior-2000831220",
+   "source_title": "Police are using AI to pull over drivers for 'suspicious' behavior",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50261819",
+   "hn_points": 401,
+   "hn_comments": 313,
+   "published": "2026-10-27T16:40:15+00:00",
+   "score": 6.417,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Early progress on accelerating drug development with Claude",
+   "kicker": "",
+   "summary": "Over the past several months, we’ve partnered with six organizations to accelerate curing disease. We’ve also started drug discovery efforts of our own, including programs for rare childhood forms of muscular dystrophy. In this post, we provide an update on our progress.",
+   "url": "https://www.anthropic.com/research/early-progress-drug-development",
+   "source_title": "Early progress on accelerating drug development with Claude",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50265609",
+   "hn_points": 328,
+   "hn_comments": 352,
+   "published": "2026-10-27T20:50:42+00:00",
+   "score": 6.398,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Amazon Is Gutting Its AI Division After Sustained Failure",
+   "kicker": "",
+   "summary": "Amazon is gutting its AI labs and funneling its resources into a new project headed by a noted AI robotics guru.",
+   "url": "https://futurism.com/artificial-intelligence/amazon-ai-division-failure-nova",
+   "source_title": "Amazon Is Gutting Its AI Division After Sustained Failure",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50261589",
+   "hn_points": 387,
+   "hn_comments": 293,
+   "published": "2026-10-27T16:25:30+00:00",
+   "score": 6.382,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Classification of Finite Simple Groups Formalized in Lean",
+   "kicker": "",
+   "summary": "A complete formalization in Lean of the first-generation proof of the classification of finite simple groups, with every logical step checked by Lean’s kernel.",
+   "url": "https://cfsg.axiommath.ai/",
+   "source_title": "Classification of Finite Simple Groups Formalized in Lean",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50261647",
+   "hn_points": 243,
+   "hn_comments": 79,
+   "published": "2026-10-27T16:29:02+00:00",
+   "score": 5.932,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "OpenAI's agents talked to each other through the CPU Cache",
+   "kicker": "",
+   "summary": "OpenAI now trains its most powerful models without internet access, after an internal research model exploited a DNS misconfiguration in September and reached the open internet. In controlled tests, AI agents still found ways to communicate covertly through side channels.",
+   "url": "https://the-decoder.com/openais-isolated-ai-agents-found-ways-to-talk-to-each-other-through-cpu-cache/",
+   "source_title": "OpenAI's agents talked to each other through the CPU Cache",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50251200",
+   "hn_points": 362,
+   "hn_comments": 253,
+   "published": "2026-10-26T21:24:18+00:00",
+   "score": 5.926,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Is my data used for model training?",
+   "kicker": "",
+   "summary": "By default, we will not use your inputs or outputs from our commercial products (e.g. Claude for Work, Anthropic API, Claude Gov, etc.) to train our models.",
+   "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+   "source_title": "Is my data used for model training?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50259406",
+   "hn_points": 225,
+   "hn_comments": 122,
+   "published": "2026-10-27T13:56:15+00:00",
+   "score": 5.888,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Here be monsters: What do you still need to know when agents do the work?",
+   "kicker": "",
+   "summary": "AI agents write code faster than anyone can read it. What engineers still need: fundamentals, breadth, and the willingness to dive in when it breaks.",
+   "url": "https://blog.adrq.dev/here-be-monsters-what-do-you-still-need-to-know-when-agents-do-the-work",
+   "source_title": "Here be monsters: What do you still need to know when agents do the work?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50258868",
+   "hn_points": 213,
+   "hn_comments": 107,
+   "published": "2026-10-27T13:23:22+00:00",
+   "score": 5.827,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI promised less work. I've never worked more",
+   "kicker": "",
+   "summary": "",
+   "url": "https://oioannou.com/blog/ai-promised-less-work/",
+   "source_title": "AI promised less work. I've never worked more",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50257325",
+   "hn_points": 689,
+   "hn_comments": 666,
+   "published": "2026-10-27T11:08:14+00:00",
+   "score": 6.729,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Reviewers rarely talk about reliability. Owners bring it up twice as often",
+   "kicker": "",
+   "summary": "Across 653 products in 19 categories, Reddit owners bring up reliability and support in 13% of their opinions, YouTube reviewers in 7%. On apps, 71% of owner opinions are negative. Data to download.",
+   "url": "https://www.bettascore.ai/research/reliability-reviewers-vs-owners",
+   "source_title": "Reviewers rarely talk about reliability. Owners bring it up twice as often",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50266780",
+   "hn_points": 113,
+   "hn_comments": 105,
+   "published": "2026-10-27T22:31:15+00:00",
+   "score": 5.631,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Artificial Analysis Intelligence Index v5",
+   "kicker": "",
+   "summary": "Index v5 features 2 new benchmarks and 3 upgrades.",
+   "url": "https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5",
+   "source_title": "Artificial Analysis Intelligence Index v5",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50268868",
+   "hn_points": 96,
+   "hn_comments": 85,
+   "published": "2026-10-28T03:06:22+00:00",
+   "score": 5.602,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Wikipedia's Cleanup of AI-Generated Content",
+   "kicker": "",
+   "summary": "",
+   "url": "https://spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup",
+   "source_title": "Wikipedia's Cleanup of AI-Generated Content",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50257326",
+   "hn_points": 524,
+   "hn_comments": 240,
+   "published": "2026-10-27T11:08:15+00:00",
+   "score": 6.43,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Microsoft and Epic Games Suddenly Agree That AI Is Theft",
+   "kicker": "",
+   "summary": "The past four weeks have been something of a wake-up call for the video game industry. You’ve read the headlines, so you know the deal by now: AI advancements spearheaded by Claude Opus 5.5 have turned the world of coding on its axis.",
+   "url": "https://kotaku.com/now-that-the-shoe-is-on-the-other-foot-microsoft-and-epic-games-suddenly-agree-that-ai-is-theft-2000749316",
+   "source_title": "Microsoft and Epic Games Suddenly Agree That AI Is Theft",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50271271",
+   "hn_points": 71,
+   "hn_comments": 40,
+   "published": "2026-10-28T10:10:58+00:00",
+   "score": 5.384,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Qwen has alter egos triggered by flipping a single neuron",
+   "kicker": "",
+   "summary": "Every MLP neuron of open language models, pushed alone up and down, then asked “Who are you?”. Search the replies or open any neuron.",
+   "url": "https://qwen-neurons-site.vercel.app/",
+   "source_title": "Qwen has alter egos triggered by flipping a single neuron",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50266910",
+   "hn_points": 60,
+   "hn_comments": 60,
+   "published": "2026-10-27T22:42:51+00:00",
+   "score": 5.183,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Specification First Agentic Development Plugin and Prove",
+   "kicker": "Show HN",
+   "summary": "Implemented agent smith since start 2026 with over 1000 specifications which lead to about 500k lines of code. The procedure with that spec-first works well. How do you do it?",
+   "url": "https://spec-first.dev/",
+   "source_title": "Show HN: Specification First Agentic Development Plugin and Prove",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50260571",
+   "hn_points": 34,
+   "hn_comments": 32,
+   "published": "2026-10-27T15:12:20+00:00",
+   "score": 4.609,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Expanding our partnership with GSA to bring Claude to all levels of government",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+   "source_title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50266701",
+   "hn_points": 51,
+   "hn_comments": 37,
+   "published": "2026-10-27T22:23:37+00:00",
+   "score": 5.018,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Genie 4: A new generation of world simulation",
+   "kicker": "",
+   "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
+   "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "source_title": "Genie 4: A new generation of world simulation",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-10-27T16:01:38+00:00",
+   "score": 4.009,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "She Worried About Cutting Her Medication Dose. ChatGPT Told Her to Push On",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/10/27/well/ai-chatgpt-medication-epilepsy-death.html",
+   "source_title": "She Worried About Cutting Her Medication Dose. ChatGPT Told Her to Push On",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50263012",
+   "hn_points": 72,
+   "hn_comments": 27,
+   "published": "2026-10-27T17:49:47+00:00",
+   "score": 4.789,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "kicker": "",
+   "summary": "We introduce a sleep phase in continual learning, enabling large language models to continuously integrate new facts and enhance reasoning while mitigating catastrophic forgetting or static knowledge cutoffs. Modern LLMs achieve impressive performance via pre-training and in-context learning (ICL).",
+   "url": "https://research.google/blog/the-sleep-framework-a-new-way-for-llms-to-retain-knowledge-in-continual-learning/",
+   "source_title": "The sleep framework: A new way for LLMs to retain knowledge in continual learning",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-10-27T17:35:00+00:00",
+   "score": 3.041,
+   "written_by": "rules",
+   "section": "business"
+  }
+ ],
+ "stats": {
+  "items": 276,
+  "clusters": 42,
+  "enriched": 36,
+  "ai_by_model": {},
+  "rule_based": 21
+ }
+}

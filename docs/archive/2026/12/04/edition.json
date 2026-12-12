@@ -1,0 +1,576 @@
+{
+ "format": 2,
+ "date": "2026-12-04",
+ "generated_at": "2026-12-12T13:41:09+00:00",
+ "brief": "33 stories from 8 sources.",
+ "stories": [
+  {
+   "headline": "I quit big tech to build with AI",
+   "kicker": "",
+   "summary": "Author here.",
+   "url": "https://drawsolve.com/blog/building-with-ai",
+   "source_title": "I quit big tech to build with AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50754860",
+   "hn_points": 890,
+   "hn_comments": 504,
+   "published": "2026-12-04T00:55:48+00:00",
+   "score": 7.005,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How far behind are open-weight models?",
+   "kicker": "",
+   "summary": "A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores.",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "source_title": "How far behind are open-weight models?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50748168",
+   "hn_points": 832,
+   "hn_comments": 633,
+   "published": "2026-12-03T16:22:57+00:00",
+   "score": 6.857,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "kicker": "",
+   "summary": "OpenAI is struggling to hit a recent fundraising target even after lowering it, as investors continue to be skeptical about its spending.",
+   "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+   "source_title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50756365",
+   "hn_points": 375,
+   "hn_comments": 349,
+   "published": "2026-12-04T04:14:12+00:00",
+   "score": 6.632,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "kicker": "",
+   "summary": "The full 748-billion-parameter model at its release precision, served by the Axel Engine on one machine with a single 24 GB RTX 4090 and one CPU socket. We filmed the run and published the receipt.",
+   "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+   "source_title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50751970",
+   "hn_points": 410,
+   "hn_comments": 106,
+   "published": "2026-12-03T20:30:54+00:00",
+   "score": 6.371,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Redmond WA Police secretly implemented AI mass surveillance",
+   "kicker": "",
+   "summary": "Secretive implementation of the AXON FUSUS real time surveillance center.",
+   "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+   "source_title": "Redmond WA Police secretly implemented AI mass surveillance",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50752383",
+   "hn_points": 266,
+   "hn_comments": 241,
+   "published": "2026-12-03T20:58:47+00:00",
+   "score": 6.224,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Personal Finance in Claude",
+   "kicker": "",
+   "summary": "Ask Claude about your money and get straight answers from the accounts you connect.",
+   "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+   "source_title": "Personal Finance in Claude",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50754549",
+   "hn_points": 217,
+   "hn_comments": 214,
+   "published": "2026-12-04T00:23:05+00:00",
+   "score": 6.157,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Intellectual Debt After Generative AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "source_title": "Intellectual Debt After Generative AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50757517",
+   "hn_points": 750,
+   "hn_comments": 500,
+   "published": "2026-12-04T07:24:44+00:00",
+   "score": 7.11,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Transferring human thoughts into Qwen",
+   "kicker": "",
+   "summary": "Usually we only move internal signals between AI models. This time we trained a small adapter to map public brain recordings into Qwen, and it wrote back sentences a person only said in their head. It needs implanted electrodes and a willing speaker, so none of this works involuntarily.",
+   "url": "https://ruxytrace.com/research/thought-transfer/",
+   "source_title": "Transferring human thoughts into Qwen",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50745210",
+   "hn_points": 266,
+   "hn_comments": 137,
+   "published": "2026-12-03T13:20:42+00:00",
+   "score": 5.992,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Qwen4-35B-A3B",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "source_title": "Qwen4-35B-A3B",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50755448",
+   "hn_points": 1036,
+   "hn_comments": 254,
+   "published": "2026-12-04T02:12:12+00:00",
+   "score": 6.943,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Flux 3.1 Image",
+   "kicker": "",
+   "summary": "FLUX 3.1 Image is the fastest frontier image model in the world.",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "source_title": "Flux 3.1 Image",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50750293",
+   "hn_points": 188,
+   "hn_comments": 77,
+   "published": "2026-12-03T18:30:20+00:00",
+   "score": 5.815,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+   "kicker": "",
+   "summary": "The AI jobs apocalypse hasn't arrived yet, and you probably won't see it in Friday's nonfarm payrolls report for November. But there are growing signs of AI-driven damage to the job market beneath the surface.",
+   "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+   "source_title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50749819",
+   "hn_points": 118,
+   "hn_comments": 103,
+   "published": "2026-12-03T17:59:50+00:00",
+   "score": 5.561,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+   "source_title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50747624",
+   "hn_points": 569,
+   "hn_comments": 206,
+   "published": "2026-12-03T15:52:34+00:00",
+   "score": 6.559,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Mistral Crash Dynamics, aka Crashtral",
+   "kicker": "",
+   "summary": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+   "url": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "source_title": "Mistral Crash Dynamics, aka Crashtral",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50745806",
+   "hn_points": 177,
+   "hn_comments": 19,
+   "published": "2026-12-03T14:02:25+00:00",
+   "score": 5.508,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Stanford Lecture: Dr. Don Knuth: Claude and the Art of Computer Programming",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+   "source_title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50755200",
+   "hn_points": 273,
+   "hn_comments": 91,
+   "published": "2026-12-04T01:36:36+00:00",
+   "score": 6.211,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+   "kicker": "",
+   "summary": "The developer behind an unofficial GTA 6 PC port has allegedly been arrested after exploiting a vulnerability in Claude AI.",
+   "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+   "source_title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50746648",
+   "hn_points": 48,
+   "hn_comments": 17,
+   "published": "2026-12-03T14:56:10+00:00",
+   "score": 4.729,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Honeypots that hack the hacking agent back",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/NebuSec/ArtexPot",
+   "source_title": "Honeypots that hack the hacking agent back",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50752625",
+   "hn_points": 158,
+   "hn_comments": 53,
+   "published": "2026-12-03T21:20:34+00:00",
+   "score": 5.721,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI trails internal targets in year-end push to increase revenue",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+   "source_title": "OpenAI trails internal targets in year-end push to increase revenue",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50759372",
+   "hn_points": 63,
+   "hn_comments": 75,
+   "published": "2026-12-04T11:26:34+00:00",
+   "score": 5.393,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Sierra completes 3 months of work in 2 days with Codex",
+   "kicker": "",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "source_title": "Sierra completes 3 months of work in 2 days with Codex",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-04T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "kicker": "",
+   "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+   "url": "https://openai.com/business/customer-stories/intuit",
+   "source_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T14:00:00+00:00",
+   "score": 3.967,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "kicker": "",
+   "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+   "source_title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T21:38:30+00:00",
+   "score": 3.626,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "kicker": "",
+   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+   "source_title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T18:39:06+00:00",
+   "score": 3.564,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "3 Gemini holiday trends: and prompts to try",
+   "kicker": "",
+   "summary": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+   "source_title": "3 Gemini holiday trends — and prompts to try",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T14:00:00+00:00",
+   "score": 3.467,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Rethinking governance for AI at scale",
+   "kicker": "",
+   "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them.",
+   "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+   "source_title": "Rethinking governance for AI at scale",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T14:00:00+00:00",
+   "score": 3.467,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Building for two complementary modes of AI work",
+   "kicker": "",
+   "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy.",
+   "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+   "source_title": "Building for two complementary modes of AI work",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T14:00:00+00:00",
+   "score": 3.467,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/",
+   "source_title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50754174",
+   "hn_points": 59,
+   "hn_comments": 1,
+   "published": "2026-12-03T23:44:49+00:00",
+   "score": 4.449,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "BAIR at NeurIPS 2026",
+   "kicker": "",
+   "summary": "The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6-12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9-13.",
+   "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+   "source_title": "BAIR at NeurIPS 2026",
+   "sources": [
+    "Berkeley AI Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-04T09:00:00+00:00",
+   "score": 3.3,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "kicker": "",
+   "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory, from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches, he sees one thing.",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "source_title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T23:53:06+00:00",
+   "score": 2.673,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "kicker": "",
+   "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off.",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "source_title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T23:41:53+00:00",
+   "score": 2.669,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "kicker": "",
+   "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems.",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+   "source_title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T17:43:50+00:00",
+   "score": 2.544,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "The latest AI news we announced in November 2026",
+   "kicker": "",
+   "summary": "",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "source_title": "The latest AI news we announced in November 2026",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T17:00:00+00:00",
+   "score": 3.529,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Introducing mid-conversation instructions in the Gemini API",
+   "kicker": "",
+   "summary": "",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "source_title": "Introducing mid-conversation instructions in the Gemini API",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T18:00:00+00:00",
+   "score": 3.25,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+   "kicker": "",
+   "summary": "NVIDIA CUDA Tile enables you to write GPU kernels in terms of tiles instead of threads.",
+   "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+   "source_title": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T18:00:00+00:00",
+   "score": 2.25,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+   "kicker": "",
+   "summary": "Test the GPU stack without GPU hardware using NVIDIA Mokka, then run it on the NVIDIA DSX Air simulation platform.",
+   "url": "https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/",
+   "source_title": "How to Validate an AI Factory Software Stack Ahead of Hardware Delivery",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T17:56:44+00:00",
+   "score": 2.249,
+   "written_by": "rules",
+   "section": "infra"
+  }
+ ],
+ "stats": {
+  "items": 271,
+  "clusters": 60,
+  "enriched": 29,
+  "ai_by_model": {},
+  "rule_based": 33
+ }
+}

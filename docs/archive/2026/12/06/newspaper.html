@@ -1,113 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Daily Token</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
-    <style>
-        :root { --ink:#181512; --paper:#f8f3ea; --sep:#c4b8a4; --highlight:#7a2b1f; --muted:#756b5e; --box:#fffaf0; }
-        * { box-sizing:border-box; }
-        body { background:#c8c1b5; margin:0; font-family:'Source Serif 4',serif; color:var(--ink); line-height:1.35; }
-        .newspaper-container { background:var(--paper); max-width:1280px; margin:0 auto; padding:32px; box-shadow:0 18px 80px rgba(0,0,0,.22); min-height:100vh; transition:opacity .22s ease; }
-        .page-turn-out { opacity:0; }
-        header { text-align:center; border-bottom:6px double var(--ink); padding-bottom:18px; }
-        .masthead-title { font-family:'Playfair Display',serif; font-weight:900; font-size:5.4rem; letter-spacing:-2px; margin:0; text-transform:uppercase; }
-        .sub-masthead { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin-top:12px; padding:6px 0; font-family:'Oswald',sans-serif; text-transform:uppercase; font-size:.86rem; display:flex; justify-content:center; gap:28px; flex-wrap:wrap; }
-        nav.sticky-nav { position:sticky; top:0; background:var(--paper); z-index:100; text-align:center; padding:12px 0; border-bottom:1px solid var(--ink); margin-bottom:30px; }
-        .nav-item { text-decoration:none; color:var(--ink); font-family:'Oswald',sans-serif; font-size:.82rem; margin:0 10px; border-bottom:2px solid transparent; }
-        .nav-item.active { color:var(--highlight); border-color:var(--highlight); }
-        .page-title { text-align:center; border-bottom:3px solid var(--ink); line-height:.1em; margin:40px 0 26px; font-family:'Oswald',sans-serif; font-size:1.32rem; }
-        .page-title span { background:var(--paper); padding:0 22px; }
-        .section-sub-header { text-align:left; border-bottom:1px solid var(--sep); line-height:.1em; margin:28px 0 18px; font-family:'Oswald',sans-serif; font-size:.86rem; color:var(--highlight); letter-spacing:.06em; }
-        .section-sub-header span { background:var(--paper); padding-right:12px; }
-        .columns-3 { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:26px; margin-bottom:24px; }
-        .headline-sm { font-family:'Playfair Display',serif; font-size:1.42rem; line-height:1.14; margin:0 0 10px; }
-        .article a { color:inherit; text-decoration:none; }
-        .article a:hover { color:var(--highlight); }
-        .metadata { font-family:'Oswald',sans-serif; font-size:.72rem; color:var(--muted); margin-bottom:10px; letter-spacing:.04em; text-transform:uppercase; }
-        .metadata .source-link, .hn-link { color:var(--highlight); font-weight:700; }
-        .summary-sm { margin:0; font-size:.98rem; }
-        .news-img { width:100%; display:block; margin-bottom:14px; filter:grayscale(100%); border:1px solid #d7c9b2; transition:.25s; box-shadow:4px 4px 0 rgba(0,0,0,.05); }
-        .news-img:hover { filter:none; transform:translateY(-1px); }
-        .page-footer-nav { display:flex; justify-content:space-between; align-items:center; margin-top:36px; padding-top:14px; border-top:1px solid var(--ink); }
-        .nav-btn { font-family:'Oswald',sans-serif; color:var(--ink); text-decoration:none; border:1px solid var(--ink); padding:8px 14px; font-size:.82rem; }
-        .nav-btn:hover { background:var(--ink); color:#fff; }
-        .edition-nav { display:flex; justify-content:center; align-items:center; gap:20px; background:#e9e1d3; padding:10px; font-family:'Oswald',sans-serif; font-size:.78rem; border-bottom:1px solid #cdbfa8; flex-wrap:wrap; }
-        .edition-link { color:#574f46; text-decoration:none; }
-        .edition-link.disabled { color:#a69e93; }
-        .editors-note { margin-bottom:20px; padding:16px; border:1px solid #d6c8b0; font-style:italic; background:var(--box); border-left:4px solid var(--highlight); }
-        .editors-note .emphasis { color:var(--highlight); font-weight:700; }
-        .insights-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
-        .insight-card { padding:18px; border:1px solid #ded1bb; background:var(--box); }
-        .insight-author { font-family:'Oswald',sans-serif; font-size:.68rem; color:var(--highlight); margin-bottom:8px; border-bottom:1px solid #e3d8c7; padding-bottom:4px; text-transform:uppercase; }
-        .insight-headline { font-family:'Playfair Display',serif; font-size:1.34rem; margin:0 0 10px; }
-        .insight-summary { margin:0; }
-        .insight-footer { margin-top:12px; font-family:'Oswald',sans-serif; font-size:.78rem; }
-        .release-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
-        .release-card { border:1px solid #ded1bb; background:var(--box); padding:14px; }
-        .release-kicker { font-family:'Oswald',sans-serif; font-size:.68rem; letter-spacing:.08em; color:var(--highlight); text-transform:uppercase; }
-        .release-card h3 { font-family:'Playfair Display',serif; margin:6px 0 8px; }
-        .release-card p { margin:0; font-size:.95rem; }
-        .release-links { margin-top:10px; font-family:'Oswald',sans-serif; font-size:.75rem; }
-        .model-ledger-link { margin-top:14px; text-align:right; font-family:'Oswald',sans-serif; font-size:.84rem; }
-        .model-ledger-link a { color:var(--highlight); text-decoration:none; }
-        .empty-note { border:1px dashed #cab99f; padding:14px; background:#fff8ea; }
-        @media (max-width:1000px) {
-            .masthead-title { font-size:3rem; }
-            .columns-3, .insights-grid, .release-grid { grid-template-columns:1fr; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Token: Sunday, December 6, 2026</title>
+<meta name="description" content="The bitter lesson for agent memory">
+<link rel="alternate" type="application/rss+xml" title="The Daily Token" href="../../../../feed.xml">
+<style>
+:root{--ink:#1b1916;--paper:#fbf8f1;--rule:#cfc6b6;--muted:#6b6358;--accent:#8a2a1c;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#e9e4da;color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.5}
+a{color:inherit}
+.paper{max-width:1180px;margin:0 auto;background:var(--paper);padding:20px 40px 40px;min-height:100vh}
+.topnav,.bottomnav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+font-family:var(--sans);font-size:14px;color:var(--muted);padding:8px 0}
+.topnav{border-bottom:1px solid var(--rule)}
+.bottomnav{border-top:1px solid var(--rule);margin-top:32px}
+.topnav a,.bottomnav a{color:var(--ink);text-decoration:none;padding:6px 0}
+.topnav a:hover,.bottomnav a:hover{color:var(--accent);text-decoration:underline}
+.off{color:#aaa197}
+.masthead{text-align:center;padding:18px 0 10px;border-bottom:4px double var(--ink)}
+.masthead h1{font-size:clamp(40px,8vw,76px);line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
+.masthead h1 a{text-decoration:none}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:var(--sans);
+font-size:13px;letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--ink);margin-top:14px;padding-top:6px}
+.brief{font-family:var(--sans);font-size:15px;color:var(--muted);margin:14px 0 0;text-align:center}
+.front{margin-top:22px}
+.front .lead{max-width:860px;margin:0 auto 22px;text-align:center}
+.front .lead h2{font-size:clamp(28px,4.4vw,46px);line-height:1.1;margin:0 0 12px}
+.front .lead p.sum{font-size:21px;line-height:1.45;margin:0 auto 8px;max-width:760px}
+.front .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.front .row article{padding:14px 18px 4px;border-left:1px solid var(--rule)}
+.front .row article:first-child{border-left:0;padding-left:0}
+.front .row article:last-child{padding-right:0}
+h2,h3{font-weight:700;margin:0 0 6px}
+h3{font-size:22px;line-height:1.2}
+h2 a,h3 a{text-decoration:none}
+h2 a:hover,h3 a:hover{text-decoration:underline;color:var(--accent)}
+p.sum{margin:0 0 6px}
+.kicker{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.meta{font-family:var(--sans);font-size:13px;color:var(--muted)}
+.meta a{color:var(--muted)}
+.section{margin-top:28px}
+.section>h2{font-family:var(--sans);font-size:14px;letter-spacing:.12em;text-transform:uppercase;
+border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin:0 0 16px}
+.cols{column-count:3;column-gap:32px;column-rule:1px solid var(--rule)}
+.cols article{break-inside:avoid;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--rule)}
+.empty{font-size:20px;text-align:center;padding:60px 0;color:var(--muted)}
+.colophon{font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:18px;line-height:1.5}
+.archive h2{font-family:var(--sans);font-size:14px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding:6px 0;margin:28px 0 8px}
+.archive ol{list-style:none;padding:0;margin:0}
+.archive li{display:grid;grid-template-columns:11em 1fr;gap:16px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.archive li a.d{font-family:var(--sans);font-size:15px;font-weight:600;text-decoration:none}
+.archive li a.d:hover{color:var(--accent);text-decoration:underline}
+.archive .lead{color:var(--ink)}
+@media (max-width:900px){.cols{column-count:2}.front .row{grid-template-columns:repeat(2,minmax(0,1fr))}
+.front .row article:nth-child(3){border-left:0;padding-left:0}}
+@media (max-width:600px){body{font-size:17px}.paper{padding:10px 16px 28px}.cols{column-count:1}
+.front .lead{text-align:left}.front .lead p.sum{font-size:18px}
+.front .row{grid-template-columns:1fr}.front .row article{border-left:0;padding:12px 0 4px;border-bottom:1px solid var(--rule)}
+.topnav .off{display:none}.archive li{grid-template-columns:1fr;gap:2px}.dateline{justify-content:center}}
+</style>
 </head>
 <body>
-    <div class="edition-nav">
-        <a href="archive/2026/12/05/newspaper.html" class="edition-link">← PREVIOUS EDITION</a>
-        <span style="font-weight:700; color:#111;">EDITION: DEC 06, 2026</span>
-        <span class="edition-link disabled" aria-disabled="true">NEXT EDITION →</span>
-        <span style="color:#9b8f82">|</span>
-        <a href="archive/index.html" class="edition-link">FULL ARCHIVES</a>
-        <span style="color:#9b8f82">|</span>
-        <a href="model-releases.html" class="edition-link">MODEL RELEASES</a>
-    </div>
-    <div class="newspaper-container" id="newspaper-main">
-        <header>
-            <h1 class="masthead-title">The Daily Token</h1>
-            <div class="sub-masthead">
-                <span>PROMPT BAY</span>
-                <span>SUNDAY, DECEMBER 06, 2026</span>
-                <span>GLOBAL AI TECHNOLOGY REPORT</span>
-                <span>VOL. 2026.340</span>
-            </div>
-        </header>
-        <nav class="sticky-nav"><a href="javascript:void(0)" onclick="goToPage(1)" class="nav-item" id="nav-1">THE FRONT PAGE</a><a href="javascript:void(0)" onclick="goToPage(2)" class="nav-item" id="nav-2">AI & LLM OVERVIEW</a><a href="javascript:void(0)" onclick="goToPage(3)" class="nav-item" id="nav-3">MODEL RELEASE HISTORY</a><a href="javascript:void(0)" onclick="goToPage(4)" class="nav-item" id="nav-4">TOP INSIGHTS & ADVICE</a><a href="javascript:void(0)" onclick="goToPage(5)" class="nav-item" id="nav-5">LAB UPDATES & DARK SIDE</a></nav>
-        <main id="pages-wrapper"><div id="page-content-1" class="newspaper-page" style="display: block"><div class="page-title"><span>THE FRONT PAGE</span></div><div class='editors-note'><strong>EDITOR'S NOTE:</strong> A quiet day in AI. <span class='emphasis'>#General</span></div><div class="page-footer-nav"><span></span><a href="javascript:void(0)" onclick="goToPage(2)" class="nav-btn">NEXT →</a></div></div><div id="page-content-2" class="newspaper-page" style="display: none"><div class="page-title"><span>AI & LLM OVERVIEW</span></div><div class="columns-3"></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(1)" class="nav-btn">← PREVIOUS</a><a href="javascript:void(0)" onclick="goToPage(3)" class="nav-btn">NEXT →</a></div></div><div id="page-content-3" class="newspaper-page" style="display: none"><div class="page-title"><span>MODEL RELEASE HISTORY</span></div><div class="section-sub-header"><span>DAILY MODEL RELEASE LEDGER</span></div><div class="release-grid"><p class="empty-note">No confirmed model releases were detected for this edition date.</p></div><div class="model-ledger-link"><a href="model-releases.html">OPEN FULL MODEL RELEASE PAGE →</a></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(2)" class="nav-btn">← PREVIOUS</a><a href="javascript:void(0)" onclick="goToPage(4)" class="nav-btn">NEXT →</a></div></div><div id="page-content-4" class="newspaper-page" style="display: none"><div class="page-title"><span>TOP INSIGHTS & ADVICE</span></div><div class="insights-grid"></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(3)" class="nav-btn">← PREVIOUS</a><a href="javascript:void(0)" onclick="goToPage(5)" class="nav-btn">NEXT →</a></div></div><div id="page-content-5" class="newspaper-page" style="display: none"><div class="page-title"><span>LAB UPDATES & DARK SIDE</span></div><div class="columns-3"></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(4)" class="nav-btn">← PREVIOUS</a><span></span></div></div></main>
-        <footer style="text-align:center; padding:40px 0; font-family:'Oswald',sans-serif; border-top:4px double var(--ink); margin-top:70px;">THE DAILY TOKEN // REPORTING IN PUBLIC // &copy; 2026</footer>
-    </div>
-    <script>
-        let currentPage = 1;
-        function goToPage(pageNum) {
-            if (pageNum < 1 || pageNum > 5 || pageNum === currentPage) return;
-            const container = document.getElementById('newspaper-main');
-            container.classList.add('page-turn-out');
-            setTimeout(() => {
-                document.querySelectorAll('.newspaper-page').forEach(p => p.style.display = 'none');
-                document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-                document.getElementById(`page-content-${pageNum}`).style.display = 'block';
-                document.getElementById(`nav-${pageNum}`).classList.add('active');
-                currentPage = pageNum;
-                window.scrollTo(0, 0);
-                const url = new URL(window.location);
-                url.searchParams.set('page', pageNum);
-                window.history.pushState({}, '', url);
-                container.classList.remove('page-turn-out');
-            }, 220);
-        }
-        window.addEventListener('load', () => {
-            const params = new URLSearchParams(window.location.search);
-            const page = parseInt(params.get('page'));
-            if (page >= 1 && page <= 5) goToPage(page);
-            else document.getElementById('nav-1').classList.add('active');
-        });
-    </script>
+<div class="paper">
+<nav class="topnav"><a href="../../../../archive/2026/12/05/newspaper.html" rel="prev">&larr; Dec 5, 2026</a><span><a href="../../../../index.html">Today</a> · <a href="../../../../archive/index.html">Archive</a></span><a href="../../../../archive/2026/12/07/newspaper.html" rel="next">Dec 7, 2026 &rarr;</a></nav><header class="masthead"><h1><a href="../../../../index.html">The Daily Token</a></h1><div class="dateline"><span>Sunday, December 6, 2026</span><span>No. 313</span><span>AI news, collected daily</span></div></header><p class="brief">21 stories from 3 sources.</p><section class="front"><div class="lead"><article><h2><a href="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory">The bitter lesson for agent memory</a></h2><p class="sum">Letting an agent query its own event logs achieves SOTA in all major memory benchmarks and scales with intelligence.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50779419">717 points on HN</a></div></article></div><div class="row"><article><h3><a href="https://microsoft.ai/news/mai-transcribe-2-5/">MAI Transcribe 2.5: The new frontier of speech recognition</a></h3><p class="sum">Today we’re releasing MAI Transcribe 2.5. It outperforms MAI Transcribe 2, which is already one of the strongest speech recognition models available, across every dimension.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50780836">428 points on HN</a></div></article><article><h3><a href="https://mistral.ai/products/vibe/">Mistral Vibe: The coding agent for chonky codebases</a></h3><p class="sum">Vibe (formerly Le Chat) is Mistral&#x27;s AI chat and agent for work and code. Chat, think, search, write, code, and automate your most meaningful work.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50774578">489 points on HN</a></div></article><article><h3><a href="https://oleksgorpynich.com/blog/claude-drone">I gave Claude a $100 drone and some instructions</a></h3><p class="sum">Can Claude develop an &quot;Aerial Intelligence&quot; with the right harness?</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50778976">329 points on HN</a></div></article><article><h3><a href="https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/">Brazil Sends Google the Bill for YouTube&#x27;s Fake AI Doctors</a></h3><p class="sum">A São Paulo judge ordered Google to close 14 YouTube channels where invented physicians pitched cures to older Brazilians. The most revealing evidence of the danger came from viewers who said they stopped taking medication after watching the videos.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50777949">206 points on HN</a></div></article></div></section><section class="section"><h2>Releases &amp; Launches</h2><div class="cols"><article><h3><a href="https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d">OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o</a></h3><p class="sum">OpenRouter has endpoints labelled GPT-4 and GPT-3.5, but with Astra I found out that they actually go to GPT-4.1 mini/4o. Heads up for anyone doing research trying to replicate the many papers using GPT-4 or GPT-3.5. That is no longer possible (a general problem with research on older models).</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50779738">157 points on HN</a></div></article></div></section><section class="section"><h2>Policy, Law &amp; Safety</h2><div class="cols"><article><h3><a href="https://journals.sagepub.com/doi/10.1177/10949968261487442">AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50773867">155 points on HN</a></div></article></div></section><section class="section"><h2>Research</h2><div class="cols"><article><h3><a href="https://ghollbeck.github.io/claude-coke-blog/">Claude Coke: Would Al agents buy cocaine from the dark web?</a></h3><p class="sum">What happens when an AI agent told to make money starts losing it? Three experiments follow the risk from a supply chain to a simulated checkout.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50779417">134 points on HN</a></div></article><article><h3><a href="https://simonwillison.net/2026/Dec/5/datasette-agent/">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></h3><p class="sum">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p><div class="meta">Simon Willison</div></article><article><h3><a href="https://simonwillison.net/2026/Dec/5/datasette-llm/">datasette-llm 0.2a0</a></h3><p class="sum">Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available.</p><div class="meta">Simon Willison</div></article></div></section><section class="section"><h2>Chips &amp; Infrastructure</h2><div class="cols"><article><h3><a href="https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme">A growing number of heists target cargoes of kit for data centres</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50773480">89 points on HN</a></div></article></div></section><section class="section"><h2>Tools &amp; Practice</h2><div class="cols"><article><h3><a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key">Plato&#x27;s Key-a rotation and a global scale let an LLM use other&#x27;s representations</a></h3><p class="sum">A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50780294">115 points on HN</a></div></article><article><h3><a href="https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals">Anthropic is not living up to its ideals</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50777628">410 points on HN</a></div></article><article><h3><a href="https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/">Vagueposting is fueling encryption panic</a></h3><p class="sum">Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50776154">99 points on HN</a></div></article><article><h3><a href="https://rlvrbook.com/">Reinforcement Learning from Verifiable Rewards (eBook)</a></h3><p class="sum">A reference book on RLVR, or reinforcement learning from verifiable rewards: training models with checkable reward signals from math, code, proofs, tools, and agent environments.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50773827">128 points on HN</a></div></article><article><h3><a href="https://github.com/openai/mcpfs">OpenAI mcpfs: MCP Filesystem Tools</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50773105">140 points on HN</a></div></article><article><h3><a href="https://www.reddit.com/r/artificial/comments/1wsrppt/why_does_claude_refuse_to_share_any_info_on_dario/">Claude refuses to share information on Dario Amodei&#x27;s wife</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50773686">165 points on HN</a></div></article><article><h3><a href="https://kidger.site/thoughts/just-know-stuff/">Just know stuff, or how to achieve success in a machine learning Ph.D (2023)</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50773386">112 points on HN</a></div></article><article><h3><a href="https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612">“I know better than you”: Evaluating silent instruction overrides</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50778581">75 points on HN</a></div></article><article><h3><a href="https://openexecutive.ai">Time to Replace the Managers with AI?</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50780803">55 points on HN</a></div></article><article><h3><a href="https://www.theregister.com/ai-and-ml/2026/12/04/latest-brain-reading-llm-can-see-into-your-minds-eye-with-startling-accuracy/5314721">Latest brain-reading LLM can see into your mind&#x27;s eye with startling accuracy</a></h3><div class="meta">The Register</div></article></div></section><p class="colophon">Headlines link to the original reporting. Summaries: 12 quoted from the source's own description (rule-based fallback).</p><nav class="bottomnav"><a href="../../../../archive/2026/12/05/newspaper.html" rel="prev">&larr; Dec 5, 2026</a><span><a href="../../../../index.html">Today</a> · <a href="../../../../archive/index.html">Archive</a></span><a href="../../../../archive/2026/12/07/newspaper.html" rel="next">Dec 7, 2026 &rarr;</a></nav>
+</div>
 </body>
 </html>

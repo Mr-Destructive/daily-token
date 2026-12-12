@@ -1,0 +1,493 @@
+{
+ "format": 2,
+ "date": "2026-11-11",
+ "generated_at": "2026-12-12T13:38:10+00:00",
+ "brief": "28 stories from 5 sources.",
+ "stories": [
+  {
+   "headline": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "kicker": "",
+   "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+   "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+   "source_title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50439193",
+   "hn_points": 679,
+   "hn_comments": 197,
+   "published": "2026-11-10T12:02:28+00:00",
+   "score": 10.08,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Gemini 4 Carbon is now available",
+   "kicker": "",
+   "summary": "Today, we’re making Gemini 4 Carbon available to developers, enterprises, scientists, and consumers.",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+   "source_title": "Gemini 4 Carbon is now available",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50442303",
+   "hn_points": 296,
+   "hn_comments": 165,
+   "published": "2026-11-10T16:03:47+00:00",
+   "score": 9.638,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Apple has new Mac app coming to make running local AI models easy",
+   "kicker": "",
+   "summary": "Leaker Aaron Perris has discovered evidence of a new Mac app in the works at Apple that makes it easy to run local AI models.",
+   "url": "https://9to5mac.com/2026/11/10/apple-has-new-mac-app-coming-to-make-running-local-ai-models-easy/",
+   "source_title": "Apple has new Mac app coming to make running local AI models easy",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50446520",
+   "hn_points": 580,
+   "hn_comments": 572,
+   "published": "2026-11-10T21:25:03+00:00",
+   "score": 6.818,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Tracking Anthropic-discovered vulnerabilities",
+   "kicker": "",
+   "summary": "Seven months into Project Glasswing, VulnCheck has tracked 442 CVEs attributable to Anthropic, roughly 0.5% of all CVEs published this year, with only two identified as exploited in the wild. Of Anthropic’s 37,966 reported findings, only 7,349 (19.4%) have been made public and just 217 have been marked fixed.",
+   "url": "https://www.vulncheck.com/blog/anthropic-glasswing-november-update",
+   "source_title": "Tracking Anthropic-discovered vulnerabilities",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50447074",
+   "hn_points": 461,
+   "hn_comments": 223,
+   "published": "2026-11-10T22:17:56+00:00",
+   "score": 6.575,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Get your coding agent off ~2019 JavaScript, onto modern web primitives",
+   "kicker": "Show HN",
+   "summary": "Browsers natively handle a lot of what used to take 50 lines of JS (or a dependency): `CSS.highlights` for text range highlighting without s everywhere, ` ` and showModal() give you backdrops and ideal focus management, `field-sizing` to auto-grow textareas as the user types..",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance",
+   "source_title": "Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50443812",
+   "hn_points": 449,
+   "hn_comments": 146,
+   "published": "2026-11-10T18:01:15+00:00",
+   "score": 6.415,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Claude Whiteboards, Claude Sheets, and Claude Data",
+   "kicker": "",
+   "summary": "Brainstorm on a shared whiteboard, build a spreadsheet, and share dashboards with your team, all with Claude. Available today on all paid plans.",
+   "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+   "source_title": "Claude Whiteboards, Claude Sheets, and Claude Data",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50443716",
+   "hn_points": 299,
+   "hn_comments": 218,
+   "published": "2026-11-10T17:55:07+00:00",
+   "score": 6.218,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What objective is reasoning solving?",
+   "kicker": "",
+   "summary": "There’s an intuitive but simplified picture of reasoning: let a model think for longer, and it’ll be more likely to be correct. This aligns well with our human intuition: spend more time and effort on thinking and it’s more likely that we’ll arrive at a correct answer.",
+   "url": "https://alexwang.ai/posts/reasoning-as-pathfinding/",
+   "source_title": "What objective is reasoning solving?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50445013",
+   "hn_points": 163,
+   "hn_comments": 78,
+   "published": "2026-11-10T19:25:14+00:00",
+   "score": 5.75,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OSS projects banning AI-generated contributions",
+   "kicker": "",
+   "summary": "OSS projects banning AI-generated contributions, and a broader catalogue of AI contribution policies across the industry.",
+   "url": "https://osssaysno.com",
+   "source_title": "OSS projects banning AI-generated contributions",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50451102",
+   "hn_points": 66,
+   "hn_comments": 115,
+   "published": "2026-11-11T08:51:45+00:00",
+   "score": 5.476,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "LLMs Play Zachtronics' TIS-100",
+   "kicker": "",
+   "summary": "16 LLMs took on TIS-100's community leaderboard and found 133 new frontier points on 18 of 55 puzzles, including 3 outright cycle records.",
+   "url": "https://tis-100.wincon.dev/",
+   "source_title": "LLMs Play Zachtronics' TIS-100",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50448340",
+   "hn_points": 97,
+   "hn_comments": 23,
+   "published": "2026-11-11T00:37:05+00:00",
+   "score": 5.39,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI is becoming an information gateway. Audiences still don’t want it making news",
+   "kicker": "",
+   "summary": "An average of 24% of respondents across nine countries said they'd seen a label noting that content was made with AI in the last week, and 20% had seen a bullet-point AI news summary.",
+   "url": "https://www.niemanlab.org/2026/11/ai-is-becoming-an-information-gateway-audiences-still-dont-want-it-making-their-news/",
+   "source_title": "AI is becoming an information gateway. Audiences still don’t want it making news",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50448174",
+   "hn_points": 59,
+   "hn_comments": 88,
+   "published": "2026-11-11T00:15:33+00:00",
+   "score": 5.255,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "An Open Field Guide to Inference Engineering",
+   "kicker": "",
+   "summary": "A field guide to inference concepts, production operations, tooling, and career development for platform engineers.",
+   "url": "https://docs.modelplane.ai/guides/inference-guide",
+   "source_title": "An Open Field Guide to Inference Engineering",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50443714",
+   "hn_points": 95,
+   "hn_comments": 11,
+   "published": "2026-11-10T17:55:07+00:00",
+   "score": 5.147,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI Users have workdays up to 90 min longer than non-users",
+   "kicker": "",
+   "summary": "Discover how AI usage relates to workday length, application switching, focus and workflow using ActivTrak's proprietary behavioral work data.",
+   "url": "https://www.activtrak.com/news/productivity-lab-ai-users-longer-workdays/",
+   "source_title": "AI Users have workdays up to 90 min longer than non-users",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50439686",
+   "hn_points": 67,
+   "hn_comments": 27,
+   "published": "2026-11-10T12:57:24+00:00",
+   "score": 4.945,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "TimeNet: Open-source data infrastructure for Temporal Foundation Models",
+   "kicker": "",
+   "summary": "Hi HN, Current frontier LLMs show incredible results across text, video, and audio, but don't do as well with real-world scenarios like production lines, trading, drilling operations, or demand supply forecasting. They are not capable of comprehending this data, especially given a limited context.",
+   "url": "https://github.com/OpenTSLM/TimeNet",
+   "source_title": "TimeNet: Open-source data infrastructure for Temporal Foundation Models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50443264",
+   "hn_points": 53,
+   "hn_comments": 9,
+   "published": "2026-11-10T17:16:09+00:00",
+   "score": 4.76,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Work at the Frontier: AI's effect on freelance work",
+   "kicker": "",
+   "summary": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects.",
+   "url": "https://openai.com/index/ai-effect-on-freelance-work",
+   "source_title": "Work at the Frontier: AI's effect on freelance work",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50443838",
+   "hn_points": 43,
+   "hn_comments": 21,
+   "published": "2026-11-10T18:02:54+00:00",
+   "score": 4.755,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Generative AI uses more energy on non-English text",
+   "kicker": "",
+   "summary": "",
+   "url": "https://news.umich.edu/generative-ai-uses-more-energy-on-non-english-text/",
+   "source_title": "Generative AI uses more energy on non-English text",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50441444",
+   "hn_points": 231,
+   "hn_comments": 130,
+   "published": "2026-11-10T15:07:28+00:00",
+   "score": 5.637,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Life on Claude Nine",
+   "kicker": "",
+   "summary": "",
+   "url": "https://babuschk.in/posts/2026-01-25-life-on-claude-nine.html",
+   "source_title": "Life on Claude Nine",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50443587",
+   "hn_points": 138,
+   "hn_comments": 91,
+   "published": "2026-11-10T17:44:44+00:00",
+   "score": 5.634,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Businesses in ChatGPT: OpenAI",
+   "kicker": "",
+   "summary": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT.",
+   "url": "https://openai.com/index/introducing-businesses-chatgpt/",
+   "source_title": "Businesses in ChatGPT – OpenAI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50443944",
+   "hn_points": 38,
+   "hn_comments": 13,
+   "published": "2026-11-10T18:10:40+00:00",
+   "score": 4.625,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
+   "kicker": "",
+   "summary": "We built a vendor-neutral accelerator plugin architecture in lldb-server for debugging applications that span CPUs and GPUs.",
+   "url": "https://engineering.fb.com/2026/11/09/developer-tools/extending-lldb-to-debug-applications-that-span-cpus-and-gpus/",
+   "source_title": "Extending LLDB to Debug Applications That Span CPUs and GPUs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50448432",
+   "hn_points": 34,
+   "hn_comments": 6,
+   "published": "2026-11-11T00:48:14+00:00",
+   "score": 4.607,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Saltline: First-person shooter built by Fable 5.2",
+   "kicker": "",
+   "summary": "",
+   "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+   "source_title": "Saltline: First-person shooter built by Fable 5.2",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50444850",
+   "hn_points": 73,
+   "hn_comments": 90,
+   "published": "2026-11-10T19:14:38+00:00",
+   "score": 4.981,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Compress any LLM 3x in one click,near-lossless,in under 50 MB RAM",
+   "kicker": "",
+   "summary": "",
+   "url": "https://neuracryption.com/research",
+   "source_title": "Compress any LLM 3x in one click,near-lossless,in under 50 MB RAM",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50440359",
+   "hn_points": 34,
+   "hn_comments": 31,
+   "published": "2026-11-10T13:51:51+00:00",
+   "score": 4.577,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "kicker": "",
+   "summary": "Frontier cloud LLMs carry high operational costs that can fluctuate unexpectedly, and relying on such third-party models introduces vulnerabilities, as providers can modify, deny, or deprecate access at any time.",
+   "url": "https://huggingface.co/blog/qvac/botpsy",
+   "source_title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-11T05:01:16+00:00",
+   "score": 3.28,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Running AV Reasoning Models Within Onboard Compute and Latency Limits",
+   "kicker": "",
+   "summary": "Autonomous vehicle (AV) developers need reasoning models that can operate within the compute and latency constraints of an onboard system.",
+   "url": "https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/",
+   "source_title": "Running AV Reasoning Models Within Onboard Compute and Latency Limits",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-10T16:00:00+00:00",
+   "score": 2.208,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Agent Substrate: Advancing Kubernetes for Agents at Scale",
+   "kicker": "",
+   "summary": "AI agents spend most of their time idle, waiting on a human prompt, a tool result or a model response. Kubernetes wasn’t built for that.",
+   "url": "https://developer.nvidia.com/blog/agent-substrate-advancing-kubernetes-for-agents-at-scale/",
+   "source_title": "Agent Substrate: Advancing Kubernetes for Agents at Scale",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-10T15:00:00+00:00",
+   "score": 2.188,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/token-pooling",
+   "source_title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-11T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic tiptoes into MS Office territory",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theregister.com/software/2026/11/10/anthropic-tiptoes-into-ms-office-territory/5308988",
+   "source_title": "Anthropic tiptoes into MS Office territory",
+   "sources": [
+    "The Register"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-10T23:45:26+00:00",
+   "score": 3.17,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "14-year-old creates tool for AI agents to band together like a team",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/10/14-year-old-creates-tool-for-ai-agents-to-band-together-like-a-team/5308841",
+   "source_title": "14-year-old creates tool for AI agents to band together like a team",
+   "sources": [
+    "The Register"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-10T18:31:53+00:00",
+   "score": 3.061,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+   "source_title": "Pay for Hugging Face Hub with your Google Cloud Account",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-10T00:00:00+00:00",
+   "score": 2.675,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Decision Models in Hugging Face",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/decision",
+   "source_title": "Decision Models in Hugging Face",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-10T00:00:00+00:00",
+   "score": 2.675,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 257,
+  "clusters": 39,
+  "enriched": 28,
+  "ai_by_model": {},
+  "rule_based": 28
+ }
+}

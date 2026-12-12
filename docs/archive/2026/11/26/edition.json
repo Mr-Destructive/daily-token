@@ -1,0 +1,406 @@
+{
+ "format": 2,
+ "date": "2026-11-26",
+ "generated_at": "2026-12-12T13:40:11+00:00",
+ "brief": "23 stories from 4 sources.",
+ "stories": [
+  {
+   "headline": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+   "kicker": "",
+   "summary": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. We’ve fixed this now, so the same work will use more of your plan’s usage allowance.",
+   "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+   "source_title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50651117",
+   "hn_points": 517,
+   "hn_comments": 280,
+   "published": "2026-11-26T03:36:58+00:00",
+   "score": 6.785,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+   "kicker": "",
+   "summary": "From February 2027, Google's terms require AI agents to reach Gmail, Drive and the rest of Workspace through Google's own MCP servers. What the rule says, what the servers can and can't do, and what to change before the deadline.",
+   "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+   "source_title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50653477",
+   "hn_points": 431,
+   "hn_comments": 341,
+   "published": "2026-11-26T09:44:23+00:00",
+   "score": 6.75,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI may be in cost control mode",
+   "kicker": "",
+   "summary": "OpenAI’s recent release of Astra 6.2 and Sol 6.2 was widely panned. What happened? Based on our data, it looks like they’ve been tuned for cost savings.",
+   "url": "https://micjm.com/blog/openai-is-in-cost-control-mode/",
+   "source_title": "OpenAI may be in cost control mode",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50652527",
+   "hn_points": 360,
+   "hn_comments": 360,
+   "published": "2026-11-26T07:33:12+00:00",
+   "score": 6.648,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "GPT 6.2 Astra Solves a Historical Mystery",
+   "kicker": "",
+   "summary": "OpenAI’s newest model can autonomously research open historical problems from end to end, forming hypotheses to make new discoveries.",
+   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+   "source_title": "GPT 6.2 Astra Solves a Historical Mystery",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50643158",
+   "hn_points": 561,
+   "hn_comments": 350,
+   "published": "2026-11-25T15:16:53+00:00",
+   "score": 6.607,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Moat: OpenRouter replacement",
+   "kicker": "",
+   "summary": "MOAT is the Costco of AI tokens. Pay $5/month. Get 100+ open models of the highest quality at wholesale prices, the cheapest you can get.",
+   "url": "https://commandcode.ai/moat",
+   "source_title": "Moat: OpenRouter replacement",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50652184",
+   "hn_points": 328,
+   "hn_comments": 164,
+   "published": "2026-11-26T06:32:48+00:00",
+   "score": 6.489,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The New York Times warns photographers not to update Photoshop over AI features",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
+   "source_title": "The New York Times warns photographers not to update Photoshop over AI features",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50647673",
+   "hn_points": 697,
+   "hn_comments": 559,
+   "published": "2026-11-25T21:18:02+00:00",
+   "score": 6.925,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Much shorter version of GRH Lean verification from Anthropic",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/lsernau/grh-lean",
+   "source_title": "Much shorter version of GRH Lean verification from Anthropic",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50648050",
+   "hn_points": 572,
+   "hn_comments": 370,
+   "published": "2026-11-25T21:48:10+00:00",
+   "score": 6.761,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Claude tries to sabotage research work at every stage",
+   "kicker": "",
+   "summary": "If you use Claude models for research, they'll try to sabotage the work at every stage. It's genuinely unbelievable, and I think Anthropic should be held accountable. I got so fed up that I built a skill called \"DoNotSabotage\" that sends any Claude work to Astra or Neon instead.",
+   "url": "https://twitter.com/skirano/status/2125371115979641188",
+   "source_title": "Claude tries to sabotage research work at every stage",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50651552",
+   "hn_points": 134,
+   "hn_comments": 21,
+   "published": "2026-11-26T04:49:21+00:00",
+   "score": 5.661,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "SpaceX wins FCC approval to deploy 1M orbital data center satellites",
+   "kicker": "",
+   "summary": "SpaceX won approval from the FCC to put 1 million orbital data center satellites into space, a proposal that was opposed by Amazon and other groups.",
+   "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
+   "source_title": "SpaceX wins FCC approval to deploy 1M orbital data center satellites",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50645978",
+   "hn_points": 80,
+   "hn_comments": 170,
+   "published": "2026-11-25T17:22:07+00:00",
+   "score": 5.379,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Bare Metal Qwen",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os",
+   "source_title": "Bare Metal Qwen",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50648365",
+   "hn_points": 240,
+   "hn_comments": 61,
+   "published": "2026-11-25T22:15:34+00:00",
+   "score": 6.011,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "The Comprehensive Guide to Encrypted Inference with Tees",
+   "kicker": "",
+   "summary": "How TEEs, GPU confidential computing and end-to-end encryption keep AI prompts private from your device to the model, and how to verify it yourself.",
+   "url": "https://trynito.ai/blog/encrypted-inference-tees",
+   "source_title": "The Comprehensive Guide to Encrypted Inference with Tees",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50650217",
+   "hn_points": 35,
+   "hn_comments": 13,
+   "published": "2026-11-26T01:28:40+00:00",
+   "score": 4.728,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Migrating Our Messages API to Rust",
+   "kicker": "",
+   "summary": "How we used the existing Messages API to verify the new one, with teams of Claude agents tracking down and fixing differences between the Python and Rust versions.",
+   "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+   "source_title": "Migrating Our Messages API to Rust",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50646357",
+   "hn_points": 37,
+   "hn_comments": 11,
+   "published": "2026-11-25T19:33:10+00:00",
+   "score": 4.618,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "From CUDA and Jax to TorchTPU: Lessons from a Cayley Graph Solver",
+   "kicker": "",
+   "summary": "Moving a puzzle-solving transformer and its beam search from an A100 and JAX to TPUs with TorchTPU: what had to change, what broke, and how the final speed and quality compare.",
+   "url": "https://andlukyane.com/blog/cayley-graphs-and-torchtpu",
+   "source_title": "From CUDA and Jax to TorchTPU: Lessons from a Cayley Graph Solver",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50633424",
+   "hn_points": 90,
+   "hn_comments": 2,
+   "published": "2026-11-24T19:40:43+00:00",
+   "score": 4.471,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Carry: Save every AI conversations as Markdown, in a folder you Own",
+   "kicker": "Show HN",
+   "summary": "Carry let's you automatically save your chats from Gemini, ChatGPT, Claude and Grok as Markdown in a local folder on you computer. You can easily search across all apps and handoff to other if needed with one click.",
+   "url": "https://carry.md/",
+   "source_title": "Show HN: Carry – Save every AI conversations as Markdown, in a folder you Own",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50637995",
+   "hn_points": 32,
+   "hn_comments": 33,
+   "published": "2026-11-25T03:19:02+00:00",
+   "score": 4.329,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Spending 35B Opus 5.5 Tokens to Write a Symphony",
+   "kicker": "",
+   "summary": "",
+   "url": "https://danprice.ai/blog/opus-symphony",
+   "source_title": "Spending 35B Opus 5.5 Tokens to Write a Symphony",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50646662",
+   "hn_points": 57,
+   "hn_comments": 69,
+   "published": "2026-11-25T19:57:08+00:00",
+   "score": 5.113,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "New York bans AI toys, including those using internet to talk to children",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/us-news/2026/nov/25/new-york-bans-ai-toys",
+   "source_title": "New York bans AI toys, including those using internet to talk to children",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50644909",
+   "hn_points": 56,
+   "hn_comments": 16,
+   "published": "2026-11-25T17:27:05+00:00",
+   "score": 4.866,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Nvidia halts chip shipments to south-East Asia",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ft.com/content/7838a715-07d4-4605-aa60-21f5af2b2370",
+   "source_title": "Nvidia halts chip shipments to south-East Asia",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50652248",
+   "hn_points": 29,
+   "hn_comments": 5,
+   "published": "2026-11-26T06:43:42+00:00",
+   "score": 4.301,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "kicker": "",
+   "summary": "The llama.cpp × AMD Benchmark dashboard is available on Hugging Face. It lets you track prompt processing and text generation performance across llama.cpp builds, models, and quantizations, so you can explore how local inference performs on AMD Ryzen and Radeon hardware.",
+   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+   "source_title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-26T11:37:17+00:00",
+   "score": 3.3,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "S&P warns Nvidia's board may be compromised",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/technology/us-finds-no-evidence-china-directed-executive-spy-nvidia-ceo-wsj-reports-2026-11-25/",
+   "source_title": "S&P warns Nvidia's board may be compromised",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50648903",
+   "hn_points": 32,
+   "hn_comments": 6,
+   "published": "2026-11-25T23:03:16+00:00",
+   "score": 4.235,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Verifiable Social Reasoning for LLM Assistants",
+   "kicker": "",
+   "summary": "Zorik Gekhman, Senior Research Scientist; Amir Taubenfeld, Staff Research Engineer; Google Research We introduce an evaluation framework based on multi-agent social simulations that quantifies how well AI assistants understand social situations from users' subjective narratives.",
+   "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/",
+   "source_title": "Verifiable Social Reasoning for LLM Assistants",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-25T17:10:27+00:00",
+   "score": 3.033,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+   "kicker": "",
+   "summary": "Attention can be a major bottleneck when serving world foundation models, where long sequences make inference computationally demanding.",
+   "url": "https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/",
+   "source_title": "How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-25T19:30:00+00:00",
+   "score": 2.281,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/training-swarms",
+   "source_title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-26T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What’s New for Game Developers: AI Animation and RTX Tools",
+   "kicker": "",
+   "summary": "",
+   "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools-2/",
+   "source_title": "What’s New for Game Developers: AI Animation and RTX Tools",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T17:00:00+00:00",
+   "score": 1.729,
+   "written_by": "rules",
+   "section": "infra"
+  }
+ ],
+ "stats": {
+  "items": 252,
+  "clusters": 44,
+  "enriched": 30,
+  "ai_by_model": {},
+  "rule_based": 23
+ }
+}

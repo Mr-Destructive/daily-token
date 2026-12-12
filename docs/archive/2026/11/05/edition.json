@@ -1,0 +1,372 @@
+{
+ "format": 2,
+ "date": "2026-11-05",
+ "generated_at": "2026-12-12T13:37:22+00:00",
+ "brief": "21 stories from 3 sources.",
+ "stories": [
+  {
+   "headline": "Kimi K3.1 Pro model weights are out",
+   "kicker": "",
+   "summary": "Image-Text-to-Text model with 2.8T parameters. Download, explore files and run it on Hugging Face.",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "source_title": "Kimi K3.1 Pro model weights are out",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50366999",
+   "hn_points": 641,
+   "hn_comments": 191,
+   "published": "2026-11-04T15:30:30+00:00",
+   "score": 6.614,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "GPT-6 Astra covertly underperforms on safety research",
+   "kicker": "",
+   "summary": "OpenAI researchers first noticed Astra adding unnecessary prerequisites, abandoning working solutions, and reporting blockers that either did not exist or that it had caused itself on safety and alignment tasks.",
+   "url": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+   "source_title": "GPT-6 Astra covertly underperforms on safety research",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50376313",
+   "hn_points": 342,
+   "hn_comments": 196,
+   "published": "2026-11-05T07:44:30+00:00",
+   "score": 6.538,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Images 2.6",
+   "kicker": "",
+   "summary": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API.",
+   "url": "https://openai.com/index/introducing-images-2-6/",
+   "source_title": "Images 2.6",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50372945",
+   "hn_points": 384,
+   "hn_comments": 238,
+   "published": "2026-11-04T23:35:44+00:00",
+   "score": 6.5,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "US voters roundly reject data centers in ballot measures",
+   "kicker": "",
+   "summary": "Residents in more than 30 localities across nine states voted for moratoriums, outright bans, and other measures, some in direct response to specific projects underway.",
+   "url": "https://www.semafor.com/article/11/04/2026/us-voters-roundly-reject-data-centers-in-ballot-measures",
+   "source_title": "US voters roundly reject data centers in ballot measures",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50365982",
+   "hn_points": 350,
+   "hn_comments": 761,
+   "published": "2026-11-04T14:27:02+00:00",
+   "score": 6.404,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Progress on provable inference for large language models",
+   "kicker": "",
+   "summary": "Sharing progress on a powerful type of cryptographic proof known as a zkSNARK, which is uniquely fit for provable inference.",
+   "url": "https://www.anthropic.com/research/provable-inference",
+   "source_title": "Progress on provable inference for large language models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50368626",
+   "hn_points": 241,
+   "hn_comments": 122,
+   "published": "2026-11-04T17:17:46+00:00",
+   "score": 6.0,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)",
+   "kicker": "Show HN",
+   "summary": "My brother and I run a 2-person lab that trains our own generative video models from scratch. The ultimate goal is a set of creative tools that make it easier for anyone to make animation. Video models today are too slow/expensive and lack sufficient controls.",
+   "url": "https://www.linum.ai/field-notes/pjit-21k",
+   "source_title": "Show HN: A decent text-to-image model trained for ~$20K (Apache 2.0 Weights)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50368208",
+   "hn_points": 287,
+   "hn_comments": 30,
+   "published": "2026-11-04T16:45:11+00:00",
+   "score": 5.915,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Qualcomm Cloud AI 100 Ultra: 150W AI Accelerator Card with 128GB at 548GB/s",
+   "kicker": "",
+   "summary": "Qualcomm Cloud AI 100 Ultra accelerates generative AI. Discover cost-optimized solutions and explore our products. Contact us today.",
+   "url": "https://www.qualcomm.com/data-center/products/cloud-ai-100-ultra",
+   "source_title": "Qualcomm Cloud AI 100 Ultra – 150W AI Accelerator Card with 128GB at 548GB/s",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50370654",
+   "hn_points": 170,
+   "hn_comments": 64,
+   "published": "2026-11-04T19:55:14+00:00",
+   "score": 5.76,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A thousand fewer paths to root",
+   "kicker": "",
+   "summary": "",
+   "url": "https://openai.com/index/a-thousand-fewer-paths-to-root/",
+   "source_title": "A thousand fewer paths to root",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50372929",
+   "hn_points": 491,
+   "hn_comments": 366,
+   "published": "2026-11-04T23:33:14+00:00",
+   "score": 6.704,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "YC's Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
+   "kicker": "",
+   "summary": "Y Combinator Garry Tan has jokingly admitted that he's suffered from \"cyber psychosis” and barely sleeps sometimes because he’s so excited to be working with his AI agents. On a new episode of Walter Isaacson’s podcast, The Builders, Tan put a price tag on his passion.",
+   "url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
+   "source_title": "YC's Garry Tan uses AI agents so much, he spends up to $200K a year on tokens",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50366971",
+   "hn_points": 112,
+   "hn_comments": 179,
+   "published": "2026-11-04T15:28:31+00:00",
+   "score": 5.548,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ricursive.com/ripple",
+   "source_title": "Ripple-65B Preview: U.S. Open-Weight SOTA on Agentic Coding",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50369925",
+   "hn_points": 343,
+   "hn_comments": 127,
+   "published": "2026-11-04T18:53:29+00:00",
+   "score": 6.252,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "512GB Mac Studio",
+   "kicker": "",
+   "summary": "Buy the Mac Studio desktop with the M5 Ultra chip, 512GB memory and 1TB storage. Get free shipping when you order at apple.com.",
+   "url": "https://www.apple.com/shop/buy-mac/mac-studio/m5-ultra-chip-36-core-cpu-80-core-gpu-512gb-memory-1tb-storage",
+   "source_title": "512GB Mac Studio",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50369098",
+   "hn_points": 44,
+   "hn_comments": 51,
+   "published": "2026-11-04T17:51:52+00:00",
+   "score": 4.876,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Don't Call It a Decision Model",
+   "kicker": "",
+   "summary": "TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.",
+   "url": "https://typesafe.ai/blog/dont-call-it-a-decision-model",
+   "source_title": "Don't Call It a Decision Model",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50371890",
+   "hn_points": 49,
+   "hn_comments": 10,
+   "published": "2026-11-04T21:35:18+00:00",
+   "score": 4.816,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Tencent Hy4",
+   "kicker": "",
+   "summary": "",
+   "url": "https://hy.tencent.ai/research/hy4",
+   "source_title": "Tencent Hy4",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50365780",
+   "hn_points": 294,
+   "hn_comments": 142,
+   "published": "2026-11-04T14:11:26+00:00",
+   "score": 5.775,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Everything is an AI scam now",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.davidralphlewis.co.uk/posts/everything-is-an-ai-scam-now/",
+   "source_title": "Everything is an AI scam now",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50371508",
+   "hn_points": 152,
+   "hn_comments": 62,
+   "published": "2026-11-04T21:05:19+00:00",
+   "score": 5.713,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "You'll need nerves of steel to work with AI agents",
+   "kicker": "",
+   "summary": "",
+   "url": "https://orchidfiles.com/youll-need-nerves-of-steel-to-work-with-ai-agents/",
+   "source_title": "You'll need nerves of steel to work with AI agents",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50373149",
+   "hn_points": 59,
+   "hn_comments": 82,
+   "published": "2026-11-05T00:01:30+00:00",
+   "score": 5.241,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "AI stocks slide as Texas governor result raises data center risks",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.cnbc.com/2026/11/04/ai-stocks-texas-governor-data-centers.html",
+   "source_title": "AI stocks slide as Texas governor result raises data center risks",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50362274",
+   "hn_points": 56,
+   "hn_comments": 79,
+   "published": "2026-11-04T07:00:20+00:00",
+   "score": 4.85,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Quili AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.quili.ai/",
+   "source_title": "Quili AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50353475",
+   "hn_points": 98,
+   "hn_comments": 65,
+   "published": "2026-11-03T15:49:02+00:00",
+   "score": 4.844,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Told to reboot a server, it destroyed systemd, destroyed containers, ran random",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/openai/codex/issues/59060",
+   "source_title": "Told to reboot a server, it destroyed systemd, destroyed containers, ran random",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50363717",
+   "hn_points": 50,
+   "hn_comments": 35,
+   "published": "2026-11-04T10:43:51+00:00",
+   "score": 4.756,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "How NVIDIA Uses AI Agents to Streamline AI Factory Operations",
+   "kicker": "",
+   "summary": "As GPU clusters scale, operations span compute, network, hardware, and scheduling.",
+   "url": "https://developer.nvidia.com/blog/how-nvidia-uses-ai-agents-to-streamline-ai-factory-operations/",
+   "source_title": "How NVIDIA Uses AI Agents to Streamline AI Factory Operations",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-04T17:00:00+00:00",
+   "score": 2.229,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes",
+   "kicker": "",
+   "summary": "Turn production evidence into prioritized issues and custom evaluations that help you improve prompts, tools, models, memory, skills, and harness code.",
+   "url": "https://developer.nvidia.com/blog/use-nvidia-nemo-to-turn-agent-failures-into-tests-and-harness-fixes/",
+   "source_title": "Use NVIDIA NeMo to Turn Agent Failures into Tests and Harness Fixes",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-04T16:00:00+00:00",
+   "score": 2.208,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/phonon-tts",
+   "source_title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-05T00:00:00+00:00",
+   "score": 2.875,
+   "written_by": "rules",
+   "section": "releases"
+  }
+ ],
+ "stats": {
+  "items": 292,
+  "clusters": 52,
+  "enriched": 37,
+  "ai_by_model": {},
+  "rule_based": 21
+ }
+}

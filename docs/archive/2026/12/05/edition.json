@@ -1,0 +1,491 @@
+{
+ "format": 2,
+ "date": "2026-12-05",
+ "generated_at": "2026-12-12T13:41:17+00:00",
+ "brief": "28 stories from 8 sources.",
+ "stories": [
+  {
+   "headline": "My OpenAI Dot made a discovery without me asking",
+   "kicker": "",
+   "summary": "This article reached #1 on Hacker News ( discussion ) and was shared by Greg Brockman ( @gdb ). The result was quickly improved by Aleksander Allen, Sam Altman ( @sama ), and others. Since OpenAI unveiled dots in September 2026, I have been largely indifferent to the concept of an always-on agent.",
+   "url": "https://echo.ls/dots-cwc/",
+   "source_title": "My OpenAI Dot made a discovery without me asking",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50768834",
+   "hn_points": 818,
+   "hn_comments": 440,
+   "published": "2026-12-05T00:32:42+00:00",
+   "score": 6.98,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "kicker": "",
+   "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23.",
+   "url": "https://an.dywa.ng/ecc.html",
+   "source_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50762585",
+   "hn_points": 1009,
+   "hn_comments": 680,
+   "published": "2026-12-04T16:00:11+00:00",
+   "score": 6.858,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The spectrum between coding and vibe coding",
+   "kicker": "",
+   "summary": "On one hand, we have very respectable people like Andrej Karpathy, who even in 2025 said that he doesn't read diffs anymore (and he also coined the term “vibe coding”), or Peter Steinberger who ships the code he doesn't read. Or Coinbase CEO even saying that non-technical teams are now shipping production code.",
+   "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+   "source_title": "The spectrum between coding and vibe coding",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50763084",
+   "hn_points": 242,
+   "hn_comments": 139,
+   "published": "2026-12-04T16:33:53+00:00",
+   "score": 6.004,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Measuring model capabilities for pacing the frontier",
+   "kicker": "",
+   "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "source_title": "Measuring model capabilities for pacing the frontier",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50765700",
+   "hn_points": 187,
+   "hn_comments": 93,
+   "published": "2026-12-04T19:32:35+00:00",
+   "score": 5.858,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "C64 3D first person game written in assembly by an LLM",
+   "kicker": "",
+   "summary": "LEST: a first-person 3D game for the Commodore 64.",
+   "url": "https://github.com/needlestack/lest-c64",
+   "source_title": "C64 3D first person game written in assembly by an LLM",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50765708",
+   "hn_points": 130,
+   "hn_comments": 56,
+   "published": "2026-12-04T19:33:25+00:00",
+   "score": 5.573,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude still falls for old jailbreak exploits",
+   "kicker": "",
+   "summary": "",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source_title": "Claude still falls for old jailbreak exploits",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50764475",
+   "hn_points": 410,
+   "hn_comments": 254,
+   "published": "2026-12-04T18:03:19+00:00",
+   "score": 6.432,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+   "source_title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50760520",
+   "hn_points": 628,
+   "hn_comments": 357,
+   "published": "2026-12-04T13:35:38+00:00",
+   "score": 6.342,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+   "source_title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50769342",
+   "hn_points": 267,
+   "hn_comments": 162,
+   "published": "2026-12-05T01:08:51+00:00",
+   "score": 6.262,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Minimax M4 Benchmarks on Artificial Analysis",
+   "kicker": "",
+   "summary": "MiniMax-M4 by MiniMax scores up to 47 on the Intelligence Index. See how it compares with other AI models.",
+   "url": "https://artificialanalysis.ai/models/minimax-m4",
+   "source_title": "Minimax M4 Benchmarks on Artificial Analysis",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50766453",
+   "hn_points": 77,
+   "hn_comments": 41,
+   "published": "2026-12-04T20:35:27+00:00",
+   "score": 5.24,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Qwen 4 Is Looped?",
+   "kicker": "",
+   "summary": "Updated Dec 7, 2026 with our controlled multi-seed re-test: general accuracy ties normal stock Qwen 4 (82.6% vs 82.0%), while structured planning and bug-fixing reach the same 97.5%-98.8% accuracy in half the thinking tokens, finishing ~9% faster overall and halving KV-cache memory.",
+   "url": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+   "source_title": "Qwen 4 Is Looped?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50770858",
+   "hn_points": 57,
+   "hn_comments": 34,
+   "published": "2026-12-05T06:18:34+00:00",
+   "score": 5.232,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+   "source_title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50760716",
+   "hn_points": 272,
+   "hn_comments": 157,
+   "published": "2026-12-04T13:52:04+00:00",
+   "score": 6.034,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+   "source_title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50767519",
+   "hn_points": 246,
+   "hn_comments": 54,
+   "published": "2026-12-04T22:01:24+00:00",
+   "score": 6.006,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Bitcoin drops below $50k on fears AI will crack its encryption",
+   "kicker": "",
+   "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+   "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+   "source_title": "Bitcoin drops below $50k on fears AI will crack its encryption",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50765013",
+   "hn_points": 53,
+   "hn_comments": 33,
+   "published": "2026-12-04T18:44:07+00:00",
+   "score": 4.95,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+   "source_title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50767641",
+   "hn_points": 217,
+   "hn_comments": 189,
+   "published": "2026-12-04T22:12:40+00:00",
+   "score": 5.795,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "AI tools that run in browser via WebGPU with no uploads",
+   "kicker": "Show HN",
+   "summary": "I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly.",
+   "url": "https://offlaneai.com/",
+   "source_title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50766754",
+   "hn_points": 40,
+   "hn_comments": 18,
+   "published": "2026-12-04T20:58:12+00:00",
+   "score": 4.753,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Who is accountable for the acts of AI systems?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+   "source_title": "Who is accountable for the acts of AI systems?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50765531",
+   "hn_points": 58,
+   "hn_comments": 79,
+   "published": "2026-12-04T19:20:57+00:00",
+   "score": 5.128,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Expanding AI access for California’s public servants",
+   "kicker": "",
+   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "source_title": "Expanding AI access for California’s public servants",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-04T16:00:00+00:00",
+   "score": 4.008,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI Victory Conditions",
+   "kicker": "",
+   "summary": "",
+   "url": "https://cottageindustry.ai/p/victory-conditions",
+   "source_title": "AI Victory Conditions",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50763235",
+   "hn_points": 37,
+   "hn_comments": 120,
+   "published": "2026-12-04T16:42:32+00:00",
+   "score": 4.86,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+   "kicker": "",
+   "summary": "",
+   "url": "https://jessesingal.substack.com/p/the-strange-dark-tale-of-the-woman",
+   "source_title": "The Woman Who \"Debunked\" the Claude-Alpöge Riemann Proof",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50769329",
+   "hn_points": 44,
+   "hn_comments": 4,
+   "published": "2026-12-05T01:54:12+00:00",
+   "score": 4.739,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "kicker": "",
+   "summary": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "source_title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-04T20:37:49+00:00",
+   "score": 3.605,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Fantastic ML Discoveries and Where to Find Them",
+   "kicker": "",
+   "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough.",
+   "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+   "source_title": "Fantastic ML Discoveries and Where to Find Them",
+   "sources": [
+    "Berkeley AI Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-05T09:00:00+00:00",
+   "score": 3.3,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Commitment tuning: Training reasoning models without annotated rationales",
+   "kicker": "",
+   "summary": "Chu-Cheng Lin, Software Engineer, and Eugene Ie, Senior Engineering Director, Google Cloud We introduce J Q, a family of post-training losses for reasoning models whose single commitment parameter interpolates between reinforcement learning and maximum likelihood, the objective behind supervised fine-tuning.",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+   "source_title": "Commitment tuning: Training reasoning models without annotated rationales",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-04T16:05:00+00:00",
+   "score": 3.01,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Ash: a leading Physical AI model built for the edge",
+   "kicker": "",
+   "summary": "While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot.",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "source_title": "Ash: a leading Physical AI model built for the edge",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-04T15:30:06+00:00",
+   "score": 2.998,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "kicker": "",
+   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "url": "https://huggingface.co/blog/qwen4",
+   "source_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-04T00:00:00+00:00",
+   "score": 2.675,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "A philosopher’s take on AI: Responsibility must rest in human hands",
+   "kicker": "",
+   "summary": "Ken Archer, philosopher and Microsoft Responsible AI product leader, on why AI extends human intelligence and why responsibility stays with its builders.",
+   "url": "https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/",
+   "source_title": "A philosopher’s take on AI: Responsibility must rest in human hands",
+   "sources": [
+    "Microsoft"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T18:08:41+00:00",
+   "score": 2.553,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "kicker": "",
+   "summary": "Built on Gemma 4, it adds native medical tool calling and grounding capabilities and comes in two sizes tailored for servers and edge devices. Realizing the promise of AI in healthcare requires collaboration among researchers, developers, clinicians, health systems, and policymakers.",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "source_title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-03T17:11:00+00:00",
+   "score": 2.533,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+   "kicker": "",
+   "summary": "When a new open model is released, inference teams need to get it into production quickly and efficiently.",
+   "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/",
+   "source_title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-04T17:49:23+00:00",
+   "score": 2.246,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+   "kicker": "",
+   "summary": "In LLM training, Model FLOPs Utilization (MFU) and Hardware FLOPs Utilization (HFU) are key measures of ML training efficiency.",
+   "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
+   "source_title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-04T16:00:00+00:00",
+   "score": 2.208,
+   "written_by": "rules",
+   "section": "infra"
+  }
+ ],
+ "stats": {
+  "items": 268,
+  "clusters": 45,
+  "enriched": 33,
+  "ai_by_model": {},
+  "rule_based": 28
+ }
+}

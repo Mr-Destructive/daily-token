@@ -1,0 +1,355 @@
+{
+ "format": 2,
+ "date": "2026-11-07",
+ "generated_at": "2026-12-12T13:37:44+00:00",
+ "brief": "20 stories from 2 sources.",
+ "stories": [
+  {
+   "headline": "Every Mac comes with an (undocumented) family member classifier",
+   "kicker": "",
+   "summary": "Every Mac since macOS 13 ships a pair of daemons whose only purpose in life is to build a graph about who you are, whom you know, how those people are related to you and to each other, how you communicate with them, where you go, what you do and when.",
+   "url": "https://8rank.ai/game/apple-intelligence-personal-knowledge-graph",
+   "source_title": "Every Mac comes with an (undocumented) family member classifier",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50403097",
+   "hn_points": 873,
+   "hn_comments": 469,
+   "published": "2026-11-07T09:46:03+00:00",
+   "score": 7.102,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
+   "kicker": "",
+   "summary": "We tested Jev and GPT-6 Luna as judges for identity resolution. A hybrid of Jev and Claude Opus matched frontier accuracy at over 4x lower cost.",
+   "url": "https://hightouch.com/blog/llm-judges-identity-resolution",
+   "source_title": "A Jev that can ask Opus for help gives Opus accuracy at 4x lower cost",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50397429",
+   "hn_points": 603,
+   "hn_comments": 156,
+   "published": "2026-11-06T19:48:51+00:00",
+   "score": 6.64,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Firecracker VM Escape: PwnEscape Part 2",
+   "kicker": "",
+   "summary": "A malicious guest crossed Firecracker's microVM boundary, resolved the live VMM from inside the VM, and took control of a root-run host process, turning a Linux networking flaw into a guest-to-host code-execution primitive.",
+   "url": "https://pwn.ai/blog/firecracker-escape",
+   "source_title": "Firecracker VM Escape: PwnEscape Part 2",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50397219",
+   "hn_points": 290,
+   "hn_comments": 144,
+   "published": "2026-11-06T19:33:38+00:00",
+   "score": 6.18,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Components of Agent Memory",
+   "kicker": "",
+   "summary": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
+   "url": "https://www.anthropic.com/research/components-of-agent-memory",
+   "source_title": "The Components of Agent Memory",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50402212",
+   "hn_points": 190,
+   "hn_comments": 105,
+   "published": "2026-11-07T06:39:04+00:00",
+   "score": 6.101,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The AI sell-off compared to well-known stock market crashes",
+   "kicker": "",
+   "summary": "How far the S&P 500, Nasdaq and chip stocks have fallen since their 2026 highs, updated after every close, charted day by day against 1987, 2008, Covid and every slide since 1928.",
+   "url": "https://www.kadoa.com/companies/insights/ai-selloff-perspective",
+   "source_title": "The AI sell-off compared to well-known stock market crashes",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50401029",
+   "hn_points": 101,
+   "hn_comments": 84,
+   "published": "2026-11-07T02:20:06+00:00",
+   "score": 5.615,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Google has acquired Crusoe's data center site in southeast Wyoming",
+   "kicker": "",
+   "summary": "Google has acquired Crusoe’s southeast Wyoming data center site after Crusoe completed site selection, approvals, and power strategy for the campus.",
+   "url": "https://www.crusoe.ai/resources/newsroom/crusoe-wyoming-data-center-campus-update",
+   "source_title": "Google has acquired Crusoe's data center site in southeast Wyoming",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50397711",
+   "hn_points": 104,
+   "hn_comments": 93,
+   "published": "2026-11-06T20:09:14+00:00",
+   "score": 5.516,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "AI is dramatically accelerating AI research",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.planned-obsolescence.org/p/ai-is-dramatically-accelerating-ai",
+   "source_title": "AI is dramatically accelerating AI research",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50397994",
+   "hn_points": 385,
+   "hn_comments": 362,
+   "published": "2026-11-06T20:27:23+00:00",
+   "score": 6.49,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "ChatGPT silently passes data between connectors and the bounty wants an ID card",
+   "kicker": "",
+   "summary": "In a conversation with two connectors enabled, ChatGPT made a follow-up tool call through a different connector than the one that started the flow. The user was not told about the switch. The call carried a one-time confirmation code from the first connector’s widget.",
+   "url": "https://community.openai.com/t/security-follow-up-tool-call-silently-routed-to-a-different-connector/1413053",
+   "source_title": "ChatGPT silently passes data between connectors and the bounty wants an ID card",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50399569",
+   "hn_points": 94,
+   "hn_comments": 39,
+   "published": "2026-11-06T22:50:43+00:00",
+   "score": 5.4,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic IPO buyers see valuation as low as $1.1T",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-06/anthropic-ipo-valuation-expectations-pressured-after-ai-rout",
+   "source_title": "Anthropic IPO buyers see valuation as low as $1.1T",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50394906",
+   "hn_points": 322,
+   "hn_comments": 631,
+   "published": "2026-11-06T16:54:36+00:00",
+   "score": 6.38,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Memorilla: Latent Semantic Memory for LLMs",
+   "kicker": "",
+   "summary": "Memory enables large language models (LLMs) to use information beyond their parameters, such as past user conversations, long documents, or an agent's earlier actions. For a frozen LLM, access to this accumulated knowledge is limited to what a memory system places in its context window.",
+   "url": "https://arxiv.org/abs/2610.21375",
+   "source_title": "Memorilla: Latent Semantic Memory for LLMs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50395919",
+   "hn_points": 125,
+   "hn_comments": 14,
+   "published": "2026-11-06T18:03:33+00:00",
+   "score": 5.345,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Nvidia was in 1 in 11 startup rounds over $100M last year",
+   "kicker": "",
+   "summary": "NVIDIA and NVentures were named in 79 of 903 venture rounds of $100M or more from October 2025 to September 2026. Sequoia was in 75 and Andreessen Horowitz in 73. 38% had a corporate investor.",
+   "url": "https://datahyena.com/research/a-chipmaker-was-in-one-of-every-eleven-100m-rounds/",
+   "source_title": "Nvidia was in 1 in 11 startup rounds over $100M last year",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50392256",
+   "hn_points": 82,
+   "hn_comments": 70,
+   "published": "2026-11-06T13:48:35+00:00",
+   "score": 5.205,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "JavaScript web apps with WASM layout and GPU rendering in 280 KB",
+   "kicker": "Show HN",
+   "summary": "Over the past year, I have been working to find a better way to write cross-platform apps. The problems I am trying to solve: - Native frameworks only work on a subset of platforms, so a different implementation of the UI needs to be written per target.",
+   "url": "https://github.com/rkaehn/uniform",
+   "source_title": "Show HN: JavaScript web apps with WASM layout and GPU rendering in 280 KB",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50401844",
+   "hn_points": 46,
+   "hn_comments": 23,
+   "published": "2026-11-07T05:16:31+00:00",
+   "score": 5.04,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Rune: A native GPU-rendered Rust UI framework for macOS, Windows, Linux and web",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/anomalyco/rune",
+   "source_title": "Rune: A native GPU-rendered Rust UI framework for macOS, Windows, Linux and web",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50394569",
+   "hn_points": 179,
+   "hn_comments": 132,
+   "published": "2026-11-06T16:31:32+00:00",
+   "score": 5.814,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Outbound SIP calling is now available to all organizations",
+   "kicker": "",
+   "summary": "",
+   "url": "https://developers.openai.com/api/docs/guides/voice-sip",
+   "source_title": "Outbound SIP calling is now available to all organizations",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50399695",
+   "hn_points": 76,
+   "hn_comments": 65,
+   "published": "2026-11-06T23:03:55+00:00",
+   "score": 5.342,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "University libraries are being swarmed by AI bots, putting public access at risk",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.cbc.ca/news/world/university-libraries-ai-data-scraping-bots-9.7408287",
+   "source_title": "University libraries are being swarmed by AI bots, putting public access at risk",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50392499",
+   "hn_points": 138,
+   "hn_comments": 61,
+   "published": "2026-11-06T14:13:09+00:00",
+   "score": 5.209,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Microsoft is winding down Oracle deal to rent AI cloud capacity",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/business/microsoft-is-winding-down-oracle-deal-rent-ai-cloud-capacity-bloomberg-news-2026-11-06/",
+   "source_title": "Microsoft is winding down Oracle deal to rent AI cloud capacity",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50395933",
+   "hn_points": 109,
+   "hn_comments": 20,
+   "published": "2026-11-06T18:04:06+00:00",
+   "score": 5.006,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Perplexity launches AI agents for work",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.perplexity.ai/en-GB/hub/blog/teammates-are-agents-for-complex-ongoing-work",
+   "source_title": "Perplexity launches AI agents for work",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50395866",
+   "hn_points": 64,
+   "hn_comments": 54,
+   "published": "2026-11-06T17:59:41+00:00",
+   "score": 4.81,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "The Stacks Project, Formalized in Lean",
+   "kicker": "",
+   "summary": "",
+   "url": "https://axiommath.ai/research/the-stacks-project-formalized/",
+   "source_title": "The Stacks Project, Formalized in Lean",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50380979",
+   "hn_points": 97,
+   "hn_comments": 26,
+   "published": "2026-11-05T16:16:59+00:00",
+   "score": 4.731,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs",
+   "kicker": "",
+   "summary": "When deploying diffusion models in design tools, image editors, and visual production workflows, developers must account for inference latency.",
+   "url": "https://developer.nvidia.com/blog/speed-up-image-generation-with-flux-3-image-klein-on-nvidia-blackwell-gpus/",
+   "source_title": "Speed Up Image Generation with FLUX 3 Image Klein on NVIDIA Blackwell GPUs",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-06T22:20:20+00:00",
+   "score": 2.34,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Accelerating Reinforcement Learning Weight Refit with the Reshard Collective",
+   "kicker": "",
+   "summary": "During reinforcement learning (RL) post-training, training trajectories are generated on the fly by running inference with the current policy model.",
+   "url": "https://developer.nvidia.com/blog/accelerating-reinforcement-learning-weight-refit-with-the-reshard-collective/",
+   "source_title": "Accelerating Reinforcement Learning Weight Refit with the Reshard Collective",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-06T18:03:26+00:00",
+   "score": 2.251,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 258,
+  "clusters": 46,
+  "enriched": 34,
+  "ai_by_model": {},
+  "rule_based": 20
+ }
+}

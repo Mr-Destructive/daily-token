@@ -1,0 +1,373 @@
+{
+ "format": 2,
+ "date": "2026-11-21",
+ "generated_at": "2026-12-12T13:39:41+00:00",
+ "brief": "21 stories from 3 sources.",
+ "stories": [
+  {
+   "headline": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/inkling2mini",
+   "source_title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+   "sources": [
+    "Hugging Face",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50581260",
+   "hn_points": 1493,
+   "hn_comments": 298,
+   "published": "2026-11-20T00:00:00+00:00",
+   "score": 8.918,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Language Models Can Rewrite Their Own Weights",
+   "kicker": "",
+   "summary": "A language model is trained once and frozen. Making it better takes another training run, or a prompt, a harness or extra computation at inference that is gone once the task ends.",
+   "url": "https://arxiv.org/abs/2611.21885",
+   "source_title": "Language Models Can Rewrite Their Own Weights",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50577265",
+   "hn_points": 495,
+   "hn_comments": 147,
+   "published": "2026-11-20T16:29:06+00:00",
+   "score": 6.443,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google workers tell their employer not to punish schools that don't want AI",
+   "kicker": "",
+   "summary": "Executives are “convinced that resistance to AI\" just means schools \"don’t see the vision,” a Google staffer said.",
+   "url": "https://www.motherjones.com/politics/2026/11/google-alphabet-union-school-ai-protest-gemini-workers-petition/",
+   "source_title": "Google workers tell their employer not to punish schools that don't want AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50577901",
+   "hn_points": 285,
+   "hn_comments": 231,
+   "published": "2026-11-20T16:59:27+00:00",
+   "score": 6.178,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
+   "kicker": "",
+   "summary": "The Models Engineering Index combines various high-quality evaluations to accurately assess language models' engineering performance.",
+   "url": "https://git-aarvin.github.io/mei/",
+   "source_title": "Gemini 4 Neon is the new #1 on the Models Engineering Index",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50568130",
+   "hn_points": 378,
+   "hn_comments": 249,
+   "published": "2026-11-19T23:35:35+00:00",
+   "score": 5.996,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/business/2026/nov/20/global-stock-markets-slump-anthropic-ipo-ai-sell-off",
+   "source_title": "Nasdaq erases all 2026 gains as AI sell-off dampens Anthropic’s second day",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50574383",
+   "hn_points": 534,
+   "hn_comments": 945,
+   "published": "2026-11-20T13:29:59+00:00",
+   "score": 6.669,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "ClawDOS: An AI coding agent for DOS",
+   "kicker": "",
+   "summary": "",
+   "url": "http://ricapar.net/ClawDOS/",
+   "source_title": "ClawDOS – An AI coding agent for DOS",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50586292",
+   "hn_points": 176,
+   "hn_comments": 53,
+   "published": "2026-11-21T05:38:01+00:00",
+   "score": 5.959,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "US SEC's Nvidia probe is examining potential accounting issues: sources",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627",
+   "source_title": "US SEC's Nvidia probe is examining potential accounting issues – sources",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50581438",
+   "hn_points": 310,
+   "hn_comments": 171,
+   "published": "2026-11-20T19:28:09+00:00",
+   "score": 5.941,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Vibecoding an inference chip",
+   "kicker": "",
+   "summary": "",
+   "url": "https://ankitg.me/blog/vibecoding-inference-chip/",
+   "source_title": "Vibecoding an inference chip",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50579297",
+   "hn_points": 180,
+   "hn_comments": 80,
+   "published": "2026-11-20T18:15:16+00:00",
+   "score": 5.789,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "AI is giving everyone the same advice",
+   "kicker": "",
+   "summary": "",
+   "url": "https://a90.com/experiments/same-advice/",
+   "source_title": "AI is giving everyone the same advice",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50577872",
+   "hn_points": 129,
+   "hn_comments": 56,
+   "published": "2026-11-20T16:58:05+00:00",
+   "score": 5.515,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Llms.txt and MCP didn't move the needle",
+   "kicker": "",
+   "summary": "We added llms.txt and an MCP server to make Backpack AI-ready. Neither helped much. Here's what actually made agents good at our package, ranked by impact.",
+   "url": "https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did",
+   "source_title": "Llms.txt and MCP didn't move the needle",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50574772",
+   "hn_points": 31,
+   "hn_comments": 21,
+   "published": "2026-11-20T14:00:23+00:00",
+   "score": 4.477,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "No Bailout for the AI Bubble, Anthropic IPO Protesters Say",
+   "kicker": "",
+   "summary": "Demonstrators gathered outside the Nasdaq in New York City as Anthropic CEO Dario Amodei and company executives rang the opening bell.",
+   "url": "https://www.techpolicy.press/no-bailout-for-the-ai-bubble-anthropic-ipo-protesters-say/",
+   "source_title": "No Bailout for the AI Bubble, Anthropic IPO Protesters Say",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50564282",
+   "hn_points": 51,
+   "hn_comments": 36,
+   "published": "2026-11-19T18:42:13+00:00",
+   "score": 4.438,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "European rights court bars Romanian lawyer for 2 years over AI citations",
+   "kicker": "",
+   "summary": "On 13 November 2026 the President of the Court decided to exclude a Romanian lawyer from representing or otherwise assisting litigants before the Court, for a period of two years.",
+   "url": "https://www.echr.coe.int/w/romanian-lawyer-barred-for-two-years-from-representing-applicants-before-the-court-over-unverified-ai-generated-citations",
+   "source_title": "European rights court bars Romanian lawyer for 2 years over AI citations",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50579237",
+   "hn_points": 24,
+   "hn_comments": 4,
+   "published": "2026-11-20T18:11:11+00:00",
+   "score": 4.221,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Apple is building an AI agent",
+   "kicker": "",
+   "summary": "Apple is hiring an engineer to work on an AI agent that can browse the web on your behalf, work across apps, write code, call services, and more.",
+   "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
+   "source_title": "Apple is building an AI agent",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50573166",
+   "hn_points": 19,
+   "hn_comments": 11,
+   "published": "2026-11-20T11:22:27+00:00",
+   "score": 4.057,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "No spy. No temptress. The Nvidia love affair is called RICO",
+   "kicker": "",
+   "summary": "Oh, pa-lease. The so-called “sex-pionage” scandal is a brilliant cover-up. Until last week, Jensen Huang was CEO of Nvidia, sole maker of Blackwell, the advanced AI chip the planet is salivating for.",
+   "url": "https://www.gregpalast.com/the-so-called-affair-between-the-nvidia-chief-and-the-chinese-spy/",
+   "source_title": "No spy. No temptress. The Nvidia love affair is called RICO",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50570920",
+   "hn_points": 26,
+   "hn_comments": 2,
+   "published": "2026-11-20T06:33:34+00:00",
+   "score": 3.959,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Epic Games Turns to AI Coding for the Unreal Engine",
+   "kicker": "",
+   "summary": "",
+   "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+   "source_title": "Epic Games Turns to AI Coding for the Unreal Engine",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50573681",
+   "hn_points": 58,
+   "hn_comments": 62,
+   "published": "2026-11-20T12:16:36+00:00",
+   "score": 4.95,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Aviator: HubSpot's Agent Harness",
+   "kicker": "",
+   "summary": "Aviator is the Java agent harness behind Breeze Assistant and agents across HubSpot. It runs the agent loop, works with any model, scales to thousands of tools, and gives agents skills and a sandboxed computer.",
+   "url": "https://hubspot.engineering/blog/aviator-hubspots-agent-harness/",
+   "source_title": "Aviator: HubSpot's Agent Harness",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50562442",
+   "hn_points": 31,
+   "hn_comments": 3,
+   "published": "2026-11-19T16:42:34+00:00",
+   "score": 3.811,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Leaky AI supply chain is exposing secret user data at an alarming rate",
+   "kicker": "",
+   "summary": "",
+   "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+   "source_title": "Leaky AI supply chain is exposing secret user data at an alarming rate",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50582794",
+   "hn_points": 71,
+   "hn_comments": 8,
+   "published": "2026-11-20T21:53:39+00:00",
+   "score": 4.718,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.researchgate.net/publication/418143113_The_Hungry_Butler_Effect_Concealed_Commercial_Incentives_and_the_Erosion_of_Epistemic_Rigour_in_Large_Language_Models",
+   "source_title": "The Hungry Butler Effect: Concealed Commercial Incentives in LLMs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50583117",
+   "hn_points": 56,
+   "hn_comments": 20,
+   "published": "2026-11-20T22:18:20+00:00",
+   "score": 4.695,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Wife of Senior Nvidia Executive Caught Up in Alleged AI Chip Smuggling Scandal",
+   "kicker": "",
+   "summary": "Super Micro chip-smuggling charges, a shareholder suit naming a former executive, and an unverified Nvidia connection explained in one place.",
+   "url": "https://www.gadgetreview.com/wife-of-senior-nvidia-executive-caught-up-in-alleged-ai-chip-smuggling-scandal",
+   "source_title": "Wife of Senior Nvidia Executive Caught Up in Alleged AI Chip Smuggling Scandal",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50557420",
+   "hn_points": 32,
+   "hn_comments": 0,
+   "published": "2026-11-19T08:23:41+00:00",
+   "score": 3.476,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "kicker": "",
+   "summary": "Yossi Matias, Vice President, Google & GM, Google Research, Yaniv Leviathan, Google Fellow, Google Research, and Janet Zhou, Group Product Manager, Google Maps When we introduced Google Duplex in 2018, it pioneered natural voice conversations between AI and local businesses over the phone.",
+   "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
+   "source_title": "How Google Duplex evolved to also call businesses for you in Gemini",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-20T23:30:30+00:00",
+   "score": 3.165,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "A game you cannot win unless you have a quantum computer",
+   "kicker": "",
+   "summary": "Shashwat Kumar and Rodrigo Cortiñas, Research Scientists, Google Quantum AI, Google Research On a superconducting processor, we turned one of quantum mechanics’ strangest features into something you can measure, benchmark, and put to work across systems as large as 105 qubits.",
+   "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
+   "source_title": "A game you cannot win unless you have a quantum computer",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-19T20:03:00+00:00",
+   "score": 2.593,
+   "written_by": "rules",
+   "section": "research"
+  }
+ ],
+ "stats": {
+  "items": 237,
+  "clusters": 34,
+  "enriched": 23,
+  "ai_by_model": {},
+  "rule_based": 21
+ }
+}

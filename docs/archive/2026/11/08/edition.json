@@ -1,0 +1,321 @@
+{
+ "format": 2,
+ "date": "2026-11-08",
+ "generated_at": "2026-12-12T13:37:50+00:00",
+ "brief": "18 stories from 1 sources.",
+ "stories": [
+  {
+   "headline": "Goodbye Claude, hello Pi",
+   "kicker": "",
+   "summary": "I’ve been a longtime Claude Code user, ever since it became available in the Claude Pro subscription plan over a year ago. I remember the first time I used it, feeling giddy as it spat out messy Python code for whatever random weekend project I was working on, all from a single prompt.",
+   "url": "https://caleb.software/posts/claude-to-pi.html",
+   "source_title": "Goodbye Claude, hello Pi",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50410107",
+   "hn_points": 833,
+   "hn_comments": 493,
+   "published": "2026-11-08T03:11:48+00:00",
+   "score": 7.05,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+   "kicker": "",
+   "summary": "Secure everything coding agents build, use, and ship - prevent risk before code exists, AutoFix the backlog, and protect the coding agents and supply chain.",
+   "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
+   "source_title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50407882",
+   "hn_points": 629,
+   "hn_comments": 433,
+   "published": "2026-11-07T20:45:32+00:00",
+   "score": 6.818,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+   "kicker": "",
+   "summary": "Zero-GPU CPU inference for 26B-284B MoE models (Inkling-2-Mini Monza-RS v3, Qwen3.8 176.5B, DeepSeek-V4 284B, Nemotron-30B) + AVX-512 Fusion & RouteCrack 2.0.",
+   "url": "https://github.com/synchopate/llama-modchip",
+   "source_title": "Llama-modchip: 284B DeepSeek on 64GB RAM, no GPU",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50411961",
+   "hn_points": 487,
+   "hn_comments": 211,
+   "published": "2026-11-08T10:22:04+00:00",
+   "score": 6.762,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Agent memory needs its OpenTelemetry moment",
+   "kicker": "",
+   "summary": "Every agent tool stores memory in its own shape, and every week someone builds another one. None of them can read the others. Observability had the same problem until OpenTelemetry gave everyone one data model to share.",
+   "url": "https://www.lorekit.io/blog/open-agent-memory-format",
+   "source_title": "Agent memory needs its OpenTelemetry moment",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50411467",
+   "hn_points": 191,
+   "hn_comments": 112,
+   "published": "2026-11-08T08:40:23+00:00",
+   "score": 6.113,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The end of Microsoft Research's AI Frontiers group",
+   "kicker": "",
+   "summary": "",
+   "url": "https://hunch.net/?p=13764006",
+   "source_title": "The end of Microsoft Research's AI Frontiers group",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50406563",
+   "hn_points": 515,
+   "hn_comments": 307,
+   "published": "2026-11-07T18:02:17+00:00",
+   "score": 6.595,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "MaxxBench: \"Nice DeepSWE score. But is it true?\"",
+   "kicker": "",
+   "summary": "",
+   "url": "https://maxxbench.unlap.ai/research/why-maxxbench/",
+   "source_title": "MaxxBench – \"Nice DeepSWE score. But is it true?\"",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50406222",
+   "hn_points": 409,
+   "hn_comments": 109,
+   "published": "2026-11-07T17:19:00+00:00",
+   "score": 6.306,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Wearable device makers are using brain data to train AI without telling users",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users",
+   "source_title": "Wearable device makers are using brain data to train AI without telling users",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50409856",
+   "hn_points": 120,
+   "hn_comments": 97,
+   "published": "2026-11-08T02:02:38+00:00",
+   "score": 5.431,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "US intelligence: Jensen Huang had affair with Chinese spy; linked to smuggling",
+   "kicker": "",
+   "summary": "U.S. intelligence sources suggest that Nvidia chief Jensen Huang was targeted by Chinese intelligence in a 'honeypot' operation involving Megaspeed executive Alice Huang.",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/us-intelligence-believes-jensen-huang-had-romantic-relationship-with-chinese-spy-in-honeypot-operation-spy-suspect-linked-to-company-accused-of-smuggling-usd2-billion-in-ai-chips",
+   "source_title": "US intelligence: Jensen Huang had affair with Chinese spy; linked to smuggling",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50406541",
+   "hn_points": 26,
+   "hn_comments": 4,
+   "published": "2026-11-07T18:00:02+00:00",
+   "score": 4.264,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Protesters break into Microsoft data center site in Amsterdam",
+   "kicker": "",
+   "summary": "Europe is witnessing a wave of protests against data centers.",
+   "url": "https://www.theverge.com/news/1028549/protesters-microsoft-data-center-site-amsterdam",
+   "source_title": "Protesters break into Microsoft data center site in Amsterdam",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50392330",
+   "hn_points": 39,
+   "hn_comments": 39,
+   "published": "2026-11-06T13:55:56+00:00",
+   "score": 4.189,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "AMD CEO saying it's a \"data center first\" company and PC sales will plummet",
+   "kicker": "",
+   "summary": "'We are a data center first company': AMD's CEO makes it clear where the firm's priorities lie, with consumers now effectively sidelined.",
+   "url": "https://www.techradar.com/computing/gpu/amd-ceo-enrages-gamers-by-saying-its-now-a-data-center-first-company-and-predicts-pc-sales-will-plummet-by-a-double-digit-percentage-in-2027",
+   "source_title": "AMD CEO saying it's a \"data center first\" company and PC sales will plummet",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50396819",
+   "hn_points": 35,
+   "hn_comments": 25,
+   "published": "2026-11-06T19:05:15+00:00",
+   "score": 4.176,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "We compressed a 31B video+audio diffusion model to 14B, 6 steps, INT8",
+   "kicker": "Show HN",
+   "summary": "",
+   "url": "https://github.com/Video-Rebirth/hyperflow-h3-flash",
+   "source_title": "Show HN: We compressed a 31B video+audio diffusion model to 14B, 6 steps, INT8",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50405263",
+   "hn_points": 84,
+   "hn_comments": 14,
+   "published": "2026-11-07T15:16:01+00:00",
+   "score": 5.047,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I don't care if web content is AI-generated",
+   "kicker": "",
+   "summary": "I’ve noticed people taking an interest in the “small net” or “small web” because they’re fed up with the amount of material on the mainstream web which is generated by large language models (LLMs) and the like. They complain about “AI slop”, which I take to mean poor-quality, low-effort, unoriginal content.",
+   "url": "https://kevinboone.me/ai.html",
+   "source_title": "I don't care if web content is AI-generated",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50404622",
+   "hn_points": 15,
+   "hn_comments": 12,
+   "published": "2026-11-07T14:02:56+00:00",
+   "score": 3.988,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI coding agent setups from 663 Hacker News comments",
+   "kicker": "",
+   "summary": "On November 4, 2026, an Ask HN thread asked developers for their current AI agent setup, and 663 comments came back.",
+   "url": "https://theainewsreport.com/2026-11-06-hn-agentic-setups-counted.html",
+   "source_title": "AI coding agent setups from 663 Hacker News comments",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50394444",
+   "hn_points": 30,
+   "hn_comments": 4,
+   "published": "2026-11-06T16:23:51+00:00",
+   "score": 3.814,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Implementing GPT-2 in CSS",
+   "kicker": "",
+   "summary": "How I got GPT-2 small to run in a stylesheet (and a whole lot of fonts), with zero JavaScript.",
+   "url": "https://shubhampatil.dev/blog/gpt2-css",
+   "source_title": "Implementing GPT-2 in CSS",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50400576",
+   "hn_points": 22,
+   "hn_comments": 3,
+   "published": "2026-11-07T01:01:10+00:00",
+   "score": 3.783,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Brave Sells Its Search Index to AI, and Your Website Is Probably in It",
+   "kicker": "",
+   "summary": "The New York Times says Brave copied 30 billion pages and sold them to AI companies. Your website is probably in that index.",
+   "url": "https://www.searchenginejournal.com/brave-sells-its-search-index-to-ai-and-your-website-is-probably-in-it/595829/",
+   "source_title": "Brave Sells Its Search Index to AI, and Your Website Is Probably in It",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50401213",
+   "hn_points": 16,
+   "hn_comments": 4,
+   "published": "2026-11-07T02:59:27+00:00",
+   "score": 3.67,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI Finds 948 Local Privilege Escalation Bugs in the Linux Kernel",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.phoronix.com/news/OpenAI-948-Linux-LPE-Bugs",
+   "source_title": "OpenAI Finds 948 Local Privilege Escalation Bugs in the Linux Kernel",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50391804",
+   "hn_points": 34,
+   "hn_comments": 20,
+   "published": "2026-11-06T12:59:43+00:00",
+   "score": 4.004,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Global stocks tumble as AI panic grips markets after Democrats' midterm success",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/business/live/2026/nov/06/global-stocks-tumble-ai-panic-markets-democrats-midterms-success-jobs-oil-dollar-latest-news-updates",
+   "source_title": "Global stocks tumble as AI panic grips markets after Democrats' midterm success",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50389401",
+   "hn_points": 36,
+   "hn_comments": 17,
+   "published": "2026-11-06T07:52:53+00:00",
+   "score": 3.911,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Hugging Face's CEO Says His P(Doom) Is 'Close to Zero'",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wired.com/story/wired-world-fair-2026-clement-delangue-hugging-face/",
+   "source_title": "Hugging Face's CEO Says His P(Doom) Is 'Close to Zero'",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50388752",
+   "hn_points": 34,
+   "hn_comments": 19,
+   "published": "2026-11-06T06:06:33+00:00",
+   "score": 3.854,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 216,
+  "clusters": 25,
+  "enriched": 20,
+  "ai_by_model": {},
+  "rule_based": 18
+ }
+}

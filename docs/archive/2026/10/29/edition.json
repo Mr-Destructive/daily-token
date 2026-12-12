@@ -1,0 +1,390 @@
+{
+ "format": 2,
+ "date": "2026-10-29",
+ "generated_at": "2026-12-12T13:36:21+00:00",
+ "brief": "22 stories from 3 sources.",
+ "stories": [
+  {
+   "headline": "Gemini 4 Carbon: Our next frontier model",
+   "kicker": "",
+   "summary": "Gemini 4 Carbon is our strongest model with state-of-the-art cybersecurity and long horizon capabilities.",
+   "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+   "source_title": "Gemini 4 Carbon: Our next frontier model",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50276792",
+   "hn_points": 1019,
+   "hn_comments": 803,
+   "published": "2026-10-28T17:00:58+00:00",
+   "score": 10.401,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Leak Exposes 41,000 Homeland Security Workers-Including Undercover ICE Agents",
+   "kicker": "",
+   "summary": "The leaked records include the locations of ICE and CBP facilities, workers’ cell phone numbers, and the members of groups tied to wiretap programs, Palantir software, and xAI’s Grok chatbot.",
+   "url": "https://www.wired.com/story/massive-leak-exposes-41000-homeland-security-workers-including-undercover-ice-agents/",
+   "source_title": "Leak Exposes 41,000 Homeland Security Workers–Including Undercover ICE Agents",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50280864",
+   "hn_points": 473,
+   "hn_comments": 304,
+   "published": "2026-10-28T21:03:24+00:00",
+   "score": 6.605,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Dayjob: Tax: evaluating AI agents on 50 professional tax assignments",
+   "kicker": "",
+   "summary": "DAYJOB: Tax evaluates AI agents across 50 realistic tax environments, testing their ability to navigate messy records, exercise professional judgment, and deliver reliable tax work.",
+   "url": "https://surgehq.ai/blog/dayjob-tax",
+   "source_title": "Dayjob: Tax – evaluating AI agents on 50 professional tax assignments",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50275626",
+   "hn_points": 267,
+   "hn_comments": 172,
+   "published": "2026-10-28T15:46:30+00:00",
+   "score": 6.074,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude Code regularly sends each background agent’s transcript to its model",
+   "kicker": "",
+   "summary": "",
+   "url": "https://gist.github.com/flamerix-ai/c3905705cc4205e5de3011fa2e74efce",
+   "source_title": "Claude Code regularly sends each background agent’s transcript to its model",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50284255",
+   "hn_points": 591,
+   "hn_comments": 236,
+   "published": "2026-10-29T03:33:42+00:00",
+   "score": 6.843,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Agent SDK",
+   "kicker": "",
+   "summary": "The Agent SDK is the framework we use to build our own managed agents like Bugbot, Security Reviewer, and Rollouts. Define agents in code and deploy them with one command.",
+   "url": "https://cursor.com/blog/agent-sdk",
+   "source_title": "The Agent SDK",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50273731",
+   "hn_points": 143,
+   "hn_comments": 132,
+   "published": "2026-10-28T14:02:20+00:00",
+   "score": 5.626,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "AI execs may be too out of touch to build for the general public",
+   "kicker": "",
+   "summary": "Tech leaders are flaunting how out of touch they are when they brag about using AI to connect with their families.",
+   "url": "https://techcrunch.com/2026/10/28/ai-execs-may-be-too-out-of-touch-to-build-for-the-general-public/",
+   "source_title": "AI execs may be too out of touch to build for the general public",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50281826",
+   "hn_points": 92,
+   "hn_comments": 76,
+   "published": "2026-10-28T22:27:46+00:00",
+   "score": 5.465,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "New York Times adds more AI features to its Cooking app. Users aren't thrilled",
+   "kicker": "",
+   "summary": "Sometimes, adding just one new ingredient to a stew can ruin the whole thing. And that's how at least some New York Times readers see its addition of AI features to its popular Cooking app.",
+   "url": "https://www.niemanlab.org/2026/10/the-new-york-times-is-adding-more-ai-features-to-its-cooking-app-and-users-arent-thrilled/",
+   "source_title": "New York Times adds more AI features to its Cooking app. Users aren't thrilled",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50282766",
+   "hn_points": 59,
+   "hn_comments": 113,
+   "published": "2026-10-29T00:16:08+00:00",
+   "score": 5.287,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Kentucky man becomes the first humanist granted religious exemption from AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://religionnews.com/2026/10/26/in-a-first-a-humanist-granted-a-religious-exemption-from-using-ai/",
+   "source_title": "Kentucky man becomes the first humanist granted religious exemption from AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50273396",
+   "hn_points": 496,
+   "hn_comments": 555,
+   "published": "2026-10-28T13:41:30+00:00",
+   "score": 6.259,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "MicroZig to Adopt Strict No LLM / No AI Policy",
+   "kicker": "",
+   "summary": "MicroZig is a toolbox for building embedded applications in Zig.",
+   "url": "https://github.com/ZigEmbeddedGroup/microzig/blob/main/CODE_OF_CONDUCT.md",
+   "source_title": "MicroZig to Adopt Strict No LLM / No AI Policy",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50282865",
+   "hn_points": 57,
+   "hn_comments": 81,
+   "published": "2026-10-29T00:30:37+00:00",
+   "score": 5.229,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Valve Responds to Developers Fearing AI Slop and Clones",
+   "kicker": "",
+   "summary": "Valve has advised developers concerned about AI clone games to focus on building a community and delivering steady updates.",
+   "url": "https://www.invenglobal.com/articles/27761/valve-responds-to-developers-fearing-ai-slop-and-clones",
+   "source_title": "Valve Responds to Developers Fearing AI Slop and Clones",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50273192",
+   "hn_points": 69,
+   "hn_comments": 87,
+   "published": "2026-10-28T13:27:24+00:00",
+   "score": 5.122,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Harvey raised 500M for legal AI, I built the same and open sourced it",
+   "kicker": "",
+   "summary": "CaseCite is an open-source, self-hosted legal RAG caselaw research & document analysis platform.",
+   "url": "https://github.com/thomasunise/casecite",
+   "source_title": "Harvey raised 500M for legal AI, I built the same and open sourced it",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50273623",
+   "hn_points": 70,
+   "hn_comments": 38,
+   "published": "2026-10-28T13:56:21+00:00",
+   "score": 5.034,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Big Tech's thirst for water is sparking a global resistance",
+   "kicker": "",
+   "summary": "In his new book “Hyperscale: The Ambition and Excess of Big Tech’s Data Empires,” writer Paris Marx examines how local communities are resisting the growing demand for water to cool data centers.",
+   "url": "https://restofworld.org/2026/ai-datacenters-water-resistance-global/",
+   "source_title": "Big Tech's thirst for water is sparking a global resistance",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50278754",
+   "hn_points": 52,
+   "hn_comments": 45,
+   "published": "2026-10-28T18:34:51+00:00",
+   "score": 4.975,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Google AI gets cagey when asked who won the 2020 elections",
+   "kicker": "",
+   "summary": "",
+   "url": "https://arstechnica.com/ai/2026/10/google-ai-gets-cagey-when-asked-who-won-the-2020-elections/",
+   "source_title": "Google AI gets cagey when asked who won the 2020 elections",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50280178",
+   "hn_points": 172,
+   "hn_comments": 76,
+   "published": "2026-10-28T20:10:16+00:00",
+   "score": 5.494,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia Nemotron 3.5 Transcribe: open ASR for 40 languages",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
+   "source_title": "Nvidia Nemotron 3.5 Transcribe: open ASR for 40 languages",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50275128",
+   "hn_points": 134,
+   "hn_comments": 26,
+   "published": "2026-10-28T15:17:53+00:00",
+   "score": 5.406,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Decompiling Games with AI: Virtueel Zoetermeer",
+   "kicker": "",
+   "summary": "I’m completely captivated by AI-assisted game decompilations. The way these projects work is by taking a game, running a disassembly tool on it and then writing the equivalent the source code until the compiled code matches the binary.",
+   "url": "https://bou.ke/blog/zoetermeer/",
+   "source_title": "Decompiling Games with AI: Virtueel Zoetermeer",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50273416",
+   "hn_points": 33,
+   "hn_comments": 8,
+   "published": "2026-10-28T13:43:32+00:00",
+   "score": 4.391,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "AI is ruining haunted houses",
+   "kicker": "",
+   "summary": "Increasingly, it feels like AI-generated content is everywhere. But while it’s often disappointing, it’s outright ruining the haunted attraction industry.",
+   "url": "https://www.plagiarismtoday.com/2026/10/26/ai-is-ruining-haunted-attractions/",
+   "source_title": "AI is ruining haunted houses",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50256230",
+   "hn_points": 48,
+   "hn_comments": 111,
+   "published": "2026-10-27T08:50:33+00:00",
+   "score": 4.34,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Scaling Hierarchical Networks",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.cartesia.ai/blog/from-tokens-to-bytes-part-1",
+   "source_title": "Scaling Hierarchical Networks",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50278253",
+   "hn_points": 92,
+   "hn_comments": 14,
+   "published": "2026-10-28T18:07:41+00:00",
+   "score": 5.161,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "I Used AI to Fake a Scientific Paper. Here's What Happened",
+   "kicker": "",
+   "summary": "",
+   "url": "https://spectrum.ieee.org/ai-generated-scientific-papers",
+   "source_title": "I Used AI to Fake a Scientific Paper. Here's What Happened",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50286738",
+   "hn_points": 49,
+   "hn_comments": 28,
+   "published": "2026-10-29T10:08:04+00:00",
+   "score": 5.117,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Nvidia Chief Seen as Target of Chinese Spy Plot",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/10/29/us/politics/nvidia-china-jensen-huang-trump.html",
+   "source_title": "Nvidia Chief Seen as Target of Chinese Spy Plot",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50286924",
+   "hn_points": 26,
+   "hn_comments": 3,
+   "published": "2026-10-29T10:34:16+00:00",
+   "score": 4.185,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+   "kicker": "",
+   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "url": "https://huggingface.co/blog/announcing-project-protostar",
+   "source_title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-10-29T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+   "kicker": "",
+   "summary": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+   "url": "https://huggingface.co/blog/anydecisionmodel",
+   "source_title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-10-29T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/mistral-large4",
+   "source_title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-10-29T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 241,
+  "clusters": 30,
+  "enriched": 27,
+  "ai_by_model": {},
+  "rule_based": 22
+ }
+}

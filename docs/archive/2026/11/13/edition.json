@@ -1,0 +1,339 @@
+{
+ "format": 2,
+ "date": "2026-11-13",
+ "generated_at": "2026-12-12T13:38:31+00:00",
+ "brief": "19 stories from 2 sources.",
+ "stories": [
+  {
+   "headline": "Introducing Gemini 4 Hydrogen",
+   "kicker": "",
+   "summary": "",
+   "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
+   "source_title": "Introducing Gemini 4 Hydrogen",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50471431",
+   "hn_points": 576,
+   "hn_comments": 356,
+   "published": "2026-11-12T18:00:50+00:00",
+   "score": 10.182,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+   "kicker": "",
+   "summary": "Claude's Status Page - Elevated errors on claude.ai, Claude Code, and platform.claude.com.",
+   "url": "https://status.claude.com/incidents/nn11wk485zfn",
+   "source_title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50481187",
+   "hn_points": 494,
+   "hn_comments": 392,
+   "published": "2026-11-13T10:18:13+00:00",
+   "score": 6.851,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
+   "kicker": "",
+   "summary": "Our forensic analysis of publicly released AI models finds evidence that DeepSeek, Moonshot AI, MiniMax and Ant Group have gained access to NVIDIA’s Blackwell GPUs, despite restrictions on exporting these chips to China, and are using that hardware to create their AI models.",
+   "url": "https://unemploymentlabs.com/checkpoint-forensics",
+   "source_title": "Chinese frontier AI models carry the fingerprint of export-controlled GPUs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50474883",
+   "hn_points": 458,
+   "hn_comments": 199,
+   "published": "2026-11-12T21:56:11+00:00",
+   "score": 6.549,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
+   "kicker": "",
+   "summary": "Edge0-145B brings large-model AI to personal computers through model redesign, post-training, and inference optimization, building on Qwen3.8-Flash-Next.",
+   "url": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer",
+   "source_title": "Edge0-145B: Frontier AI Capabilities on Your Own Computer",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50475713",
+   "hn_points": 358,
+   "hn_comments": 106,
+   "published": "2026-11-12T23:06:17+00:00",
+   "score": 6.342,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Brave Search API now accepts agentic payments via the x402 protocol",
+   "kicker": "",
+   "summary": "Developers and AI agents can now pay for the Brave Search API on demand with USDC via the open x402 protocol, settling each query in real time without an account or API key.",
+   "url": "https://brave.com/blog/search-api-agentic-payments/",
+   "source_title": "Brave Search API now accepts agentic payments via the x402 protocol",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50477649",
+   "hn_points": 263,
+   "hn_comments": 151,
+   "published": "2026-11-13T03:08:08+00:00",
+   "score": 6.285,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI is turning Apple's app review process into a nightmare for synth developers",
+   "kicker": "",
+   "summary": "The surge of AI and AI-generated apps is overwhelming Apple’s app review process, leaving developers caught in the crossfire, two examples!",
+   "url": "https://synthanatomy.com/2026/11/ai-is-turning-apples-app-review-process-into-a-nightmare-for-developers.html",
+   "source_title": "AI is turning Apple's app review process into a nightmare for synth developers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50474311",
+   "hn_points": 199,
+   "hn_comments": 238,
+   "published": "2026-11-12T21:09:49+00:00",
+   "score": 6.051,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Data centers need power: lower income, rural residents pay the price",
+   "kicker": "",
+   "summary": "In 2025, data centers paid only 38% of the energy infrastructure costs linked to their growth, with households, especially rural and low-income residents, bearing the remaining burden.",
+   "url": "https://news.cornell.edu/stories/2026/11/data-centers-need-power-lower-income-rural-residents-pay-price",
+   "source_title": "Data centers need power – lower income, rural residents pay the price",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50473231",
+   "hn_points": 201,
+   "hn_comments": 235,
+   "published": "2026-11-12T19:53:54+00:00",
+   "score": 6.029,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Foundation Models framework",
+   "kicker": "",
+   "summary": "The Foundation Models framework is a native Swift API for integrating any large language model into your app.",
+   "url": "https://developer.apple.com/foundation-models-framework/",
+   "source_title": "Foundation Models framework",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50474361",
+   "hn_points": 269,
+   "hn_comments": 39,
+   "published": "2026-11-12T21:13:26+00:00",
+   "score": 6.002,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What thousands of conversations look like inside a language model",
+   "kicker": "",
+   "summary": "I mapped thousands of conversations inside Qwen to see how language takes shape.",
+   "url": "https://operator0x.com/field-notes/qwen-conversation-state-space/",
+   "source_title": "What thousands of conversations look like inside a language model",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50481321",
+   "hn_points": 132,
+   "hn_comments": 32,
+   "published": "2026-11-13T10:26:01+00:00",
+   "score": 5.729,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Jensen Huang resigns",
+   "kicker": "",
+   "summary": "",
+   "url": "https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f",
+   "source_title": "Jensen Huang resigns",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50467087",
+   "hn_points": 4060,
+   "hn_comments": 3493,
+   "published": "2026-11-11T22:36:35+00:00",
+   "score": 6.646,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Former Nvidia CEO Huang had a relationship with a second employee, sources say",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12/",
+   "source_title": "Former Nvidia CEO Huang had a relationship with a second employee, sources say",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50473190",
+   "hn_points": 460,
+   "hn_comments": 504,
+   "published": "2026-11-12T19:51:33+00:00",
+   "score": 6.629,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "AgentRun: open-source, Self-improving Managed Agents",
+   "kicker": "Show HN",
+   "summary": "We (GREP.AI, YC F26) are open-sourcing AgentRun and turning it into a full managed agents platform.",
+   "url": "https://github.com/Parcha-ai/agentrun/blob/main/README.md",
+   "source_title": "Show HN: AgentRun – open-source, Self-improving Managed Agents",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50471650",
+   "hn_points": 138,
+   "hn_comments": 41,
+   "published": "2026-11-12T18:15:48+00:00",
+   "score": 5.543,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I'm making LLMs work on small and old devices",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/hyperionaidev/smolmaxxing/",
+   "source_title": "I'm making LLMs work on small and old devices",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50468888",
+   "hn_points": 487,
+   "hn_comments": 180,
+   "published": "2026-11-12T15:23:10+00:00",
+   "score": 6.437,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI is destroying the trust between writers and readers",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theatlantic.com/books/2026/11/ai-literary-scams-amazon/689391/",
+   "source_title": "AI is destroying the trust between writers and readers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50481870",
+   "hn_points": 378,
+   "hn_comments": 239,
+   "published": "2026-11-13T11:13:46+00:00",
+   "score": 6.324,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Fitting Four 32 GB Resizable Bars Behind a PCIe Switch on Linux",
+   "kicker": "",
+   "summary": "Linux 7.0 sized a PCIe switch's bridge window too small for four 32 GB GPU BARs (can't assign; no space). A kernel module that pads the BARs fixes it.",
+   "url": "https://doug.sh/posts/gpu-bars-behind-a-pcie-switch/",
+   "source_title": "Fitting Four 32 GB Resizable Bars Behind a PCIe Switch on Linux",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50468720",
+   "hn_points": 94,
+   "hn_comments": 37,
+   "published": "2026-11-12T15:14:52+00:00",
+   "score": 5.235,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Claude Is Down",
+   "kicker": "",
+   "summary": "",
+   "url": "https://status.claude.com/history",
+   "source_title": "Claude Is Down",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50481220",
+   "hn_points": 200,
+   "hn_comments": 179,
+   "published": "2026-11-13T10:20:09+00:00",
+   "score": 5.901,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Singapore Says U.S. Not Helpful on Investigation into Suspected Spy's Company",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/11/12/business/nvidia-megaspeed-alice-huang.html",
+   "source_title": "Singapore Says U.S. Not Helpful on Investigation into Suspected Spy's Company",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50471621",
+   "hn_points": 186,
+   "hn_comments": 64,
+   "published": "2026-11-12T18:14:18+00:00",
+   "score": 5.479,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Chicago schools to Google: we'd rather lose Search than be forced to accept AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.techspot.com/news/114532-chicago-schools-tell-google-they-can-live-without.html",
+   "source_title": "Chicago schools to Google – we'd rather lose Search than be forced to accept AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50476586",
+   "hn_points": 90,
+   "hn_comments": 30,
+   "published": "2026-11-13T00:38:41+00:00",
+   "score": 5.378,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Why You Should Expect an AI Crash",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.economist.com/leaders/2026/11/12/why-you-should-expect-an-ai-crash",
+   "source_title": "Why You Should Expect an AI Crash",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50475735",
+   "hn_points": 103,
+   "hn_comments": 84,
+   "published": "2026-11-12T23:08:31+00:00",
+   "score": 5.26,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 257,
+  "clusters": 43,
+  "enriched": 28,
+  "ai_by_model": {},
+  "rule_based": 19
+ }
+}

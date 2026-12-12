@@ -1,0 +1,321 @@
+{
+ "format": 2,
+ "date": "2026-11-29",
+ "generated_at": "2026-12-12T13:40:32+00:00",
+ "brief": "18 stories from 1 sources.",
+ "stories": [
+  {
+   "headline": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "source_title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50686688",
+   "hn_points": 667,
+   "hn_comments": 323,
+   "published": "2026-11-29T10:46:31+00:00",
+   "score": 7.008,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Physics Breakthrough Simulator",
+   "kicker": "",
+   "summary": "A satirical clicker: tell your AI assistant \"yes, keep going\" 2,000 times to overturn physics, while managing your sleep and your grip on reality.",
+   "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+   "source_title": "Physics Breakthrough Simulator",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50678273",
+   "hn_points": 189,
+   "hn_comments": 73,
+   "published": "2026-11-28T14:52:45+00:00",
+   "score": 5.736,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Evidence Claude silently degrades output, instructed to hide it from the user",
+   "kicker": "",
+   "summary": "I was having Claude translate whole copyrighted books, which it had no problem with as long as they weren't political.",
+   "url": "https://twitter.com/nixonist/status/2126542374914650114",
+   "source_title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50685907",
+   "hn_points": 76,
+   "hn_comments": 24,
+   "published": "2026-11-29T08:00:29+00:00",
+   "score": 5.36,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "If AI takes every job who will buy things?",
+   "kicker": "",
+   "summary": "AI job loss won’t come all at once, and UBI isn’t coming to save us. Why slow job loss is worse, who keeps buying things, and who wins in an AI economy.",
+   "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+   "source_title": "If AI takes every job who will buy things?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50679023",
+   "hn_points": 67,
+   "hn_comments": 189,
+   "published": "2026-11-28T16:09:11+00:00",
+   "score": 5.261,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Pippin: Message your agents from any device",
+   "kicker": "Show HN",
+   "summary": "Hi guys, Made a quick way of messaging your agents when you're out and about. You can create a room, then copy and paste the message to your agent (which will read the protocol). It then gives you a QR code to scan with your phone/tablet.",
+   "url": "https://pippin.chat",
+   "source_title": "Show HN: Pippin – Message your agents from any device",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50680411",
+   "hn_points": 53,
+   "hn_comments": 34,
+   "published": "2026-11-28T18:17:58+00:00",
+   "score": 4.945,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+   "kicker": "",
+   "summary": "The LTE modem Koppar designed from a one-page spec has been built and brought up. It registers on 4G, sends texts and makes calls, and AI agents on the RealPCB benchmark are graded against its layout.",
+   "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+   "source_title": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50677822",
+   "hn_points": 48,
+   "hn_comments": 41,
+   "published": "2026-11-28T14:06:19+00:00",
+   "score": 4.822,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "I spent $715 on Fable 5.2 tokens to make this painting from code",
+   "kicker": "Show HN",
+   "summary": "I spent $715 of Fable 5.2 getting Claude Code to paint one picture, with no image model anywhere in it. 350 iterations over two days.",
+   "url": "https://elliotbonneville.com/a-715-painting/",
+   "source_title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50681407",
+   "hn_points": 32,
+   "hn_comments": 30,
+   "published": "2026-11-28T19:55:00+00:00",
+   "score": 4.663,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/RiccardoSottini/AffrescoUI",
+   "source_title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50677861",
+   "hn_points": 153,
+   "hn_comments": 110,
+   "published": "2026-11-28T14:09:39+00:00",
+   "score": 5.646,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+   "kicker": "",
+   "summary": "An intrepid developer has deleted their Linux OS and coded a tiny assembly-language bare-metal bootable alternative to run LLMs. As well as drastically cutting resource use, it seems to work far faster.",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster",
+   "source_title": "AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50684534",
+   "hn_points": 30,
+   "hn_comments": 10,
+   "published": "2026-11-29T02:49:46+00:00",
+   "score": 4.634,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+   "source_title": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50681538",
+   "hn_points": 87,
+   "hn_comments": 19,
+   "published": "2026-11-28T20:10:36+00:00",
+   "score": 5.208,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Trump's crypto company scrambles to save a loan backed by its own token",
+   "kicker": "",
+   "summary": "To save a loan backed by its own token, World Liberty sold its ETH at a loss and borrowed its own stablecoin, raising questions about how much money it actually has.",
+   "url": "https://www.citationneeded.news/world-liberty-dolomite-loan/",
+   "source_title": "Trump's crypto company scrambles to save a loan backed by its own token",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50684282",
+   "hn_points": 16,
+   "hn_comments": 3,
+   "published": "2026-11-29T02:03:26+00:00",
+   "score": 4.121,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI Isn't That Dangerous",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+   "source_title": "AI Isn't That Dangerous",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50678186",
+   "hn_points": 60,
+   "hn_comments": 78,
+   "published": "2026-11-28T14:42:41+00:00",
+   "score": 5.05,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "10x faster than Spark on a laptop",
+   "kicker": "",
+   "summary": "Krishiv 0.2 ran 22 TPC-H-derived queries at SF100 10.4x faster than Spark 4.2.0 on one laptop. Method, SF1000 results, how to reproduce, and the limits.",
+   "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+   "source_title": "10x faster than Spark on a laptop",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50679459",
+   "hn_points": 15,
+   "hn_comments": 11,
+   "published": "2026-11-28T16:48:03+00:00",
+   "score": 4.035,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Learning Smalltalk with AI after reading a 1981 paper",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.cs.virginia.edu/~evans/cs655/readings/smalltalk.html",
+   "source_title": "Learning Smalltalk with AI after reading a 1981 paper",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50684898",
+   "hn_points": 28,
+   "hn_comments": 4,
+   "published": "2026-11-29T04:05:39+00:00",
+   "score": 4.217,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "AI wiki clones are hurting your favourite wiki",
+   "kicker": "",
+   "summary": "",
+   "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+   "source_title": "AI wiki clones are hurting your favourite wiki",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50686027",
+   "hn_points": 23,
+   "hn_comments": 5,
+   "published": "2026-11-29T08:25:26+00:00",
+   "score": 4.166,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Connect to a livestream and make a robot toss balls",
+   "kicker": "",
+   "summary": "",
+   "url": "https://balltoss.comma.ai/",
+   "source_title": "Connect to a livestream and make a robot toss balls",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50682041",
+   "hn_points": 17,
+   "hn_comments": 5,
+   "published": "2026-11-28T21:07:14+00:00",
+   "score": 4.106,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "\"Sigh my Google account got banned\" [for using Gemini Neon/Antigravity]",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/itsnoahd/status/2126815531189596363",
+   "source_title": "\"Sigh my Google account got banned\" [for using Gemini Neon/Antigravity]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50684745",
+   "hn_points": 19,
+   "hn_comments": 12,
+   "published": "2026-11-29T03:32:13+00:00",
+   "score": 4.104,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1",
+   "source_title": "DeepMind chief says recent leap in AI capabilities is from self-improvement",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50685253",
+   "hn_points": 15,
+   "hn_comments": 1,
+   "published": "2026-11-29T05:24:19+00:00",
+   "score": 3.764,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 216,
+  "clusters": 31,
+  "enriched": 23,
+  "ai_by_model": {},
+  "rule_based": 18
+ }
+}

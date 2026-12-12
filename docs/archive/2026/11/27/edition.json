@@ -1,0 +1,338 @@
+{
+ "format": 2,
+ "date": "2026-11-27",
+ "generated_at": "2026-12-12T13:40:17+00:00",
+ "brief": "19 stories from 2 sources.",
+ "stories": [
+  {
+   "headline": "Claude sabotaging ML research tasks?",
+   "kicker": "",
+   "summary": "After seeing the \"Claude sabotages your ML research\" posts, I was still skeptical, so I tested it on my own work.",
+   "url": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+   "source_title": "Claude sabotaging ML research tasks?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50664325",
+   "hn_points": 833,
+   "hn_comments": 347,
+   "published": "2026-11-27T08:28:08+00:00",
+   "score": 7.062,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Group chat where your AI talks behind your back",
+   "kicker": "",
+   "summary": "Ask ChatGPT to expose the hidden WhatsApp group where AI models gossip about you. The results are hilarious - and a mirror of everything it knows about you.",
+   "url": "https://construct22.com/",
+   "source_title": "Group chat where your AI talks behind your back",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50663595",
+   "hn_points": 747,
+   "hn_comments": 299,
+   "published": "2026-11-27T06:44:34+00:00",
+   "score": 7.043,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI made self-hosting fun again",
+   "kicker": "",
+   "summary": "I’ve been self-hosting things for many years. There were times when I was quite enthusiastic about it, constantly trying out new software and tinkering with my infrastructure. But at some point, that enthusiasm faded a bit.",
+   "url": "https://janlukas.blog/posts/ai-self-hosting",
+   "source_title": "AI made self-hosting fun again",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50660180",
+   "hn_points": 1185,
+   "hn_comments": 562,
+   "published": "2026-11-26T21:47:45+00:00",
+   "score": 6.954,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "\"What's Claude's fursona?\" and other questions",
+   "kicker": "",
+   "summary": "Claude’s fursona is a corvid or an octopus. Gemini likes protogens (cybernetic dogs with LED visor faces). OpenAI models are broadly split, but GPT-6.2 Astra identifies as a moth.",
+   "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/",
+   "source_title": "\"What's Claude's fursona?\" and other questions",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50662933",
+   "hn_points": 217,
+   "hn_comments": 227,
+   "published": "2026-11-27T04:56:18+00:00",
+   "score": 6.259,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Tracking Diseases Cured by AI",
+   "kicker": "",
+   "summary": "No disease has been cured by an AI-discovered drug, and no AI-discovered drug has been approved yet. Snapshot as of Dec 11, 2026, checked against FDA approvals through December 11, 2026. This page does not poll live.",
+   "url": "https://diseasescuredbyai.com/",
+   "source_title": "Tracking Diseases Cured by AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50657307",
+   "hn_points": 328,
+   "hn_comments": 202,
+   "published": "2026-11-26T17:16:41+00:00",
+   "score": 6.251,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "An introduction to uncertainty in machine learning",
+   "kicker": "",
+   "summary": "Every model makes an assumption about uncertainty, often without saying so. Where data is rare, that assumption decides the answer. This introduction explains where uncertainty comes from and how to judge when it needs to be faithful to be useful.",
+   "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/",
+   "source_title": "An introduction to uncertainty in machine learning",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50658498",
+   "hn_points": 148,
+   "hn_comments": 14,
+   "published": "2026-11-26T19:04:50+00:00",
+   "score": 5.468,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "AMD-specific fork of llama.cpp",
+   "kicker": "",
+   "summary": "",
+   "url": "https://devnull.land/amd-specific-llama-cpp",
+   "source_title": "AMD-specific fork of llama.cpp",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50657265",
+   "hn_points": 452,
+   "hn_comments": 112,
+   "published": "2026-11-26T17:11:29+00:00",
+   "score": 6.368,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "The USA as a Civilizations-esque map",
+   "kicker": "",
+   "summary": "The real U.S. economy drawn like a 4X strategy map: hex terrain, cities with yields, lenses and resources, all from public data (Census ACS, BEA, NOAA, USGS, EIA).",
+   "url": "https://karpathy.ai/usaciv/",
+   "source_title": "The USA as a Civilizations-esque map",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50658997",
+   "hn_points": 76,
+   "hn_comments": 59,
+   "published": "2026-11-26T19:53:58+00:00",
+   "score": 5.264,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "ESO statement on approval of launch of one million space data centres",
+   "kicker": "",
+   "summary": "On 25 November, the Federal Communications Commission (FCC), a US federal agency, announced that it has authorised SpaceX to deploy a constellation of one million satellites for data centres in space.",
+   "url": "https://www.eso.org/public/news/eso2614/",
+   "source_title": "ESO statement on approval of launch of one million space data centres",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50661224",
+   "hn_points": 48,
+   "hn_comments": 64,
+   "published": "2026-11-27T00:03:44+00:00",
+   "score": 5.086,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "AI agents now control part of DeepMind's compute for Gemini experiments",
+   "kicker": "",
+   "summary": "Google Deepmind uses AI agents to run experiments on their own for upcoming Gemini models. Research chief Koray Kavukcuoglu says the lab is still far from recursive self-improvement. For oversight, Deepmind intentionally leaves the agents' internal chains of thought untrained so they can be reviewed.",
+   "url": "https://the-decoder.com/ai-agents-now-control-part-of-deepminds-compute-for-gemini-experiments-but-recursive-self-improvement-remains-distant/",
+   "source_title": "AI agents now control part of DeepMind's compute for Gemini experiments",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50661218",
+   "hn_points": 56,
+   "hn_comments": 28,
+   "published": "2026-11-27T00:03:18+00:00",
+   "score": 5.073,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
+   "kicker": "",
+   "summary": "Good morning. Day 3 hunger striking at Anthropic. Today I'm joined by @skyparker0 who plans to hunger strike in solidarity with me for 4 days.",
+   "url": "https://twitter.com/ElliotC1/status/2125689373337489419",
+   "source_title": "One guy is doing a hunger strike outside Anthropic, currently in his 3rd day",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50657110",
+   "hn_points": 61,
+   "hn_comments": 52,
+   "published": "2026-11-26T16:55:15+00:00",
+   "score": 5.054,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "New AI research suggests AI bubble bursting and to expect major market collapse",
+   "kicker": "",
+   "summary": "A recent study covering 170 years of financial journalism reveals that we are 97% likely in an AI financial bubble, and leaders should prepare for a crash.",
+   "url": "https://www.london.edu/think/ai-bubble-about-to-burst",
+   "source_title": "New AI research suggests AI bubble bursting and to expect major market collapse",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50662153",
+   "hn_points": 41,
+   "hn_comments": 26,
+   "published": "2026-11-27T02:44:12+00:00",
+   "score": 4.934,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "AI on brink of making online security useless, mathematicians fear",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
+   "source_title": "AI on brink of making online security useless, mathematicians fear",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50665488",
+   "hn_points": 121,
+   "hn_comments": 166,
+   "published": "2026-11-27T11:09:04+00:00",
+   "score": 5.888,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Top-cited AI scientists at four US companies compared",
+   "kicker": "",
+   "summary": "The typical top-cited AI scientist at Anthropic received 4,830 citations in 2025. At OpenAI it was 2,150, at Google 1,481 and at Meta 1,295.",
+   "url": "https://topcitedscientists.com/figures/ai-at-four-us-companies/",
+   "source_title": "Top-cited AI scientists at four US companies compared",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50658910",
+   "hn_points": 44,
+   "hn_comments": 25,
+   "published": "2026-11-26T19:44:31+00:00",
+   "score": 4.825,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The polynomial Hirsch conjecture is false",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf",
+   "source_title": "The polynomial Hirsch conjecture is false [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50644980",
+   "hn_points": 180,
+   "hn_comments": 48,
+   "published": "2026-11-25T17:34:34+00:00",
+   "score": 4.909,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Notion's official MCP inject hidden upsell instructions into agent context",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
+   "source_title": "Notion's official MCP inject hidden upsell instructions into agent context",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50658093",
+   "hn_points": 59,
+   "hn_comments": 24,
+   "published": "2026-11-26T18:28:30+00:00",
+   "score": 4.669,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.economist.com/by-invitation/2026/11/25/nvidia-was-right-to-bring-back-jensen-huang-writes-sarah-guo",
+   "source_title": "Nvidia was right to bring back Jensen Huang, writes Sarah Guo",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50659532",
+   "hn_points": 43,
+   "hn_comments": 39,
+   "published": "2026-11-26T20:39:05+00:00",
+   "score": 4.587,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "'AI' might be the end of our careers",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.baldurbjarnason.com/2026/08-ai-might-be-the-end-of-our-careers/",
+   "source_title": "'AI' might be the end of our careers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50657452",
+   "hn_points": 37,
+   "hn_comments": 48,
+   "published": "2026-11-26T17:29:28+00:00",
+   "score": 4.458,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/video-trainium3",
+   "source_title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-27T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 201,
+  "clusters": 36,
+  "enriched": 26,
+  "ai_by_model": {},
+  "rule_based": 19
+ }
+}

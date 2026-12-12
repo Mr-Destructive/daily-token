@@ -1,0 +1,406 @@
+{
+ "format": 2,
+ "date": "2026-11-10",
+ "generated_at": "2026-12-12T13:38:03+00:00",
+ "brief": "23 stories from 5 sources.",
+ "stories": [
+  {
+   "headline": "Claude Fable 5.2 and Mythos 5.2",
+   "kicker": "",
+   "summary": "Claude Fable 5.2 and Claude Mythos 5.2, our new models for the hardest technical challenges. Fable 5.2 sets a new bar in coding, finance, and the sciences.",
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "source_title": "Claude Fable 5.2 and Mythos 5.2",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50429906",
+   "hn_points": 1000,
+   "hn_comments": 8,
+   "published": "2026-11-09T18:01:10+00:00",
+   "score": 6.957,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google Gemini routes personal Drive files and emails to human annotators",
+   "kicker": "",
+   "summary": "Documentation of Gemini File Leaking Behavior.",
+   "url": "https://github.com/thisisme6598/gemini_files/",
+   "source_title": "Google Gemini routes personal Drive files and emails to human annotators",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50429426",
+   "hn_points": 740,
+   "hn_comments": 149,
+   "published": "2026-11-09T18:24:38+00:00",
+   "score": 6.711,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Muse Ember: Our smallest, most efficient model",
+   "kicker": "",
+   "summary": "Muse Ember is our smallest and most efficient model, designed for complex reasoning execution and the work agents repeat all day.",
+   "url": "https://research.meta.ai/blog/muse-ember",
+   "source_title": "Muse Ember: Our smallest, most efficient model",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50429024",
+   "hn_points": 334,
+   "hn_comments": 140,
+   "published": "2026-11-09T17:58:46+00:00",
+   "score": 6.229,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "CoreWeave bond yield tops 16% as AI credit stress rises",
+   "kicker": "",
+   "summary": "Coreweave's steep yields reflect stress in the AI debt markets as investors worry about a data center slowdown. What comes next.",
+   "url": "https://www.cnbc.com/2026/11/06/coreweave-bond-yield-tops-16percent-as-ai-credit-stress-rises.html",
+   "source_title": "CoreWeave bond yield tops 16% as AI credit stress rises",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50435660",
+   "hn_points": 196,
+   "hn_comments": 193,
+   "published": "2026-11-10T03:20:06+00:00",
+   "score": 6.143,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "AI usage generates a fragile codebase",
+   "kicker": "",
+   "summary": "",
+   "url": "https://evanxmerz.com/post/ai-usage-generates-a-fragile-codebase/",
+   "source_title": "AI usage generates a fragile codebase",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50438318",
+   "hn_points": 648,
+   "hn_comments": 624,
+   "published": "2026-11-10T10:25:58+00:00",
+   "score": 7.076,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "TPU 8tx and TPU 8i Max",
+   "kicker": "",
+   "summary": "We’ve expanded our eighth generation TPU portfolio with TPU 8tx and TPU 8i Max, marking four new TPU systems in a single year.",
+   "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/",
+   "source_title": "TPU 8tx and TPU 8i Max",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50432831",
+   "hn_points": 259,
+   "hn_comments": 77,
+   "published": "2026-11-09T13:02:50+00:00",
+   "score": 5.895,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Meet the Sad Wives of AI",
+   "kicker": "",
+   "summary": "Men are obsessed with AI. Many of their wives absolutely hate it, and them.",
+   "url": "https://www.wired.com/story/meet-the-sad-wives-of-ai/",
+   "source_title": "Meet the Sad Wives of AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50438429",
+   "hn_points": 79,
+   "hn_comments": 71,
+   "published": "2026-11-10T10:40:51+00:00",
+   "score": 5.522,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Fireworks AI security breach impacts Notion and their customers",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.notion.com/help/security-incident-involving-a-third-party-ai-vendor",
+   "source_title": "Fireworks AI security breach impacts Notion and their customers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50437106",
+   "hn_points": 167,
+   "hn_comments": 65,
+   "published": "2026-11-10T07:19:38+00:00",
+   "score": 5.961,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "A year after the 100% AI mandate nobody understands our code",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reddit.com/r/ClaudeCode/comments/1xq2n3t/a_year_after_the_100_ai_mandate_nobody/",
+   "source_title": "A year after the 100% AI mandate nobody understands our code",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50433079",
+   "hn_points": 163,
+   "hn_comments": 201,
+   "published": "2026-11-09T22:19:12+00:00",
+   "score": 5.932,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic launches roadshow for proposed initial public offering",
+   "kicker": "",
+   "summary": "Today Anthropic, PBC launched the roadshow for its proposed initial public offering of its Class A common stock.",
+   "url": "https://www.anthropic.com/news/roadshow-launch",
+   "source_title": "Anthropic launches roadshow for proposed initial public offering",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50438891",
+   "hn_points": 31,
+   "hn_comments": 54,
+   "published": "2026-11-10T11:38:57+00:00",
+   "score": 4.929,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Indie Game Development with AI",
+   "kicker": "",
+   "summary": "AI made creating games faster and easier. Yet, making a good game is still hard. This is my answer to the question \"If AI implements everything, what's left for me?\".",
+   "url": "https://www.sandromaglione.com/articles/indie-game-development-with-ai",
+   "source_title": "Indie Game Development with AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50432523",
+   "hn_points": 31,
+   "hn_comments": 43,
+   "published": "2026-11-09T21:33:55+00:00",
+   "score": 4.725,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The same H100 costs $2.69 or $12.29 an hour depending where you rent it",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/datareceipts/data-receipts/tree/main/109-gpu-pricing",
+   "source_title": "The same H100 costs $2.69 or $12.29 an hour depending where you rent it",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50427085",
+   "hn_points": 173,
+   "hn_comments": 86,
+   "published": "2026-11-09T15:39:01+00:00",
+   "score": 5.72,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I ran 120B MoE models on my 32GB M1 Max using under 16 GB",
+   "kicker": "",
+   "summary": "I've been trying to run large language models on my MacBook Pro. It has an M1 Max and 32GB of RAM, so a 60GB model obviously won't fit entirely in memory.",
+   "url": "https://mitln.github.io/moe-inference-engine/",
+   "source_title": "I ran 120B MoE models on my 32GB M1 Max using under 16 GB",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50430323",
+   "hn_points": 36,
+   "hn_comments": 13,
+   "published": "2026-11-09T19:20:34+00:00",
+   "score": 4.617,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Why Is AI Slop So Frustrating to Read?",
+   "kicker": "",
+   "summary": "Most AI slop is unclear writing. We break it into three faults and measure them: 78% of Claude Code reply sentences are unclear, vs 11% on Stack Overflow.",
+   "url": "https://zonderlabs.com/slop",
+   "source_title": "Why Is AI Slop So Frustrating to Read?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50433799",
+   "hn_points": 26,
+   "hn_comments": 5,
+   "published": "2026-11-09T23:21:45+00:00",
+   "score": 4.399,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Opening the datasets behind our AI weather models",
+   "kicker": "",
+   "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+   "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+   "source_title": "Opening the datasets behind our AI weather models",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-10T11:13:04+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "DeepX claims inference up to 100B parameters at less than 5 W",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.eetimes.com/deepx-tapes-out-second-gen-chip-projects-6-7x-performance-gain-with-lpddr5x-pim/",
+   "source_title": "DeepX claims inference up to 100B parameters at less than 5 W",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50429545",
+   "hn_points": 156,
+   "hn_comments": 27,
+   "published": "2026-11-09T18:33:58+00:00",
+   "score": 5.27,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Commerce Dept Inquiry into Megaspeed Halted After Nvdia Intervention",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/11/09/business/economy/nvidia-megaspeed-investigation-huang.html",
+   "source_title": "Commerce Dept Inquiry into Megaspeed Halted After Nvdia Intervention",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50427486",
+   "hn_points": 55,
+   "hn_comments": 6,
+   "published": "2026-11-09T16:10:07+00:00",
+   "score": 4.413,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia's China Problem",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://culperresearch.com/wp-content/uploads/2026/05/Culper_NVDA_5-13-2026.pdf",
+   "source_title": "Nvidia's China Problem [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50424604",
+   "hn_points": 46,
+   "hn_comments": 20,
+   "published": "2026-11-09T12:20:45+00:00",
+   "score": 4.37,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "The Race to Build a \"Find My\" for AI Chips",
+   "kicker": "",
+   "summary": "",
+   "url": "https://spectrum.ieee.org/find-my-ai-chip",
+   "source_title": "The Race to Build a \"Find My\" for AI Chips",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50425847",
+   "hn_points": 25,
+   "hn_comments": 15,
+   "published": "2026-11-09T14:09:02+00:00",
+   "score": 4.312,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Exploring the world's languages with Language Explorer",
+   "kicker": "",
+   "summary": "Daan van Esch, Senior Technical Program Manager, Google DeepMind and Uche Okonkwo, Senior Program Manager, Google Research Language Explorer, featured in an exhibition at the Museum of Communication in Berlin, Germany, lets you explore the world's linguistic diversity online through visualizations and data.",
+   "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
+   "source_title": "Exploring the world's languages with Language Explorer",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-09T20:29:39+00:00",
+   "score": 3.102,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "kicker": "",
+   "summary": "",
+   "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+   "source_title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-09T19:51:47+00:00",
+   "score": 4.089,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "kicker": "",
+   "summary": "Mixture-of-Experts (MoE) models have enabled state-of-the-art LLMs to be scaled to hundreds of billions of parameters, but they come with a fundamental and costly caveat: every expert MLP must occupy memory at inference time, even though the vast majority are idle for any given token.",
+   "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+   "source_title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-09T12:34:29+00:00",
+   "score": 2.937,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Make a Robot Arm Feel Weightless with NVIDIA Holoscan 5",
+   "kicker": "",
+   "summary": "Picture guiding a robot arm by hand while its motors supply just enough torque to support its weight and keep the robot upright.",
+   "url": "https://developer.nvidia.com/blog/make-a-robot-arm-feel-weightless-with-nvidia-holoscan-5/",
+   "source_title": "Make a Robot Arm Feel Weightless with NVIDIA Holoscan 5",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-09T19:09:32+00:00",
+   "score": 2.274,
+   "written_by": "rules",
+   "section": "infra"
+  }
+ ],
+ "stats": {
+  "items": 230,
+  "clusters": 33,
+  "enriched": 24,
+  "ai_by_model": {},
+  "rule_based": 23
+ }
+}

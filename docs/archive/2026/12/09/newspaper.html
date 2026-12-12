@@ -1,113 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Daily Token</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
-    <style>
-        :root { --ink:#181512; --paper:#f8f3ea; --sep:#c4b8a4; --highlight:#7a2b1f; --muted:#756b5e; --box:#fffaf0; }
-        * { box-sizing:border-box; }
-        body { background:#c8c1b5; margin:0; font-family:'Source Serif 4',serif; color:var(--ink); line-height:1.35; }
-        .newspaper-container { background:var(--paper); max-width:1280px; margin:0 auto; padding:32px; box-shadow:0 18px 80px rgba(0,0,0,.22); min-height:100vh; transition:opacity .22s ease; }
-        .page-turn-out { opacity:0; }
-        header { text-align:center; border-bottom:6px double var(--ink); padding-bottom:18px; }
-        .masthead-title { font-family:'Playfair Display',serif; font-weight:900; font-size:5.4rem; letter-spacing:-2px; margin:0; text-transform:uppercase; }
-        .sub-masthead { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin-top:12px; padding:6px 0; font-family:'Oswald',sans-serif; text-transform:uppercase; font-size:.86rem; display:flex; justify-content:center; gap:28px; flex-wrap:wrap; }
-        nav.sticky-nav { position:sticky; top:0; background:var(--paper); z-index:100; text-align:center; padding:12px 0; border-bottom:1px solid var(--ink); margin-bottom:30px; }
-        .nav-item { text-decoration:none; color:var(--ink); font-family:'Oswald',sans-serif; font-size:.82rem; margin:0 10px; border-bottom:2px solid transparent; }
-        .nav-item.active { color:var(--highlight); border-color:var(--highlight); }
-        .page-title { text-align:center; border-bottom:3px solid var(--ink); line-height:.1em; margin:40px 0 26px; font-family:'Oswald',sans-serif; font-size:1.32rem; }
-        .page-title span { background:var(--paper); padding:0 22px; }
-        .section-sub-header { text-align:left; border-bottom:1px solid var(--sep); line-height:.1em; margin:28px 0 18px; font-family:'Oswald',sans-serif; font-size:.86rem; color:var(--highlight); letter-spacing:.06em; }
-        .section-sub-header span { background:var(--paper); padding-right:12px; }
-        .columns-3 { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:26px; margin-bottom:24px; }
-        .headline-sm { font-family:'Playfair Display',serif; font-size:1.42rem; line-height:1.14; margin:0 0 10px; }
-        .article a { color:inherit; text-decoration:none; }
-        .article a:hover { color:var(--highlight); }
-        .metadata { font-family:'Oswald',sans-serif; font-size:.72rem; color:var(--muted); margin-bottom:10px; letter-spacing:.04em; text-transform:uppercase; }
-        .metadata .source-link, .hn-link { color:var(--highlight); font-weight:700; }
-        .summary-sm { margin:0; font-size:.98rem; }
-        .news-img { width:100%; display:block; margin-bottom:14px; filter:grayscale(100%); border:1px solid #d7c9b2; transition:.25s; box-shadow:4px 4px 0 rgba(0,0,0,.05); }
-        .news-img:hover { filter:none; transform:translateY(-1px); }
-        .page-footer-nav { display:flex; justify-content:space-between; align-items:center; margin-top:36px; padding-top:14px; border-top:1px solid var(--ink); }
-        .nav-btn { font-family:'Oswald',sans-serif; color:var(--ink); text-decoration:none; border:1px solid var(--ink); padding:8px 14px; font-size:.82rem; }
-        .nav-btn:hover { background:var(--ink); color:#fff; }
-        .edition-nav { display:flex; justify-content:center; align-items:center; gap:20px; background:#e9e1d3; padding:10px; font-family:'Oswald',sans-serif; font-size:.78rem; border-bottom:1px solid #cdbfa8; flex-wrap:wrap; }
-        .edition-link { color:#574f46; text-decoration:none; }
-        .edition-link.disabled { color:#a69e93; }
-        .editors-note { margin-bottom:20px; padding:16px; border:1px solid #d6c8b0; font-style:italic; background:var(--box); border-left:4px solid var(--highlight); }
-        .editors-note .emphasis { color:var(--highlight); font-weight:700; }
-        .insights-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
-        .insight-card { padding:18px; border:1px solid #ded1bb; background:var(--box); }
-        .insight-author { font-family:'Oswald',sans-serif; font-size:.68rem; color:var(--highlight); margin-bottom:8px; border-bottom:1px solid #e3d8c7; padding-bottom:4px; text-transform:uppercase; }
-        .insight-headline { font-family:'Playfair Display',serif; font-size:1.34rem; margin:0 0 10px; }
-        .insight-summary { margin:0; }
-        .insight-footer { margin-top:12px; font-family:'Oswald',sans-serif; font-size:.78rem; }
-        .release-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
-        .release-card { border:1px solid #ded1bb; background:var(--box); padding:14px; }
-        .release-kicker { font-family:'Oswald',sans-serif; font-size:.68rem; letter-spacing:.08em; color:var(--highlight); text-transform:uppercase; }
-        .release-card h3 { font-family:'Playfair Display',serif; margin:6px 0 8px; }
-        .release-card p { margin:0; font-size:.95rem; }
-        .release-links { margin-top:10px; font-family:'Oswald',sans-serif; font-size:.75rem; }
-        .model-ledger-link { margin-top:14px; text-align:right; font-family:'Oswald',sans-serif; font-size:.84rem; }
-        .model-ledger-link a { color:var(--highlight); text-decoration:none; }
-        .empty-note { border:1px dashed #cab99f; padding:14px; background:#fff8ea; }
-        @media (max-width:1000px) {
-            .masthead-title { font-size:3rem; }
-            .columns-3, .insights-grid, .release-grid { grid-template-columns:1fr; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Token: Wednesday, December 9, 2026</title>
+<meta name="description" content="Nano Banana 3 brings precise creative control to your images">
+<link rel="alternate" type="application/rss+xml" title="The Daily Token" href="../../../../feed.xml">
+<style>
+:root{--ink:#1b1916;--paper:#fbf8f1;--rule:#cfc6b6;--muted:#6b6358;--accent:#8a2a1c;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#e9e4da;color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.5}
+a{color:inherit}
+.paper{max-width:1180px;margin:0 auto;background:var(--paper);padding:20px 40px 40px;min-height:100vh}
+.topnav,.bottomnav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+font-family:var(--sans);font-size:14px;color:var(--muted);padding:8px 0}
+.topnav{border-bottom:1px solid var(--rule)}
+.bottomnav{border-top:1px solid var(--rule);margin-top:32px}
+.topnav a,.bottomnav a{color:var(--ink);text-decoration:none;padding:6px 0}
+.topnav a:hover,.bottomnav a:hover{color:var(--accent);text-decoration:underline}
+.off{color:#aaa197}
+.masthead{text-align:center;padding:18px 0 10px;border-bottom:4px double var(--ink)}
+.masthead h1{font-size:clamp(40px,8vw,76px);line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
+.masthead h1 a{text-decoration:none}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:var(--sans);
+font-size:13px;letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--ink);margin-top:14px;padding-top:6px}
+.brief{font-family:var(--sans);font-size:15px;color:var(--muted);margin:14px 0 0;text-align:center}
+.front{margin-top:22px}
+.front .lead{max-width:860px;margin:0 auto 22px;text-align:center}
+.front .lead h2{font-size:clamp(28px,4.4vw,46px);line-height:1.1;margin:0 0 12px}
+.front .lead p.sum{font-size:21px;line-height:1.45;margin:0 auto 8px;max-width:760px}
+.front .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.front .row article{padding:14px 18px 4px;border-left:1px solid var(--rule)}
+.front .row article:first-child{border-left:0;padding-left:0}
+.front .row article:last-child{padding-right:0}
+h2,h3{font-weight:700;margin:0 0 6px}
+h3{font-size:22px;line-height:1.2}
+h2 a,h3 a{text-decoration:none}
+h2 a:hover,h3 a:hover{text-decoration:underline;color:var(--accent)}
+p.sum{margin:0 0 6px}
+.kicker{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.meta{font-family:var(--sans);font-size:13px;color:var(--muted)}
+.meta a{color:var(--muted)}
+.section{margin-top:28px}
+.section>h2{font-family:var(--sans);font-size:14px;letter-spacing:.12em;text-transform:uppercase;
+border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin:0 0 16px}
+.cols{column-count:3;column-gap:32px;column-rule:1px solid var(--rule)}
+.cols article{break-inside:avoid;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--rule)}
+.empty{font-size:20px;text-align:center;padding:60px 0;color:var(--muted)}
+.colophon{font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:18px;line-height:1.5}
+.archive h2{font-family:var(--sans);font-size:14px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding:6px 0;margin:28px 0 8px}
+.archive ol{list-style:none;padding:0;margin:0}
+.archive li{display:grid;grid-template-columns:11em 1fr;gap:16px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.archive li a.d{font-family:var(--sans);font-size:15px;font-weight:600;text-decoration:none}
+.archive li a.d:hover{color:var(--accent);text-decoration:underline}
+.archive .lead{color:var(--ink)}
+@media (max-width:900px){.cols{column-count:2}.front .row{grid-template-columns:repeat(2,minmax(0,1fr))}
+.front .row article:nth-child(3){border-left:0;padding-left:0}}
+@media (max-width:600px){body{font-size:17px}.paper{padding:10px 16px 28px}.cols{column-count:1}
+.front .lead{text-align:left}.front .lead p.sum{font-size:18px}
+.front .row{grid-template-columns:1fr}.front .row article{border-left:0;padding:12px 0 4px;border-bottom:1px solid var(--rule)}
+.topnav .off{display:none}.archive li{grid-template-columns:1fr;gap:2px}.dateline{justify-content:center}}
+</style>
 </head>
 <body>
-    <div class="edition-nav">
-        <a href="archive/2026/12/08/newspaper.html" class="edition-link">← PREVIOUS EDITION</a>
-        <span style="font-weight:700; color:#111;">EDITION: DEC 09, 2026</span>
-        <span class="edition-link disabled" aria-disabled="true">NEXT EDITION →</span>
-        <span style="color:#9b8f82">|</span>
-        <a href="archive/index.html" class="edition-link">FULL ARCHIVES</a>
-        <span style="color:#9b8f82">|</span>
-        <a href="model-releases.html" class="edition-link">MODEL RELEASES</a>
-    </div>
-    <div class="newspaper-container" id="newspaper-main">
-        <header>
-            <h1 class="masthead-title">The Daily Token</h1>
-            <div class="sub-masthead">
-                <span>GRADIENT VALLEY</span>
-                <span>WEDNESDAY, DECEMBER 09, 2026</span>
-                <span>GLOBAL AI TECHNOLOGY REPORT</span>
-                <span>VOL. 2026.343</span>
-            </div>
-        </header>
-        <nav class="sticky-nav"><a href="javascript:void(0)" onclick="goToPage(1)" class="nav-item" id="nav-1">THE FRONT PAGE</a><a href="javascript:void(0)" onclick="goToPage(2)" class="nav-item" id="nav-2">AI & LLM OVERVIEW</a><a href="javascript:void(0)" onclick="goToPage(3)" class="nav-item" id="nav-3">MODEL RELEASE HISTORY</a><a href="javascript:void(0)" onclick="goToPage(4)" class="nav-item" id="nav-4">TOP INSIGHTS & ADVICE</a><a href="javascript:void(0)" onclick="goToPage(5)" class="nav-item" id="nav-5">LAB UPDATES & DARK SIDE</a></nav>
-        <main id="pages-wrapper"><div id="page-content-1" class="newspaper-page" style="display: block"><div class="page-title"><span>THE FRONT PAGE</span></div><div class='editors-note'><strong>EDITOR'S NOTE:</strong> A quiet day in AI. <span class='emphasis'>#General</span></div><div class="page-footer-nav"><span></span><a href="javascript:void(0)" onclick="goToPage(2)" class="nav-btn">NEXT →</a></div></div><div id="page-content-2" class="newspaper-page" style="display: none"><div class="page-title"><span>AI & LLM OVERVIEW</span></div><div class="columns-3"></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(1)" class="nav-btn">← PREVIOUS</a><a href="javascript:void(0)" onclick="goToPage(3)" class="nav-btn">NEXT →</a></div></div><div id="page-content-3" class="newspaper-page" style="display: none"><div class="page-title"><span>MODEL RELEASE HISTORY</span></div><div class="section-sub-header"><span>DAILY MODEL RELEASE LEDGER</span></div><div class="release-grid"><p class="empty-note">No confirmed model releases were detected for this edition date.</p></div><div class="model-ledger-link"><a href="model-releases.html">OPEN FULL MODEL RELEASE PAGE →</a></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(2)" class="nav-btn">← PREVIOUS</a><a href="javascript:void(0)" onclick="goToPage(4)" class="nav-btn">NEXT →</a></div></div><div id="page-content-4" class="newspaper-page" style="display: none"><div class="page-title"><span>TOP INSIGHTS & ADVICE</span></div><div class="insights-grid"></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(3)" class="nav-btn">← PREVIOUS</a><a href="javascript:void(0)" onclick="goToPage(5)" class="nav-btn">NEXT →</a></div></div><div id="page-content-5" class="newspaper-page" style="display: none"><div class="page-title"><span>LAB UPDATES & DARK SIDE</span></div><div class="columns-3"></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(4)" class="nav-btn">← PREVIOUS</a><span></span></div></div></main>
-        <footer style="text-align:center; padding:40px 0; font-family:'Oswald',sans-serif; border-top:4px double var(--ink); margin-top:70px;">THE DAILY TOKEN // REPORTING IN PUBLIC // &copy; 2026</footer>
-    </div>
-    <script>
-        let currentPage = 1;
-        function goToPage(pageNum) {
-            if (pageNum < 1 || pageNum > 5 || pageNum === currentPage) return;
-            const container = document.getElementById('newspaper-main');
-            container.classList.add('page-turn-out');
-            setTimeout(() => {
-                document.querySelectorAll('.newspaper-page').forEach(p => p.style.display = 'none');
-                document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-                document.getElementById(`page-content-${pageNum}`).style.display = 'block';
-                document.getElementById(`nav-${pageNum}`).classList.add('active');
-                currentPage = pageNum;
-                window.scrollTo(0, 0);
-                const url = new URL(window.location);
-                url.searchParams.set('page', pageNum);
-                window.history.pushState({}, '', url);
-                container.classList.remove('page-turn-out');
-            }, 220);
-        }
-        window.addEventListener('load', () => {
-            const params = new URLSearchParams(window.location.search);
-            const page = parseInt(params.get('page'));
-            if (page >= 1 && page <= 5) goToPage(page);
-            else document.getElementById('nav-1').classList.add('active');
-        });
-    </script>
+<div class="paper">
+<nav class="topnav"><a href="../../../../archive/2026/12/08/newspaper.html" rel="prev">&larr; Dec 8, 2026</a><span><a href="../../../../index.html">Today</a> · <a href="../../../../archive/index.html">Archive</a></span><a href="../../../../archive/2026/12/10/newspaper.html" rel="next">Dec 10, 2026 &rarr;</a></nav><header class="masthead"><h1><a href="../../../../index.html">The Daily Token</a></h1><div class="dateline"><span>Wednesday, December 9, 2026</span><span>No. 316</span><span>AI news, collected daily</span></div></header><p class="brief">36 stories from 10 sources.</p><section class="front"><div class="lead"><article><h2><a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/">Nano Banana 3 brings precise creative control to your images</a></h2><p class="sum">Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.</p><div class="meta">Google DeepMind (also Hacker News) · <a href="https://news.ycombinator.com/item?id=50810966">1314 points on HN</a></div></article></div><div class="row"><article><h3><a href="https://twitter.com/ID_AA_Carmack/status/2130364067005251907">I am curious about the anti-AI motivations</a></h3><p class="sum">I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don&#x27;t think the majority of the anti-AI movement directly stems from that.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50812260">525 points on HN</a></div></article><article><h3><a href="https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380">Senators at Jensen Huang&#x27;s Hearing Got $1.2M in Anthropic-Related Donations</a></h3><p class="sum">Researcher Kevin Bass linked 19 senators at a Jensen Huang hearing to $1.2 million in Anthropic-related political contributions.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50812001">593 points on HN</a></div></article><article><h3><a href="https://web.eecs.umich.edu/~paulgrub/essay.html">Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</a></h3><p class="sum">Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad Large language models are proving to be extraordinarily powerful instruments of scientific and mathematical discovery. Cryptography, and in particular cryptanalysis, is no exception.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50813672">507 points on HN</a></div></article><article><h3><a href="https://claude.com/changelog/cyber-safeguards-cryptanalysis">Updates to our Usage Policy and cyber safeguards for cryptanalysis</a></h3><p class="sum">We&#x27;re expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50811208">230 points on HN</a></div></article></div></section><section class="section"><h2>Releases &amp; Launches</h2><div class="cols"><article><h3><a href="https://openrouter.ai/state-of-ai/2026">State of AI, 2026</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50810899">633 points on HN</a></div></article><article><h3><a href="https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/">Amazon rolls out delivery robots again for deliveries to Texas customers</a></h3><p class="sum">Amazon’s new delivery robots are part of a broader push into robotics, drones.</p><div class="meta">Ars Technica</div></article><article><h3><a href="https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/">The creator of Pokémon Go has built an AI model that mirrors the real world</a></h3><p class="sum">Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company, a spinout from Niantic, which created the hugely popular mobile game Pokémon Go, says the model will help machines navigate the real world.</p><div class="meta">MIT Technology Review</div></article></div></section><section class="section"><h2>Policy, Law &amp; Safety</h2><div class="cols"><article><h3><a href="https://www.anthropic.com/legal/aup">Our policy now prohibits using Claude to research ways to break cryptography</a></h3><p class="sum">Anthropic is an AI safety and research company that&#x27;s working to build reliable, interpretable, and steerable AI systems.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50819079">56 points on HN</a></div></article><article><h3><a href="https://openai.com/index/vulnerability-response-with-ai">Scaling a coordinated response to critical vulnerabilities</a></h3><p class="sum">Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.</p><div class="meta">OpenAI</div></article><article><h3><a href="https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting">ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50819199">34 points on HN</a></div></article><article><h3><a href="https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ">A.I. may threaten vital tool for digital security, NSA fears</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50812735">58 points on HN</a></div></article><article><h3><a href="https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/">New York Times sues SpaceX to stop Grok from stealing news in real time</a></h3><p class="sum">NYT wants all Grok models trained on its articles destroyed.</p><div class="meta">Ars Technica</div></article></div></section><section class="section"><h2>Research</h2><div class="cols"><article><h3><a href="https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291">LLMs are driving Lisp OS experimentation</a></h3><div class="meta">The Register</div></article></div></section><section class="section"><h2>Chips &amp; Infrastructure</h2><div class="cols"><article><h3><a href="https://www.zach.be/p/tensordyne-is-making-ai-compute-more">Tensordyne is making AI more efficient using logarithms</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50819034">92 points on HN</a></div></article><article><h3><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">How much water and electricity does AI use?</a></h3><p class="sum">New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.</p><div class="meta">OpenAI</div></article><article><h3><a href="https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af">Nvidia legal chief distances himself from customer vetting over smuggling</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50807583">97 points on HN</a></div></article><article><h3><a href="https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/">Car prices to tick up as AI data centers gobble up chips needed by automakers</a></h3><p class="sum">Car buyers prepare to pay the toll as memory chip shortage comes for automakers.</p><div class="meta">Ars Technica</div></article><article><h3><a href="https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/">Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA</a></h3><p class="sum">Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.</p><div class="meta">NVIDIA</div></article><article><h3><a href="https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/">Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation</a></h3><p class="sum">Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health.</p><div class="meta">NVIDIA Developer</div></article><article><h3><a href="https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/">Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP</a></h3><p class="sum">Precision medicine is grounded in understanding how unique genetic signatures can change in individuals.</p><div class="meta">NVIDIA Developer</div></article><article><h3><a href="https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/">Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency</a></h3><p class="sum">Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain.</p><div class="meta">NVIDIA Developer</div></article><article><h3><a href="https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/">Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell</a></h3><p class="sum">Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes.</p><div class="meta">NVIDIA Developer</div></article></div></section><section class="section"><h2>Tools &amp; Practice</h2><div class="cols"><article><h3><a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">Copilot Fusion</a></h3><p class="sum">Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here&#x27;s how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50811663">226 points on HN</a></div></article><article><h3><a href="https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/">AI made me quit my developer career</a></h3><p class="sum">After 13 years, I’m quitting my job as a front-end developer. Not because of the company or the people.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50816789">120 points on HN</a></div></article><article><h3><a href="https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion">Why I worry about superhuman AI persuasion</a></h3><p class="sum">AI manipulation and social influence is within the human range today, but could soon be superhuman, and may be key in many of the earliest routes to AI takeover.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50813038">61 points on HN</a></div></article><article><h3><a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/">Create and edit images in Search with Nano Banana 3, our best image model yet</a></h3><p class="sum">Enjoy precise step-by-step editing and transparent backgrounds. See what&#x27;s new.</p><div class="meta">Google (also Ars Technica)</div></article><article><div class="kicker">Show HN</div><h3><a href="https://github.com/riseandignite/minimail">Minimail: A Gmail client for multiple accounts and AI agents</a></h3><p class="sum">I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50807502">58 points on HN</a></div></article><article><h3><a href="https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/">The Leverage Compiler: What the Diamond Age Got Right About the AI Divide</a></h3><p class="sum">I&#x27;ve been thinking a lot lately about The Diamond Age: Or, A Young Lady&#x27;s Illustrated Primer.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50821077">30 points on HN</a></div></article><article><h3><a href="https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html">Anthropic makes first payment in record £1.1B settlement</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50809692">159 points on HN</a></div></article><article><h3><a href="https://research.meta.ai/blog/muse-ember-1-1">Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50809981">57 points on HN</a></div></article><article><h3><a href="https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/">Microsoft president says AI models converse using &quot;language&quot; humans don&#x27;t understand</a></h3><p class="sum">Executive floats pre-release testing or halting of models &quot;deemed too dangerous.&quot;</p><div class="meta">Ars Technica</div></article><article><h3><a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/">See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics</a></h3><p class="sum">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.</p><div class="meta">Google</div></article><article><h3><a href="https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/">CIA is sharing secret economic intelligence with top AI companies officials say</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50816886">40 points on HN</a></div></article><article><h3><a href="https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/">Get transcripts in seconds with the new Amazon Transcribe synchronous API</a></h3><p class="sum">Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.</p><div class="meta">AWS Machine Learning</div></article><article><h3><a href="https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/">Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime</a></h3><p class="sum">Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production.</p><div class="meta">AWS Machine Learning</div></article></div></section><p class="colophon">Headlines link to the original reporting. Summaries: 27 quoted from the source's own description (rule-based fallback).</p><nav class="bottomnav"><a href="../../../../archive/2026/12/08/newspaper.html" rel="prev">&larr; Dec 8, 2026</a><span><a href="../../../../index.html">Today</a> · <a href="../../../../archive/index.html">Archive</a></span><a href="../../../../archive/2026/12/10/newspaper.html" rel="next">Dec 10, 2026 &rarr;</a></nav>
+</div>
 </body>
 </html>

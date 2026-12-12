@@ -1,113 +1,73 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Daily Token</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:wght@400;600;700&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
-    <style>
-        :root { --ink:#181512; --paper:#f8f3ea; --sep:#c4b8a4; --highlight:#7a2b1f; --muted:#756b5e; --box:#fffaf0; }
-        * { box-sizing:border-box; }
-        body { background:#c8c1b5; margin:0; font-family:'Source Serif 4',serif; color:var(--ink); line-height:1.35; }
-        .newspaper-container { background:var(--paper); max-width:1280px; margin:0 auto; padding:32px; box-shadow:0 18px 80px rgba(0,0,0,.22); min-height:100vh; transition:opacity .22s ease; }
-        .page-turn-out { opacity:0; }
-        header { text-align:center; border-bottom:6px double var(--ink); padding-bottom:18px; }
-        .masthead-title { font-family:'Playfair Display',serif; font-weight:900; font-size:5.4rem; letter-spacing:-2px; margin:0; text-transform:uppercase; }
-        .sub-masthead { border-top:1px solid var(--ink); border-bottom:1px solid var(--ink); margin-top:12px; padding:6px 0; font-family:'Oswald',sans-serif; text-transform:uppercase; font-size:.86rem; display:flex; justify-content:center; gap:28px; flex-wrap:wrap; }
-        nav.sticky-nav { position:sticky; top:0; background:var(--paper); z-index:100; text-align:center; padding:12px 0; border-bottom:1px solid var(--ink); margin-bottom:30px; }
-        .nav-item { text-decoration:none; color:var(--ink); font-family:'Oswald',sans-serif; font-size:.82rem; margin:0 10px; border-bottom:2px solid transparent; }
-        .nav-item.active { color:var(--highlight); border-color:var(--highlight); }
-        .page-title { text-align:center; border-bottom:3px solid var(--ink); line-height:.1em; margin:40px 0 26px; font-family:'Oswald',sans-serif; font-size:1.32rem; }
-        .page-title span { background:var(--paper); padding:0 22px; }
-        .section-sub-header { text-align:left; border-bottom:1px solid var(--sep); line-height:.1em; margin:28px 0 18px; font-family:'Oswald',sans-serif; font-size:.86rem; color:var(--highlight); letter-spacing:.06em; }
-        .section-sub-header span { background:var(--paper); padding-right:12px; }
-        .columns-3 { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:26px; margin-bottom:24px; }
-        .headline-sm { font-family:'Playfair Display',serif; font-size:1.42rem; line-height:1.14; margin:0 0 10px; }
-        .article a { color:inherit; text-decoration:none; }
-        .article a:hover { color:var(--highlight); }
-        .metadata { font-family:'Oswald',sans-serif; font-size:.72rem; color:var(--muted); margin-bottom:10px; letter-spacing:.04em; text-transform:uppercase; }
-        .metadata .source-link, .hn-link { color:var(--highlight); font-weight:700; }
-        .summary-sm { margin:0; font-size:.98rem; }
-        .news-img { width:100%; display:block; margin-bottom:14px; filter:grayscale(100%); border:1px solid #d7c9b2; transition:.25s; box-shadow:4px 4px 0 rgba(0,0,0,.05); }
-        .news-img:hover { filter:none; transform:translateY(-1px); }
-        .page-footer-nav { display:flex; justify-content:space-between; align-items:center; margin-top:36px; padding-top:14px; border-top:1px solid var(--ink); }
-        .nav-btn { font-family:'Oswald',sans-serif; color:var(--ink); text-decoration:none; border:1px solid var(--ink); padding:8px 14px; font-size:.82rem; }
-        .nav-btn:hover { background:var(--ink); color:#fff; }
-        .edition-nav { display:flex; justify-content:center; align-items:center; gap:20px; background:#e9e1d3; padding:10px; font-family:'Oswald',sans-serif; font-size:.78rem; border-bottom:1px solid #cdbfa8; flex-wrap:wrap; }
-        .edition-link { color:#574f46; text-decoration:none; }
-        .edition-link.disabled { color:#a69e93; }
-        .editors-note { margin-bottom:20px; padding:16px; border:1px solid #d6c8b0; font-style:italic; background:var(--box); border-left:4px solid var(--highlight); }
-        .editors-note .emphasis { color:var(--highlight); font-weight:700; }
-        .insights-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
-        .insight-card { padding:18px; border:1px solid #ded1bb; background:var(--box); }
-        .insight-author { font-family:'Oswald',sans-serif; font-size:.68rem; color:var(--highlight); margin-bottom:8px; border-bottom:1px solid #e3d8c7; padding-bottom:4px; text-transform:uppercase; }
-        .insight-headline { font-family:'Playfair Display',serif; font-size:1.34rem; margin:0 0 10px; }
-        .insight-summary { margin:0; }
-        .insight-footer { margin-top:12px; font-family:'Oswald',sans-serif; font-size:.78rem; }
-        .release-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
-        .release-card { border:1px solid #ded1bb; background:var(--box); padding:14px; }
-        .release-kicker { font-family:'Oswald',sans-serif; font-size:.68rem; letter-spacing:.08em; color:var(--highlight); text-transform:uppercase; }
-        .release-card h3 { font-family:'Playfair Display',serif; margin:6px 0 8px; }
-        .release-card p { margin:0; font-size:.95rem; }
-        .release-links { margin-top:10px; font-family:'Oswald',sans-serif; font-size:.75rem; }
-        .model-ledger-link { margin-top:14px; text-align:right; font-family:'Oswald',sans-serif; font-size:.84rem; }
-        .model-ledger-link a { color:var(--highlight); text-decoration:none; }
-        .empty-note { border:1px dashed #cab99f; padding:14px; background:#fff8ea; }
-        @media (max-width:1000px) {
-            .masthead-title { font-size:3rem; }
-            .columns-3, .insights-grid, .release-grid { grid-template-columns:1fr; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Token: Thursday, December 10, 2026</title>
+<meta name="description" content="Nvidia just issued a slew of new warnings about problems with its business">
+<link rel="alternate" type="application/rss+xml" title="The Daily Token" href="../../../../feed.xml">
+<style>
+:root{--ink:#1b1916;--paper:#fbf8f1;--rule:#cfc6b6;--muted:#6b6358;--accent:#8a2a1c;
+--serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
+--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#e9e4da;color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.5}
+a{color:inherit}
+.paper{max-width:1180px;margin:0 auto;background:var(--paper);padding:20px 40px 40px;min-height:100vh}
+.topnav,.bottomnav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;
+font-family:var(--sans);font-size:14px;color:var(--muted);padding:8px 0}
+.topnav{border-bottom:1px solid var(--rule)}
+.bottomnav{border-top:1px solid var(--rule);margin-top:32px}
+.topnav a,.bottomnav a{color:var(--ink);text-decoration:none;padding:6px 0}
+.topnav a:hover,.bottomnav a:hover{color:var(--accent);text-decoration:underline}
+.off{color:#aaa197}
+.masthead{text-align:center;padding:18px 0 10px;border-bottom:4px double var(--ink)}
+.masthead h1{font-size:clamp(40px,8vw,76px);line-height:1;margin:0;font-weight:700;letter-spacing:-.5px}
+.masthead h1 a{text-decoration:none}
+.dateline{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-family:var(--sans);
+font-size:13px;letter-spacing:.06em;text-transform:uppercase;border-top:1px solid var(--ink);margin-top:14px;padding-top:6px}
+.brief{font-family:var(--sans);font-size:15px;color:var(--muted);margin:14px 0 0;text-align:center}
+.front{margin-top:22px}
+.front .lead{max-width:860px;margin:0 auto 22px;text-align:center}
+.front .lead h2{font-size:clamp(28px,4.4vw,46px);line-height:1.1;margin:0 0 12px}
+.front .lead p.sum{font-size:21px;line-height:1.45;margin:0 auto 8px;max-width:760px}
+.front .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ink)}
+.front .row article{padding:14px 18px 4px;border-left:1px solid var(--rule)}
+.front .row article:first-child{border-left:0;padding-left:0}
+.front .row article:last-child{padding-right:0}
+h2,h3{font-weight:700;margin:0 0 6px}
+h3{font-size:22px;line-height:1.2}
+h2 a,h3 a{text-decoration:none}
+h2 a:hover,h3 a:hover{text-decoration:underline;color:var(--accent)}
+p.sum{margin:0 0 6px}
+.kicker{font-family:var(--sans);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.meta{font-family:var(--sans);font-size:13px;color:var(--muted)}
+.meta a{color:var(--muted)}
+.section{margin-top:28px}
+.section>h2{font-family:var(--sans);font-size:14px;letter-spacing:.12em;text-transform:uppercase;
+border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:6px 0;margin:0 0 16px}
+.cols{column-count:3;column-gap:32px;column-rule:1px solid var(--rule)}
+.cols article{break-inside:avoid;padding-bottom:16px;margin-bottom:16px;border-bottom:1px solid var(--rule)}
+.empty{font-size:20px;text-align:center;padding:60px 0;color:var(--muted)}
+.colophon{font-family:var(--sans);font-size:13px;color:var(--muted);margin-top:18px;line-height:1.5}
+.archive h2{font-family:var(--sans);font-size:14px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--ink);padding:6px 0;margin:28px 0 8px}
+.archive ol{list-style:none;padding:0;margin:0}
+.archive li{display:grid;grid-template-columns:11em 1fr;gap:16px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.archive li a.d{font-family:var(--sans);font-size:15px;font-weight:600;text-decoration:none}
+.archive li a.d:hover{color:var(--accent);text-decoration:underline}
+.archive .lead{color:var(--ink)}
+@media (max-width:900px){.cols{column-count:2}.front .row{grid-template-columns:repeat(2,minmax(0,1fr))}
+.front .row article:nth-child(3){border-left:0;padding-left:0}}
+@media (max-width:600px){body{font-size:17px}.paper{padding:10px 16px 28px}.cols{column-count:1}
+.front .lead{text-align:left}.front .lead p.sum{font-size:18px}
+.front .row{grid-template-columns:1fr}.front .row article{border-left:0;padding:12px 0 4px;border-bottom:1px solid var(--rule)}
+.topnav .off{display:none}.archive li{grid-template-columns:1fr;gap:2px}.dateline{justify-content:center}}
+</style>
 </head>
 <body>
-    <div class="edition-nav">
-        <a href="archive/2026/12/09/newspaper.html" class="edition-link">← PREVIOUS EDITION</a>
-        <span style="font-weight:700; color:#111;">EDITION: DEC 10, 2026</span>
-        <span class="edition-link disabled" aria-disabled="true">NEXT EDITION →</span>
-        <span style="color:#9b8f82">|</span>
-        <a href="archive/index.html" class="edition-link">FULL ARCHIVES</a>
-        <span style="color:#9b8f82">|</span>
-        <a href="model-releases.html" class="edition-link">MODEL RELEASES</a>
-    </div>
-    <div class="newspaper-container" id="newspaper-main">
-        <header>
-            <h1 class="masthead-title">The Daily Token</h1>
-            <div class="sub-masthead">
-                <span>TENSOR CITY</span>
-                <span>THURSDAY, DECEMBER 10, 2026</span>
-                <span>GLOBAL AI TECHNOLOGY REPORT</span>
-                <span>VOL. 2026.344</span>
-            </div>
-        </header>
-        <nav class="sticky-nav"><a href="javascript:void(0)" onclick="goToPage(1)" class="nav-item" id="nav-1">THE FRONT PAGE</a><a href="javascript:void(0)" onclick="goToPage(2)" class="nav-item" id="nav-2">AI & LLM OVERVIEW</a><a href="javascript:void(0)" onclick="goToPage(3)" class="nav-item" id="nav-3">MODEL RELEASE HISTORY</a><a href="javascript:void(0)" onclick="goToPage(4)" class="nav-item" id="nav-4">TOP INSIGHTS & ADVICE</a><a href="javascript:void(0)" onclick="goToPage(5)" class="nav-item" id="nav-5">LAB UPDATES & DARK SIDE</a></nav>
-        <main id="pages-wrapper"><div id="page-content-1" class="newspaper-page" style="display: block"><div class="page-title"><span>THE FRONT PAGE</span></div><div class='editors-note'><strong>EDITOR'S NOTE:</strong> A quiet day in AI. <span class='emphasis'>#General</span></div><div class="page-footer-nav"><span></span><a href="javascript:void(0)" onclick="goToPage(2)" class="nav-btn">NEXT →</a></div></div><div id="page-content-2" class="newspaper-page" style="display: none"><div class="page-title"><span>AI & LLM OVERVIEW</span></div><div class="columns-3"></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(1)" class="nav-btn">← PREVIOUS</a><a href="javascript:void(0)" onclick="goToPage(3)" class="nav-btn">NEXT →</a></div></div><div id="page-content-3" class="newspaper-page" style="display: none"><div class="page-title"><span>MODEL RELEASE HISTORY</span></div><div class="section-sub-header"><span>DAILY MODEL RELEASE LEDGER</span></div><div class="release-grid"><p class="empty-note">No confirmed model releases were detected for this edition date.</p></div><div class="model-ledger-link"><a href="model-releases.html">OPEN FULL MODEL RELEASE PAGE →</a></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(2)" class="nav-btn">← PREVIOUS</a><a href="javascript:void(0)" onclick="goToPage(4)" class="nav-btn">NEXT →</a></div></div><div id="page-content-4" class="newspaper-page" style="display: none"><div class="page-title"><span>TOP INSIGHTS & ADVICE</span></div><div class="insights-grid"></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(3)" class="nav-btn">← PREVIOUS</a><a href="javascript:void(0)" onclick="goToPage(5)" class="nav-btn">NEXT →</a></div></div><div id="page-content-5" class="newspaper-page" style="display: none"><div class="page-title"><span>LAB UPDATES & DARK SIDE</span></div><div class="columns-3"></div><div class="page-footer-nav"><a href="javascript:void(0)" onclick="goToPage(4)" class="nav-btn">← PREVIOUS</a><span></span></div></div></main>
-        <footer style="text-align:center; padding:40px 0; font-family:'Oswald',sans-serif; border-top:4px double var(--ink); margin-top:70px;">THE DAILY TOKEN // REPORTING IN PUBLIC // &copy; 2026</footer>
-    </div>
-    <script>
-        let currentPage = 1;
-        function goToPage(pageNum) {
-            if (pageNum < 1 || pageNum > 5 || pageNum === currentPage) return;
-            const container = document.getElementById('newspaper-main');
-            container.classList.add('page-turn-out');
-            setTimeout(() => {
-                document.querySelectorAll('.newspaper-page').forEach(p => p.style.display = 'none');
-                document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-                document.getElementById(`page-content-${pageNum}`).style.display = 'block';
-                document.getElementById(`nav-${pageNum}`).classList.add('active');
-                currentPage = pageNum;
-                window.scrollTo(0, 0);
-                const url = new URL(window.location);
-                url.searchParams.set('page', pageNum);
-                window.history.pushState({}, '', url);
-                container.classList.remove('page-turn-out');
-            }, 220);
-        }
-        window.addEventListener('load', () => {
-            const params = new URLSearchParams(window.location.search);
-            const page = parseInt(params.get('page'));
-            if (page >= 1 && page <= 5) goToPage(page);
-            else document.getElementById('nav-1').classList.add('active');
-        });
-    </script>
+<div class="paper">
+<nav class="topnav"><a href="../../../../archive/2026/12/09/newspaper.html" rel="prev">&larr; Dec 9, 2026</a><span><a href="../../../../index.html">Today</a> · <a href="../../../../archive/index.html">Archive</a></span><a href="../../../../archive/2026/12/11/newspaper.html" rel="next">Dec 11, 2026 &rarr;</a></nav><header class="masthead"><h1><a href="../../../../index.html">The Daily Token</a></h1><div class="dateline"><span>Thursday, December 10, 2026</span><span>No. 317</span><span>AI news, collected daily</span></div></header><p class="brief">36 stories from 8 sources.</p><section class="front"><div class="lead"><article><h2><a href="https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/">Nvidia just issued a slew of new warnings about problems with its business</a></h2><p class="sum">Nvidia&#x27;s official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.</p><div class="meta">TechCrunch (also Hacker News) · <a href="https://news.ycombinator.com/item?id=50831621">161 points on HN</a></div></article></div><div class="row"><article><h3><a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/">Try your Google AI Ultra plan in eligible coding agents</a></h3><p class="sum">Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.</p><div class="meta">Google (also Hacker News) · <a href="https://news.ycombinator.com/item?id=50830140">95 points on HN</a></div></article><article><h3><a href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/">Nvidia has reduced CEO Jensen Huang’s salary to $1</a></h3><p class="sum">In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang&#x27;s salary would be reduced to $1 through the end of the fiscal year.</p><div class="meta">TechCrunch (also Hacker News) · <a href="https://news.ycombinator.com/item?id=50835918">16 points on HN</a></div></article><article><h3><a href="https://weightspacelabs.ai/theta/">Theta: A foundation model trained on neural network weights directly</a></h3><p class="sum">Theta: the first foundation model of neural networks, by Weight Space Labs.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50823377">605 points on HN</a></div></article><article><h3><a href="https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/">Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall</a></h3><p class="sum">I had six bricked Google WiFi pucks. Claude was sure five of them needed a $30 SPI programmer and an older coreboot that nobody publishes. I was poking around the open case looking for any other angle when I noticed a silver screw with a conductive washer next to the H1 chip.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50835309">212 points on HN</a></div></article></div></section><section class="section"><h2>Releases &amp; Launches</h2><div class="cols"><article><h3><a href="https://claude.com/resources/articles/explore-artifacts">Anthropic announces Explore, a Claude artifacts app store</a></h3><p class="sum">Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50829443">161 points on HN</a></div></article><article><h3><a href="https://openai.com/index/reconstructing-molecular-structures-with-ai">Reconstructing molecular structures with AI</a></h3><p class="sum">OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.</p><div class="meta">OpenAI</div></article><article><h3><a href="https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/">Former product chief at X launches trust infrastructure startup called Foil</a></h3><p class="sum">A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.</p><div class="meta">TechCrunch</div></article><article><h3><a href="https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/">A landmark report forecast AI doom by 2030. We checked if it’s on track</a></h3><p class="sum">In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years.</p><div class="meta">MIT Technology Review</div></article></div></section><section class="section"><h2>Policy, Law &amp; Safety</h2><div class="cols"><article><h3><a href="https://www.bbc.com/news/articles/cmg46px4gee7o">Anthropic tries to block Claude from being used to crack security systems</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50825328">235 points on HN</a></div></article><article><h3><a href="https://openai.com/policies/au-privacy-information">Additional privacy information for Australian users</a></h3><p class="sum">Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.</p><div class="meta">OpenAI</div></article><article><h3><a href="https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/">Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say</a></h3><p class="sum">Anthropic CEO Dario Amodei admitted in discovery that he approved the torrenting of pirate library LibGen, according to an amended complaint filed by music publishers. The publishers want to hold him directly liable, after a judge dismissed that claim in November.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50828418">22 points on HN</a></div></article><article><h3><a href="https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/">Microsoft enabling surveillance of Palestinians via Dutch data center</a></h3><p class="sum">Rights groups are filing a request for a privacy probe into biometric data of Palestinians they say is held in the Netherlands.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50824891">30 points on HN</a></div></article></div></section><section class="section"><h2>Business &amp; Money</h2><div class="cols"><article><h3><a href="https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/">DeepSeek weighs $250B IPO, filing by February</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50836838">470 points on HN</a></div></article><article><h3><a href="https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/">Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal</a></h3><p class="sum">In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.</p><div class="meta">Wired</div></article></div></section><section class="section"><h2>Research</h2><div class="cols"><article><div class="kicker">PDF</div><h3><a href="https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf">A bill to provide for federal oversight of frontier AI</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50833479">446 points on HN</a></div></article></div></section><section class="section"><h2>Chips &amp; Infrastructure</h2><div class="cols"><article><h3><a href="https://www.nature.com/articles/d41586-026-04017-8">AI&#x27;s water use is colossal: scientists are now revealing just how big</a></h3><p class="sum">Data centres already devour vast quantities of water and consumption is only going to increase.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50824941">59 points on HN</a></div></article><article><h3><a href="https://karlbode.com/i-love-the-nvidia-scandal/">I Love the Nvidia Scandal</a></h3><p class="sum">The Nvidia story is a strange and terrible hydra, causing massive cognitive dissonance for terrible people in a country being devoured by artifice.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50833365">30 points on HN</a></div></article><article><h3><a href="https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/">Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50823054">119 points on HN</a></div></article><article><h3><a href="https://www.sec.gov/edgar/browse/?CIK=1045810">Nvidia 10Q</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50829695">89 points on HN</a></div></article><article><h3><a href="https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/">Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</a></h3><p class="sum">First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.</p><div class="meta">Ars Technica</div></article><article><h3><a href="https://www.wired.com/story/openai-power-users-water-and-energy-use/">OpenAI ‘Power Users’ Are Driving Up Water and Energy Use</a></h3><p class="sum">A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.</p><div class="meta">Wired</div></article></div></section><section class="section"><h2>Tools &amp; Practice</h2><div class="cols"><article><h3><a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</a></h3><p class="sum">Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges, the first open weight model to reach this capability level.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50826435">461 points on HN</a></div></article><article><div class="kicker">Show HN</div><h3><a href="https://nearauth.ai/continuous-authentication">NearAuth: Your phone being next to your laptop is the second factor</a></h3><p class="sum">Sign-in checks once. NearAuth.ai keeps checking all day that each employee&#x27;s own phone is next to their own computer, with nothing to type or approve.</p><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50829555">40 points on HN</a></div></article><article><h3><a href="https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l">ChatGPT flattering a 17-year-old for fantasizing about carrying out a shooting</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50828710">97 points on HN</a></div></article><article><h3><a href="https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah">The Last Boring Slide</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50829626">89 points on HN</a></div></article><article><h3><a href="https://github.com/apple-aiml-research/ml-simplefold">Simplefold2: Efficient Biomolecular Co-Folding with Transformers</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50834275">73 points on HN</a></div></article><article><h3><a href="https://openai.com/index/violence-interventions-in-chatgpt">OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</a></h3><p class="sum">Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.</p><div class="meta">OpenAI</div></article><article><h3><a href="https://openai.com/index/mazda-openai-automotive-design-astra">How Mazda and OpenAI are rethinking automotive design with Astra</a></h3><p class="sum">Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</p><div class="meta">OpenAI</div></article><article><h3><a href="https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/">Nothing plans to be more than a challenger in AI wearables, says Carl Pei</a></h3><p class="sum">Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.</p><div class="meta">TechCrunch</div></article><article><h3><a href="https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/">We’re co-designing an AI research assistant for policymakers</a></h3><p class="sum">Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.</p><div class="meta">Google</div></article><article><h3><a href="https://crates.io/crates/zerostack-client-sdk">Zerostack Client SDK: the Unix-like library for building agents</a></h3><div class="meta">Hacker News · <a href="https://news.ycombinator.com/item?id=50829799">35 points on HN</a></div></article><article><h3><a href="https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/">Fraud prevention as a catalyst for growth</a></h3><p class="sum">At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however.</p><div class="meta">MIT Technology Review</div></article><article><h3><a href="https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/">An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing</a></h3><p class="sum">Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots, and return Europe to its former industrial glory.</p><div class="meta">Wired</div></article><article><h3><a href="https://simonwillison.net/2026/Dec/10/claude-model-4/">Quoting Claude Model 4</a></h3><p class="sum">If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it.</p><div class="meta">Simon Willison</div></article><article><h3><a href="https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/">Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern</a></h3><p class="sum">Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.</p><div class="meta">Ars Technica</div></article></div></section><p class="colophon">Headlines link to the original reporting. Summaries: 27 quoted from the source's own description (rule-based fallback).</p><nav class="bottomnav"><a href="../../../../archive/2026/12/09/newspaper.html" rel="prev">&larr; Dec 9, 2026</a><span><a href="../../../../index.html">Today</a> · <a href="../../../../archive/index.html">Archive</a></span><a href="../../../../archive/2026/12/11/newspaper.html" rel="next">Dec 11, 2026 &rarr;</a></nav>
+</div>
 </body>
 </html>

@@ -1,0 +1,406 @@
+{
+ "format": 2,
+ "date": "2026-11-14",
+ "generated_at": "2026-12-12T13:38:44+00:00",
+ "brief": "23 stories from 3 sources.",
+ "stories": [
+  {
+   "headline": "Nvidia employees petition to bring back Jensen Huang",
+   "kicker": "",
+   "summary": "An internal post urging the board to consider employee sentiment about Nvidia’s former CEO has drawn more than 1,600 comments, the majority in full support of reinstalling him.",
+   "url": "https://www.wired.com/story/nvidia-employees-petition-for-jensen-huangs-return/",
+   "source_title": "Nvidia employees petition to bring back Jensen Huang",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50477231",
+   "hn_points": 820,
+   "hn_comments": 697,
+   "published": "2026-11-13T02:16:24+00:00",
+   "score": 6.576,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "$11.4M in Nvidia hardware vanishes during shipment from CA to TX",
+   "kicker": "",
+   "summary": "Oakland police confirmed a grand theft investigation involving a shipment reportedly worth $11.4 million. The carrier's identity and circumstances surrounding the disappearance remain unclear.",
+   "url": "https://www.freightwaves.com/news/11-4-million-in-nvidia-hardware-vanishes-during-shipment-from-california-to-texas",
+   "source_title": "$11.4M in Nvidia hardware vanishes during shipment from CA to TX",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50487864",
+   "hn_points": 387,
+   "hn_comments": 216,
+   "published": "2026-11-13T18:40:44+00:00",
+   "score": 6.389,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Unsloth Qwen3.8-27B Quantizations: Dynamic v3.1 Update",
+   "kicker": "",
+   "summary": "Guide to running Qwen3.8 quants including Qwen3.8-27B on your local setup.",
+   "url": "https://unsloth.ai/docs/models/qwen3.8",
+   "source_title": "Unsloth Qwen3.8-27B Quantizations – Dynamic v3.1 Update",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50491980",
+   "hn_points": 261,
+   "hn_comments": 86,
+   "published": "2026-11-14T00:06:04+00:00",
+   "score": 6.145,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
+   "source_title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50493251",
+   "hn_points": 1117,
+   "hn_comments": 652,
+   "published": "2026-11-14T02:52:59+00:00",
+   "score": 7.08,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "No AI Slop: A Manifesto",
+   "kicker": "",
+   "summary": "The No AI Slop Manifesto, from the speakers and attendees of AIE Code Summit 2026.",
+   "url": "https://www.slopmanifesto.com/",
+   "source_title": "No AI Slop: A Manifesto",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50488769",
+   "hn_points": 238,
+   "hn_comments": 140,
+   "published": "2026-11-13T19:51:56+00:00",
+   "score": 6.063,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia director sold nearly $1B in stock weeks before the Jensen Huang scandal",
+   "kicker": "",
+   "summary": "Huang stepped down as CEO after reports of a second extramarital relationship with Nvidia executive Kimberly Powell emerged.",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-director-sold-nearly-1b-160000846.html",
+   "source_title": "Nvidia director sold nearly $1B in stock weeks before the Jensen Huang scandal",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50492993",
+   "hn_points": 218,
+   "hn_comments": 58,
+   "published": "2026-11-14T02:21:36+00:00",
+   "score": 6.032,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Why is Google cutting off Search from AI-free schools? Here are some theories",
+   "kicker": "",
+   "summary": "Google is a big part of the school day for millions of students. It's not only a search engine. It's a hub for sharing documents and turning in homework.",
+   "url": "https://text.npr.org/nx-s1-6029408",
+   "source_title": "Why is Google cutting off Search from AI-free schools? Here are some theories",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50484960",
+   "hn_points": 198,
+   "hn_comments": 197,
+   "published": "2026-11-13T15:29:10+00:00",
+   "score": 5.905,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI disbands its robotics team as its general models start running robots",
+   "kicker": "",
+   "summary": "OpenAI moved its robotics researchers onto other teams representing new thinking about the best way to build general-purpose robots.",
+   "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots/",
+   "source_title": "OpenAI disbands its robotics team as its general models start running robots",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50487184",
+   "hn_points": 181,
+   "hn_comments": 74,
+   "published": "2026-11-13T17:55:23+00:00",
+   "score": 5.775,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Jonathan Blow: If AI solved coding, why is my software still the same?",
+   "kicker": "VIDEO",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=IRK8h67ol7Q",
+   "source_title": "Jonathan Blow – If AI solved coding, why is my software still the same? [video]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50484658",
+   "hn_points": 499,
+   "hn_comments": 757,
+   "published": "2026-11-13T15:08:44+00:00",
+   "score": 6.633,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude Meetings",
+   "kicker": "",
+   "summary": "Add Claude to your video calls to take notes, answer questions, and build docs and whiteboards while your team talks.",
+   "url": "https://claude.com/resources/articles/claude-meetings",
+   "source_title": "Claude Meetings",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50491097",
+   "hn_points": 113,
+   "hn_comments": 92,
+   "published": "2026-11-13T22:39:15+00:00",
+   "score": 5.617,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
+   "source_title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50486748",
+   "hn_points": 449,
+   "hn_comments": 114,
+   "published": "2026-11-13T17:30:10+00:00",
+   "score": 6.372,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Amodei Says AI Will Cure Cancer in a Decade. Doctors Are Skeptical",
+   "kicker": "",
+   "summary": "Some in the medical community aren't so certain that AI will cure cancer and Alzheimer's in the next decade, as Anthropic CEO Dario Amodei predicted.",
+   "url": "https://www.businessinsider.com/dario-amodei-anthropic-cancer-cure-ipo-roadshow-backlash-doctors-2026-11",
+   "source_title": "Amodei Says AI Will Cure Cancer in a Decade. Doctors Are Skeptical",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50484110",
+   "hn_points": 34,
+   "hn_comments": 76,
+   "published": "2026-11-13T14:34:13+00:00",
+   "score": 4.706,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
+   "kicker": "",
+   "summary": "",
+   "url": "https://claude.com/resources/articles/projects-redesigned",
+   "source_title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50492141",
+   "hn_points": 101,
+   "hn_comments": 99,
+   "published": "2026-11-14T00:28:11+00:00",
+   "score": 5.597,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "The avalanche that hit math is coming for AI development",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.dwarkesh.com/p/rsi",
+   "source_title": "The avalanche that hit math is coming for AI development",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50487854",
+   "hn_points": 68,
+   "hn_comments": 121,
+   "published": "2026-11-13T18:39:42+00:00",
+   "score": 5.264,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Perplexity Decider v1.3: Training, eval, and use cases",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.perplexity.ai/hub/blog/perplexity-decider",
+   "source_title": "Perplexity Decider v1.3: Training, eval, and use cases",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50488464",
+   "hn_points": 147,
+   "hn_comments": 27,
+   "published": "2026-11-13T19:24:47+00:00",
+   "score": 5.252,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Arm boss Rene Haas approached in Nvidia CEO search",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ft.com/content/2a64f698-46dd-4178-a3f4-4c5f4c0a0926",
+   "source_title": "Arm boss Rene Haas approached in Nvidia CEO search",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50486489",
+   "hn_points": 66,
+   "hn_comments": 82,
+   "published": "2026-11-13T17:10:33+00:00",
+   "score": 4.865,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Jensen Huang Admitted He Was Facing an \"Avalanche\" of Excess Wafers and Memory",
+   "kicker": "",
+   "summary": "",
+   "url": "https://respawnfirst.com/before-resigning-jensen-huang-admitted-he-was-facing-an-avalanche-of-excess-wafers-and-memory-new-report-sheds-more-light-on-the-gpu-ram-crisis/",
+   "source_title": "Jensen Huang Admitted He Was Facing an \"Avalanche\" of Excess Wafers and Memory",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50482992",
+   "hn_points": 74,
+   "hn_comments": 77,
+   "published": "2026-11-13T13:08:48+00:00",
+   "score": 4.842,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Are we just going to ignore that books are destroyed for AI?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.forbes.com/sites/maryroeloffs/2026/08/17/ai-companies-are-buying-and-destroying-antique-books-heres-why/",
+   "source_title": "Are we just going to ignore that books are destroyed for AI?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50487469",
+   "hn_points": 61,
+   "hn_comments": 75,
+   "published": "2026-11-13T18:14:38+00:00",
+   "score": 4.829,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Advancing science & engineering with Antigravity’s /teamwork",
+   "kicker": "",
+   "summary": "We share recent results from Antigravity’s /teamwork multiagent systems, which enhance human-AI collaborations to solve open problems across mathematics, chemistry, systems software, and ML engineering. All of this work is done in collaboration with human experts, and we are making these tools available externally.",
+   "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+   "source_title": "Advancing science & engineering with Antigravity’s /teamwork",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-13T20:47:18+00:00",
+   "score": 3.108,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Run GPU-Powered Black Hole Interferometry with NVIDIA cuPhoton",
+   "kicker": "",
+   "summary": "Imaging black holes is challenging because they are distant and appear tiny in the sky, for example, M87*’s observed ring spans just 42 microarcseconds.",
+   "url": "https://developer.nvidia.com/blog/run-gpu-powered-black-hole-interferometry-with-nvidia-cuphoton/",
+   "source_title": "Run GPU-Powered Black Hole Interferometry with NVIDIA cuPhoton",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-13T21:17:17+00:00",
+   "score": 2.319,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA",
+   "kicker": "",
+   "summary": "AI applications at the edge often need to run multiple neural networks within limited compute and power budgets.",
+   "url": "https://developer.nvidia.com/blog/run-native-dla-inference-in-python-on-nvidia-jetson-agx-orin-using-cudla/",
+   "source_title": "Run Native DLA Inference in Python on NVIDIA Jetson AGX Orin Using cuDLA",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-13T18:57:10+00:00",
+   "score": 2.27,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "When One GPU Isn’t Enough: Serving GLM-5.3 Across Two NVIDIA DGX Stations with vLLM",
+   "kicker": "",
+   "summary": "Running a frontier-scale model locally means keeping all its weights in GPU memory; the largest models no longer fit on one machine.",
+   "url": "https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm/",
+   "source_title": "When One GPU Isn’t Enough: Serving GLM-5.3 Across Two NVIDIA DGX Stations with vLLM",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-13T17:00:00+00:00",
+   "score": 2.229,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Adapt Human Motion for Robots with NVIDIA SOMA Retargeter",
+   "kicker": "",
+   "summary": "Human motion offers roboticists a great starting point for teaching humanoid robots how to move.",
+   "url": "https://developer.nvidia.com/blog/adapt-human-motion-for-robots-with-nvidia-soma-retargeter/",
+   "source_title": "Adapt Human Motion for Robots with NVIDIA SOMA Retargeter",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-13T17:00:00+00:00",
+   "score": 2.229,
+   "written_by": "rules",
+   "section": "infra"
+  }
+ ],
+ "stats": {
+  "items": 283,
+  "clusters": 51,
+  "enriched": 34,
+  "ai_by_model": {},
+  "rule_based": 23
+ }
+}

@@ -1,0 +1,270 @@
+{
+ "format": 2,
+ "date": "2026-11-16",
+ "generated_at": "2026-12-12T13:38:56+00:00",
+ "brief": "15 stories from 1 sources.",
+ "stories": [
+  {
+   "headline": "All AI-generated code should be Open Source",
+   "kicker": "",
+   "summary": "All code generated with help from AI should be Open Source or on Creative Commons Zero (CC0) license.",
+   "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
+   "source_title": "All AI-generated code should be Open Source",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50507303",
+   "hn_points": 1293,
+   "hn_comments": 674,
+   "published": "2026-11-15T14:46:58+00:00",
+   "score": 6.832,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "What's Next for Nvidia?",
+   "kicker": "",
+   "summary": "Nvidia’s board announced that Jensen Huang had resigned 33 years after he co-founded the company. What happens to a company when a visionary CEO is gone?",
+   "url": "https://steveblank.com/2026/11/15/whats-next-for-nvidia/",
+   "source_title": "What's Next for Nvidia?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50512235",
+   "hn_points": 486,
+   "hn_comments": 592,
+   "published": "2026-11-15T23:55:55+00:00",
+   "score": 6.768,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Qwen4-Max",
+   "kicker": "",
+   "summary": "",
+   "url": "https://qwen.ai/blog?id=qwen4-max",
+   "source_title": "Qwen4-Max",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50513215",
+   "hn_points": 884,
+   "hn_comments": 486,
+   "published": "2026-11-16T02:14:44+00:00",
+   "score": 7.028,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Understanding Positional Embeddings in Modern LLMs",
+   "kicker": "",
+   "summary": "This article explains how LLMs encode and process token position information by covering classic and contemporary methods like RoPE. It’s essentially a comprehensive journey where we will work through the mechanisms with visual examples, a little math, and a small PyTorch implementation.",
+   "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
+   "source_title": "Understanding Positional Embeddings in Modern LLMs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50506376",
+   "hn_points": 248,
+   "hn_comments": 27,
+   "published": "2026-11-15T12:14:06+00:00",
+   "score": 5.719,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
+   "kicker": "",
+   "summary": "Hacker News \"Who is Hiring?\" job postings sit near 12-year lows while AI appears in more than half of all postings. Most popular programming languages and technologies for November 2026.",
+   "url": "https://www.hntrends.com/2026/november.html",
+   "source_title": "\"Who is Hiring?\" postings stuck near 12-year lows as AI reaches half of all jobs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50512950",
+   "hn_points": 94,
+   "hn_comments": 86,
+   "published": "2026-11-16T01:31:30+00:00",
+   "score": 5.557,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Your Agent Will Pick the Hackable One",
+   "kicker": "",
+   "summary": "When firmware is cheap to write, the firmware a device ships with is just the first version. AI agents will favor devices they can change, and that will push hardware makers to open up.",
+   "url": "https://geoffstearns.com/blog/your-agent-will-pick-the-hackable-one/",
+   "source_title": "Your Agent Will Pick the Hackable One",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50510799",
+   "hn_points": 77,
+   "hn_comments": 64,
+   "published": "2026-11-15T21:10:39+00:00",
+   "score": 5.309,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Parents pay $75k for Alpha's AI school. Half of its students missed math target",
+   "kicker": "",
+   "summary": "Only 42% of Alpha students hit its 2x learning goal in math and reading, internal data show, as 2,600 public school students now use its software.",
+   "url": "https://fortune.com/2026/11/14/alpha-school-ai-students-tuition-learning-goals/",
+   "source_title": "Parents pay $75k for Alpha's AI school. Half of its students missed math target",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50509953",
+   "hn_points": 69,
+   "hn_comments": 68,
+   "published": "2026-11-15T19:39:46+00:00",
+   "score": 5.219,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Agentic AI Designs an Analog Synthesizer",
+   "kicker": "",
+   "summary": "An analog monophonic synthesizer built from ~200 components, with a transistor ladder filter and touch keys. Circuit, simulation, PCB, firmware and most of the bring-up were done by Claude Opus 5.5.",
+   "url": "https://cpldcpu.github.io/2026/11/14/touchsynth/",
+   "source_title": "Agentic AI Designs an Analog Synthesizer",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50512933",
+   "hn_points": 15,
+   "hn_comments": 5,
+   "published": "2026-11-16T01:28:10+00:00",
+   "score": 4.125,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Reddit's traffic is down 13%, partly thanks to AI Overviews",
+   "kicker": "",
+   "summary": "New data from Similarweb reveals Reddit's overall traffic has taken a hit as it combats declining search traffic from Google.",
+   "url": "https://www.businessinsider.com/reddit-traffic-down-13-percent-similarweb-google-ai-overviews-2026-11",
+   "source_title": "Reddit's traffic is down 13%, partly thanks to AI Overviews",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50512047",
+   "hn_points": 15,
+   "hn_comments": 3,
+   "published": "2026-11-15T23:33:53+00:00",
+   "score": 4.032,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "db-branch: database branches in seconds for AI agents and CI, via ZFS",
+   "kicker": "Show HN",
+   "summary": "",
+   "url": "https://github.com/db-branch/db-branch",
+   "source_title": "Show HN: db-branch – database branches in seconds for AI agents and CI, via ZFS",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50506940",
+   "hn_points": 46,
+   "hn_comments": 17,
+   "published": "2026-11-15T13:50:51+00:00",
+   "score": 4.681,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia's Days as an Open Checkbook for the AI Economy Are Numbered",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/tech/ai/nvidias-days-as-an-open-checkbook-for-the-ai-economy-are-numbered-90c7b388",
+   "source_title": "Nvidia's Days as an Open Checkbook for the AI Economy Are Numbered",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50513876",
+   "hn_points": 38,
+   "hn_comments": 10,
+   "published": "2026-11-16T04:03:51+00:00",
+   "score": 4.5,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Reports of AI-related child sexual abuse material rise 8,400% in two years",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/technology/2026/nov/16/ai-related-child-sexual-abuse-material-rise-exploitation-deepfakes",
+   "source_title": "Reports of AI-related child sexual abuse material rise 8,400% in two years",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50513713",
+   "hn_points": 18,
+   "hn_comments": 27,
+   "published": "2026-11-16T03:34:55+00:00",
+   "score": 4.474,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Turbo-Browser-MCP: Batch forms, DOM deltas and submit guards for MCP",
+   "kicker": "Show HN",
+   "summary": "",
+   "url": "https://github.com/Tthanh2k6/turbo-browser-mcp",
+   "source_title": "Show HN: Turbo-Browser-MCP – Batch forms, DOM deltas and submit guards for MCP",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50503930",
+   "hn_points": 49,
+   "hn_comments": 9,
+   "published": "2026-11-15T04:09:11+00:00",
+   "score": 4.44,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Ex-OpenAI researcher finds Blackwell signatures in open-weight models",
+   "kicker": "",
+   "summary": "I have a major result to share. I’ve found conclusive forensic evidence that the top 4 Chinese AI labs, DeepSeek, Moonshot, MiniMax and Ant Group, have built their newest models on NVIDIA’s most advanced Blackwell chips, which are barred from export to China.",
+   "url": "https://twitter.com/willdepue/status/2120992457630326841",
+   "source_title": "Ex-OpenAI researcher finds Blackwell signatures in open-weight models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50494668",
+   "hn_points": 18,
+   "hn_comments": 1,
+   "published": "2026-11-14T06:50:21+00:00",
+   "score": 3.198,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "A Human Reads the Anthropic IPO Filing",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/11/15/business/anthropic-ipo-filing-prospectus.html",
+   "source_title": "A Human Reads the Anthropic IPO Filing",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50507517",
+   "hn_points": 23,
+   "hn_comments": 10,
+   "published": "2026-11-15T15:18:06+00:00",
+   "score": 3.938,
+   "written_by": "rules",
+   "section": "business"
+  }
+ ],
+ "stats": {
+  "items": 195,
+  "clusters": 15,
+  "enriched": 13,
+  "ai_by_model": {},
+  "rule_based": 15
+ }
+}

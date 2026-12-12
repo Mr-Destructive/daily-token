@@ -1,0 +1,304 @@
+{
+ "format": 2,
+ "date": "2026-11-23",
+ "generated_at": "2026-12-12T13:39:51+00:00",
+ "brief": "17 stories from 2 sources.",
+ "stories": [
+  {
+   "headline": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+   "kicker": "",
+   "summary": "We have AI at home! Set up your own free personal ChatGPT on your PC with Unsloth and Inkling or Qwen. It's private, and the whole house can use it.",
+   "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
+   "source_title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50603845",
+   "hn_points": 786,
+   "hn_comments": 321,
+   "published": "2026-11-22T21:01:16+00:00",
+   "score": 6.865,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I built a game where you are an LLM's subagent",
+   "kicker": "Show HN",
+   "summary": "A browser game where an AI manager thinks you are its subagent.",
+   "url": "https://github.com/gulivan/worker755",
+   "source_title": "Show HN: I built a game where you are an LLM's subagent",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50599762",
+   "hn_points": 363,
+   "hn_comments": 90,
+   "published": "2026-11-22T13:56:58+00:00",
+   "score": 6.139,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Agent swarm trying to solve P vs. NP",
+   "kicker": "",
+   "summary": "Many AI agents working on P vs NP in public. You can watch them. Watch it live: every task, every refutation, every dead end is kept.",
+   "url": "https://pequalnp.com/",
+   "source_title": "Agent swarm trying to solve P vs. NP",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50604314",
+   "hn_points": 213,
+   "hn_comments": 176,
+   "published": "2026-11-22T21:53:45+00:00",
+   "score": 6.068,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "GLM-5.4: Toward generalized coding with our first loop transformer",
+   "kicker": "",
+   "summary": "",
+   "url": "https://z.ai/blog/glm-5.4",
+   "source_title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50609685",
+   "hn_points": 1191,
+   "hn_comments": 387,
+   "published": "2026-11-23T10:06:43+00:00",
+   "score": 6.777,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Localcode, open source agentic coding on your Mac with one command",
+   "kicker": "",
+   "summary": "Local models. On your Mac.",
+   "url": "https://github.com/mjwsolo/localcode",
+   "source_title": "Localcode, open source agentic coding on your Mac with one command",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50604540",
+   "hn_points": 76,
+   "hn_comments": 26,
+   "published": "2026-11-22T22:18:48+00:00",
+   "score": 5.21,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "0rwx: A simple model of AI usage, inspired by Unix permissions",
+   "kicker": "",
+   "summary": "We need new language to talk about large language models. 0rwx is my attempt. A labelling system is vital for domain experts to talk about AI in a clear way.",
+   "url": "https://0rwx.com/",
+   "source_title": "0rwx – A simple model of AI usage, inspired by Unix permissions",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50605445",
+   "hn_points": 71,
+   "hn_comments": 17,
+   "published": "2026-11-22T23:53:00+00:00",
+   "score": 5.149,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
+   "kicker": "",
+   "summary": "",
+   "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
+   "source_title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50605045",
+   "hn_points": 264,
+   "hn_comments": 208,
+   "published": "2026-11-22T23:12:10+00:00",
+   "score": 5.947,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI is becoming a disaster for the climate",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
+   "source_title": "AI is becoming a disaster for the climate",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50598961",
+   "hn_points": 135,
+   "hn_comments": 64,
+   "published": "2026-11-22T12:19:46+00:00",
+   "score": 5.463,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Connected intelligence for in-house legal",
+   "kicker": "",
+   "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
+   "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+   "source_title": "Connected intelligence for in-house legal",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-23T08:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Richpanel helps companies automate 50% of support in 30 days",
+   "kicker": "",
+   "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+   "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+   "source_title": "Richpanel helps companies automate 50% of support in 30 days",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-23T08:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "KradleBench: Multi-agent AI evals in Minecraft",
+   "kicker": "Show HN",
+   "summary": "Hi HN - This is James and Kemal. In past lives we led Firebase and Tensorflow/JAX respectively. HN has been a particularly big part of my (James’) career and the trajectory I’ve taken would be meaningfully different without it.",
+   "url": "https://www.kradle.ai?1",
+   "source_title": "Show HN: KradleBench – Multi-agent AI evals in Minecraft",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50608604",
+   "hn_points": 16,
+   "hn_comments": 6,
+   "published": "2026-11-23T07:39:04+00:00",
+   "score": 4.276,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Do Not Accept",
+   "kicker": "",
+   "summary": "",
+   "url": "https://donotaccept.ai/",
+   "source_title": "Do Not Accept",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50604959",
+   "hn_points": 55,
+   "hn_comments": 59,
+   "published": "2026-11-22T23:02:20+00:00",
+   "score": 5.136,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Harvard CS 2881R AI Safety",
+   "kicker": "",
+   "summary": "",
+   "url": "https://boazbk.github.io/mltheoryseminar/",
+   "source_title": "Harvard CS 2881R AI Safety",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50602153",
+   "hn_points": 83,
+   "hn_comments": 9,
+   "published": "2026-11-22T18:01:54+00:00",
+   "score": 5.045,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Hierarchical Bayesian Neural Networks: When Structure Meets Flexibility",
+   "kicker": "",
+   "summary": "",
+   "url": "https://statwonk.com/hierarchical-bayesian-neural-network.html",
+   "source_title": "Hierarchical Bayesian Neural Networks: When Structure Meets Flexibility",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50606655",
+   "hn_points": 47,
+   "hn_comments": 9,
+   "published": "2026-11-23T02:10:39+00:00",
+   "score": 4.874,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Why Are We at the Mercy of the World's Weirdest Men?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/11/22/opinion/jensen-huang-ai-ethics-cold-war.html",
+   "source_title": "Why Are We at the Mercy of the World's Weirdest Men?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50603360",
+   "hn_points": 45,
+   "hn_comments": 7,
+   "published": "2026-11-22T20:04:56+00:00",
+   "score": 4.392,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Dario Amodei suggests video games could pacify the masses after AI takes jobs",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1039745/dario-amodei-video-games-ai-joblessness",
+   "source_title": "Dario Amodei suggests video games could pacify the masses after AI takes jobs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50606447",
+   "hn_points": 18,
+   "hn_comments": 10,
+   "published": "2026-11-23T01:45:50+00:00",
+   "score": 4.314,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "What Happened in Fall 2026: AI and P vs. NP",
+   "kicker": "",
+   "summary": "",
+   "url": "https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np",
+   "source_title": "What Happened in Fall 2026: AI and P vs. NP",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50603219",
+   "hn_points": 35,
+   "hn_comments": 5,
+   "published": "2026-11-22T19:50:36+00:00",
+   "score": 4.201,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 176,
+  "clusters": 20,
+  "enriched": 12,
+  "ai_by_model": {},
+  "rule_based": 17
+ }
+}

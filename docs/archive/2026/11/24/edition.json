@@ -1,0 +1,492 @@
+{
+ "format": 2,
+ "date": "2026-11-24",
+ "generated_at": "2026-12-12T13:39:56+00:00",
+ "brief": "28 stories from 7 sources.",
+ "stories": [
+  {
+   "headline": "OpenAI and Cisco introduce Shirudo",
+   "kicker": "",
+   "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+   "url": "https://openai.com/index/introducing-shirudo",
+   "source_title": "OpenAI and Cisco introduce Shirudo",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50619630",
+   "hn_points": 90,
+   "hn_comments": 29,
+   "published": "2026-11-23T21:20:00+00:00",
+   "score": 8.805,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Who in Washington owns and trades Nvidia stock",
+   "kicker": "",
+   "summary": "Trump's Nvidia stock and 43 trades this year, and the 39 members of Congress who traded NVDA, around Jensen Huang's resignation and reinstatement.",
+   "url": "https://www.kadoa.com/congress/insights/trump-nvidia",
+   "source_title": "Who in Washington owns and trades Nvidia stock",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50626861",
+   "hn_points": 293,
+   "hn_comments": 168,
+   "published": "2026-11-24T11:51:05+00:00",
+   "score": 6.424,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
+   "kicker": "",
+   "summary": "Rockbox is a wonderful old custom firmware project for a variety of MP3 players and iPods. Flashing rockbox to my Sansa E200 was a seminal moment for me: computers were everywhere, and if they didn’t do cool things, it was because no one had bothered to program them to do so.",
+   "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
+   "source_title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50624446",
+   "hn_points": 301,
+   "hn_comments": 113,
+   "published": "2026-11-24T06:22:36+00:00",
+   "score": 6.389,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia Reinstates Jensen Huang as CEO",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html",
+   "source_title": "Nvidia Reinstates Jensen Huang as CEO",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50611576",
+   "hn_points": 2871,
+   "hn_comments": 3838,
+   "published": "2026-11-23T14:00:18+00:00",
+   "score": 6.967,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
+   "kicker": "",
+   "summary": "",
+   "url": "https://deucalionn.vercel.app/polymarket-delit-initie-jensen-huang-nvidia/",
+   "source_title": "Investigation of Polymarket Insider Trading on the Reinstatement of Jensen Huang",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50626578",
+   "hn_points": 484,
+   "hn_comments": 278,
+   "published": "2026-11-24T11:13:55+00:00",
+   "score": 6.794,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Declare is a UI language for you and your AI",
+   "kicker": "",
+   "summary": "Declare is a domain-specific language for user interfaces, built to take that custom, fluid UX you have in mind past the prototype stage, into a real app, in verifiable code that stays true to your design.",
+   "url": "https://davidtemkin.github.io/declarelang/",
+   "source_title": "Declare is a UI language for you and your AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50622854",
+   "hn_points": 127,
+   "hn_comments": 98,
+   "published": "2026-11-24T02:36:56+00:00",
+   "score": 5.778,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+   "kicker": "",
+   "summary": "We built NariQ: 3-bit-or-lower quantizations of Qwen3.8-27B that retain near-BF16 quality across agentic tasks, math, multilingual reasoning, and image understanding. To our knowledge, this is the first 3-bit-or-lower quantization that retains BF16 lvl performance on long-horizon agentic tasks.",
+   "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+   "source_title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50611402",
+   "hn_points": 196,
+   "hn_comments": 36,
+   "published": "2026-11-23T13:42:38+00:00",
+   "score": 5.643,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
+   "kicker": "",
+   "summary": "Google processes 330 times more tokens than two years ago, yet prices fall almost as fast. Why the Jevons paradox alone won't pay for $560 billion of AI capex.",
+   "url": "https://philippdubach.com/posts/cheaper-ai-tokens-wont-pay-for-capex/",
+   "source_title": "Jevons Paradox in AI: Cheaper Tokens Won't Pay for Capex",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50625888",
+   "hn_points": 82,
+   "hn_comments": 38,
+   "published": "2026-11-24T09:39:50+00:00",
+   "score": 5.464,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Huang's Return Is the Biggest National Security Scandal in U.S. History",
+   "kicker": "",
+   "summary": "",
+   "url": "https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/",
+   "source_title": "Huang's Return Is the Biggest National Security Scandal in U.S. History",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50620822",
+   "hn_points": 351,
+   "hn_comments": 267,
+   "published": "2026-11-23T23:11:38+00:00",
+   "score": 6.452,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "An agent skill that optimizes code with falsifiable hypotheses",
+   "kicker": "Show HN",
+   "summary": "Hi all, I am a professor in algorithm engineering. In our field we use a method of falsifiable hypothesis testing to improve algorithms.",
+   "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/",
+   "source_title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50611593",
+   "hn_points": 138,
+   "hn_comments": 15,
+   "published": "2026-11-23T14:02:15+00:00",
+   "score": 5.329,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Claude Ship",
+   "kicker": "",
+   "summary": "Open a pull request and get back to building. Claude can now review pull requests, fix them, and approve the ones that a team's policy allows.",
+   "url": "https://claude.com/resources/articles/introducing-claude-ship",
+   "source_title": "Claude Ship",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50618513",
+   "hn_points": 92,
+   "hn_comments": 36,
+   "published": "2026-11-23T20:14:18+00:00",
+   "score": 5.323,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Congress shreds Nvidia's 'outrageous' return of Huang: 'Failure of character'",
+   "kicker": "",
+   "summary": "Congress members of both parties are sharply questioning President Donald Trump's conclusion that Jensen Huang poses no national security risk leading Nvidia.",
+   "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-congress-trump.html",
+   "source_title": "Congress shreds Nvidia's 'outrageous' return of Huang: 'Failure of character'",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50618490",
+   "hn_points": 69,
+   "hn_comments": 55,
+   "published": "2026-11-23T20:13:18+00:00",
+   "score": 5.204,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
+   "kicker": "",
+   "summary": "We uncover a latent capacity for introspection in a Qwen 32B model, demonstrating that the model can detect when concepts have been injected into its earlier context and identify which concept was injected.",
+   "url": "https://arxiv.org/abs/2602.20031",
+   "source_title": "Latent Introspection: LLMs Can Detect Prior Concept Injections",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50620328",
+   "hn_points": 72,
+   "hn_comments": 7,
+   "published": "2026-11-23T22:29:48+00:00",
+   "score": 5.023,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Buckle Up the AI Bubble Is Popping",
+   "kicker": "",
+   "summary": "Last week’s Anthropic IPO was the height of the bubble. From now on it’s chaos and, unfortunately, eventually a recession.",
+   "url": "https://mathbabe.org/2026/11/23/buckle-up-the-ai-bubble-is-popping/",
+   "source_title": "Buckle Up the AI Bubble Is Popping",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50614037",
+   "hn_points": 35,
+   "hn_comments": 58,
+   "published": "2026-11-23T16:01:20+00:00",
+   "score": 4.719,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "16-Year-Old Founded an AI Missile Startup. He's Targeting 'Cost per Kill'",
+   "kicker": "",
+   "summary": "Henrijs Dandzbergs dropped out of high school to join startup accelerator Y Combinator. With a new breed of missile, he wants to make killing as efficient as possible for the US and its military allies.",
+   "url": "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
+   "source_title": "16-Year-Old Founded an AI Missile Startup. He's Targeting 'Cost per Kill'",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50619973",
+   "hn_points": 31,
+   "hn_comments": 21,
+   "published": "2026-11-23T21:56:44+00:00",
+   "score": 4.642,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "MCP Gateway: How Snap Checks Both the Person and the Agent",
+   "kicker": "",
+   "summary": "How Snap's MCP Gateway makes every call from an AI agent pass as both the person and the agent: agent identities, attestation tokens, reviewed per-tool grants and central audit.",
+   "url": "https://eng.snap.com/mcp-gateway",
+   "source_title": "MCP Gateway: How Snap Checks Both the Person and the Agent",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50620120",
+   "hn_points": 26,
+   "hn_comments": 11,
+   "published": "2026-11-23T22:10:43+00:00",
+   "score": 4.465,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Searching for distant planets with Astra",
+   "kicker": "",
+   "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+   "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+   "source_title": "Searching for distant planets with Astra",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T11:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Clay helps sales teams win with Codex and ChatGPT",
+   "kicker": "",
+   "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+   "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+   "source_title": "Clay helps sales teams win with Codex and ChatGPT",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "How Intentful uses dots to make more time for growth",
+   "kicker": "",
+   "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+   "url": "https://openai.com/business/customer-stories/intentful-dots",
+   "source_title": "How Intentful uses dots to make more time for growth",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-24T00:00:00+00:00",
+   "score": 4.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Finding faster quantum algorithms with agents and formal verification",
+   "kicker": "",
+   "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+   "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+   "source_title": "Finding faster quantum algorithms with agents and formal verification",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-23T16:59:40+00:00",
+   "score": 4.029,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "WSJ Editorial: Restoring Huang as CEO will have major NatSec and political costs",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c",
+   "source_title": "WSJ Editorial: Restoring Huang as CEO will have major NatSec and political costs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50622668",
+   "hn_points": 63,
+   "hn_comments": 51,
+   "published": "2026-11-24T02:11:52+00:00",
+   "score": 4.964,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How should an LLM see a computer?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.greptile.com/blog/trex-computer-use",
+   "source_title": "How should an LLM see a computer?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50615520",
+   "hn_points": 59,
+   "hn_comments": 25,
+   "published": "2026-11-23T17:19:25+00:00",
+   "score": 4.95,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Short Nvidia Fund Halted After 91% Wipeout",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-11-23-2026/card/short-nvidia-fund-halted-after-91-wipeout-myoKEHNFkGcseucDUC48",
+   "source_title": "Short Nvidia Fund Halted After 91% Wipeout",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50621127",
+   "hn_points": 33,
+   "hn_comments": 7,
+   "published": "2026-11-23T23:36:26+00:00",
+   "score": 4.282,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Supercharging transformer residual connections",
+   "kicker": "",
+   "summary": "Kyriakos Axiotis, Staff Research Scientist, and Thomas Fu, Principal Engineer, Google Research We present DeepCrossAttention (DCA), an architecture that enhances transformer networks by using learnable weights and depth-wise cross-attention to dynamically combine outputs from previous layers, preventing the information dilution seen in traditional residual connections.",
+   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+   "source_title": "Supercharging transformer residual connections",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-23T17:21:12+00:00",
+   "score": 3.037,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "A more tailored Google Search that’s uniquely yours",
+   "kicker": "",
+   "summary": "",
+   "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+   "source_title": "A more tailored Google Search that’s uniquely yours",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-23T17:00:00+00:00",
+   "score": 3.529,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+   "kicker": "",
+   "summary": "As datasets grow, analytical queries can take longer to run, slowing down data exploration, pipelines, and applications.",
+   "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/",
+   "source_title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-23T17:09:28+00:00",
+   "score": 2.232,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "How to build and maintain an agentic evaluation",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/agentic-evals",
+   "source_title": "How to build and maintain an agentic evaluation",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-23T00:00:00+00:00",
+   "score": 2.675,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0",
+   "kicker": "",
+   "summary": "",
+   "url": "https://developer.nvidia.com/blog/accelerating-direct-sparse-solvers-for-computational-engineering-with-nvidia-cudss-1-0/",
+   "source_title": "Accelerating Direct Sparse Solvers for Computational Engineering with NVIDIA cuDSS 1.0",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-23T19:59:40+00:00",
+   "score": 2.292,
+   "written_by": "rules",
+   "section": "infra"
+  }
+ ],
+ "stats": {
+  "items": 237,
+  "clusters": 37,
+  "enriched": 19,
+  "ai_by_model": {},
+  "rule_based": 28
+ }
+}

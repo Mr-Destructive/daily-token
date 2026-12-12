@@ -1,0 +1,576 @@
+{
+ "format": 2,
+ "date": "2026-12-08",
+ "generated_at": "2026-12-12T13:41:37+00:00",
+ "brief": "33 stories from 9 sources.",
+ "stories": [
+  {
+   "headline": "Local LLM development is here?",
+   "kicker": "",
+   "summary": "Benchmarking and reasoning about the release of Qwen4 and running local AI instead of frontier.",
+   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+   "source_title": "Local LLM development is here?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50806994",
+   "hn_points": 511,
+   "hn_comments": 427,
+   "published": "2026-12-08T11:43:29+00:00",
+   "score": 6.882,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Jeveration: A frozen vision-language model -> 512 px image as one decision",
+   "kicker": "",
+   "summary": "A frozen vision-language model returns a whole image as one decision in a single forward pass, 122x faster than Janus-Pro-7B.",
+   "url": "https://carol-lyh.github.io/Jeveration/",
+   "source_title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50805459",
+   "hn_points": 177,
+   "hn_comments": 27,
+   "published": "2026-12-08T07:54:20+00:00",
+   "score": 5.885,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "kicker": "",
+   "summary": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation.",
+   "url": "https://zhoujingyu.com/nedo/",
+   "source_title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50803387",
+   "hn_points": 179,
+   "hn_comments": 23,
+   "published": "2026-12-08T02:03:23+00:00",
+   "score": 5.789,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "AI circular financing, mapped: is there an AI bubble?",
+   "kicker": "",
+   "summary": "The world's biggest AI companies are financing each other in a circle. A live, sourced map of every deal, scored 74/100 on the Bubble Index.",
+   "url": "https://ai-circular-economy.com/",
+   "source_title": "AI circular financing, mapped: is there an AI bubble?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50802529",
+   "hn_points": 60,
+   "hn_comments": 90,
+   "published": "2026-12-08T00:08:07+00:00",
+   "score": 5.265,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Asked coding agents to record the problems while working, they recorded nothing",
+   "kicker": "",
+   "summary": "Learn how AI testing differs from software testing and how golden sets, RAG and agent evaluation, and monitoring help build reliable production AI systems.",
+   "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
+   "source_title": "Asked coding agents to record the problems while working, they recorded nothing",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50805448",
+   "hn_points": 50,
+   "hn_comments": 27,
+   "published": "2026-12-08T07:52:09+00:00",
+   "score": 5.125,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Frostbyte: A lightweight Linear alternative for you and Claude Code",
+   "kicker": "Show HN",
+   "summary": "I've been triyng to build and plan apps since I was 13 (I'm 22 now). I've tried using Trello, Notion, Linear and a few other tools, but none of them have really helped me turn my thoughts into something real. So, for the last 12 months I've been building Frostbyte to solve my own problem.",
+   "url": "https://getfrostbyte.dev/?via=hn",
+   "source_title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50802246",
+   "hn_points": 57,
+   "hn_comments": 39,
+   "published": "2026-12-07T23:38:36+00:00",
+   "score": 5.117,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Is Amazon's writing culture collapsing because of AI?",
+   "kicker": "",
+   "summary": "A former Amazon engineer sees signs that the ‘six-pager’ documents used to promote good decision making are increasingly AI-generated and AI-read, and warns it’s not a positive development.",
+   "url": "https://blog.pragmaticengineer.com/the-pulse-is-amazons-writing-culture-collapsing-because-of-ai/",
+   "source_title": "Is Amazon's writing culture collapsing because of AI?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50801291",
+   "hn_points": 45,
+   "hn_comments": 10,
+   "published": "2026-12-07T22:04:30+00:00",
+   "score": 4.775,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Flattening of Culture Enters the A.I. Era",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+   "source_title": "The Flattening of Culture Enters the A.I. Era",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50795092",
+   "hn_points": 176,
+   "hn_comments": 151,
+   "published": "2026-12-07T13:37:15+00:00",
+   "score": 5.76,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+   "source_title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50784182",
+   "hn_points": 363,
+   "hn_comments": 198,
+   "published": "2026-12-06T14:46:23+00:00",
+   "score": 5.758,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
+   "kicker": "",
+   "summary": "The story begins in 2020, when Nvidia was trying to buy an Israeli firm that made technology that CEO Jensen Huang believed was highly valuable to his company.",
+   "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/",
+   "source_title": "Nvidia's \"secret agreement\" with Beijing, hidden from the US until last week",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50797401",
+   "hn_points": 53,
+   "hn_comments": 7,
+   "published": "2026-12-07T16:51:16+00:00",
+   "score": 4.722,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Amodei walks back AI Pacing",
+   "kicker": "",
+   "summary": "To reiterate my views across both pacing letters: Anthropic should not unilaterally pause, and the US AI industry should not unilaterally pause, but if there was a truly global, verifiable pause that included China, then yes, we should do it.",
+   "url": "https://twitter.com/DarioAmodei/status/2129780817027379486",
+   "source_title": "Amodei walks back AI Pacing",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50799648",
+   "hn_points": 23,
+   "hn_comments": 16,
+   "published": "2026-12-07T19:48:31+00:00",
+   "score": 4.389,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+   "kicker": "",
+   "summary": "We compared Amazon Ergo and Claude on 30 real PRs to understand which model offers the best balance between code review quality and cost.",
+   "url": "https://kodus.io/en/amazon-ergo-vs-claude/",
+   "source_title": "Amazon Ergo vs. Claude: A Code Review Benchmark",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50795511",
+   "hn_points": 33,
+   "hn_comments": 7,
+   "published": "2026-12-07T14:17:32+00:00",
+   "score": 4.388,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "A California lawmaker wants to stop AI from being used to write the state's laws",
+   "kicker": "",
+   "summary": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
+   "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
+   "source_title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50795781",
+   "hn_points": 30,
+   "hn_comments": 5,
+   "published": "2026-12-07T14:40:50+00:00",
+   "score": 4.302,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "kicker": "",
+   "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+   "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+   "source_title": "Perplexity builds and secures AI search with Codex and Daybreak",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T08:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Millennium expands access to OpenAI models and expertise",
+   "kicker": "",
+   "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+   "url": "https://openai.com/index/millennium-expands-openai-access",
+   "source_title": "Millennium expands access to OpenAI models and expertise",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T05:00:00+00:00",
+   "score": 4.279,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+   "source_title": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50798847",
+   "hn_points": 119,
+   "hn_comments": 80,
+   "published": "2026-12-07T18:47:02+00:00",
+   "score": 5.25,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified",
+   "kicker": "",
+   "summary": "Has the abc conjecture been proven? Levent Alpöge claims it with Claude, but released only Lean statements. Claimed vs verified, and how to check.",
+   "url": "https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026",
+   "source_title": "Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50804112",
+   "hn_points": 15,
+   "hn_comments": 6,
+   "published": "2026-12-08T04:07:12+00:00",
+   "score": 4.2,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Cohere Transcribe 2.0 and Nano: Apache 2.0 ASR models (2B and 450M)",
+   "kicker": "",
+   "summary": "Automatic Speech Recognition model with 2B parameters. Download, explore files and run it on Hugging Face.",
+   "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+   "source_title": "Cohere Transcribe 2.0 and Nano: Apache 2.0 ASR models (2B and 450M)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50795981",
+   "hn_points": 22,
+   "hn_comments": 6,
+   "published": "2026-12-07T14:58:09+00:00",
+   "score": 4.147,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Privacy Violations in LLMs",
+   "kicker": "",
+   "summary": "Turns out LLMs regularly violate privacy: We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced. What we found revealed security breaches, prompt theft, and widespread failures to protect customer data.",
+   "url": "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+   "source_title": "Privacy Violations in LLMs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50799329",
+   "hn_points": 24,
+   "hn_comments": 1,
+   "published": "2026-12-07T19:26:32+00:00",
+   "score": 4.127,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "C# NATS: C# AI and distributed computing",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/nats-io/nats.net",
+   "source_title": "C# NATS: C# AI and distributed computing",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50797314",
+   "hn_points": 68,
+   "hn_comments": 26,
+   "published": "2026-12-07T16:44:04+00:00",
+   "score": 5.027,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+   "kicker": "",
+   "summary": "Iran posted photos and video of a beached US Saronic Corsair drone boat.",
+   "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/",
+   "source_title": "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T19:02:43+00:00",
+   "score": 3.572,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "kicker": "",
+   "summary": "Cryptography, which hides sensitive data like bank information and state secrets behind exceedingly difficult math, is something you rarely hear about when it’s working properly.",
+   "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "source_title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T18:28:21+00:00",
+   "score": 3.56,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "kicker": "",
+   "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T18:00:00+00:00",
+   "score": 3.55,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "kicker": "",
+   "summary": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+   "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+   "source_title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T17:52:54+00:00",
+   "score": 3.548,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "kicker": "",
+   "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.",
+   "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+   "source_title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T14:27:44+00:00",
+   "score": 3.476,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "kicker": "",
+   "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "source_title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "sources": [
+    "Simon Willison"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T23:57:32+00:00",
+   "score": 2.974,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "kicker": "",
+   "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt.",
+   "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+   "source_title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T23:05:46+00:00",
+   "score": 2.656,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "kicker": "",
+   "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges.",
+   "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+   "source_title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T22:09:17+00:00",
+   "score": 2.637,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Post-quantum SSH on the Hub",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "source_title": "Post-quantum SSH on the Hub",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "kicker": "",
+   "summary": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+   "source_title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T21:20:42+00:00",
+   "score": 2.12,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "kicker": "",
+   "summary": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+   "source_title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T17:08:31+00:00",
+   "score": 2.032,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+   "kicker": "",
+   "summary": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+   "source_title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T16:54:18+00:00",
+   "score": 2.027,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Commonwealth Bank of Australia built agentic data lineage",
+   "kicker": "",
+   "summary": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/",
+   "source_title": "How Commonwealth Bank of Australia built agentic data lineage",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T16:45:13+00:00",
+   "score": 2.024,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 219,
+  "clusters": 41,
+  "enriched": 23,
+  "ai_by_model": {},
+  "rule_based": 33
+ }
+}

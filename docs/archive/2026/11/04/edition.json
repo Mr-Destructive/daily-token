@@ -1,0 +1,355 @@
+{
+ "format": 2,
+ "date": "2026-11-04",
+ "generated_at": "2026-12-12T13:37:15+00:00",
+ "brief": "20 stories from 3 sources.",
+ "stories": [
+  {
+   "headline": "AI is forcing us to pay off 40 years of technical debt",
+   "kicker": "",
+   "summary": "AI in cybersecurity accelerates both attackers and defenders, revealing painful technical debt in fragile legacy systems.",
+   "url": "https://spectrum.ieee.org/ai-in-cybersecurity-php2shell-vulnerability",
+   "source_title": "AI is forcing us to pay off 40 years of technical debt",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50364336",
+   "hn_points": 1310,
+   "hn_comments": 750,
+   "published": "2026-11-04T11:52:17+00:00",
+   "score": 7.163,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
+   "kicker": "",
+   "summary": "A hands-on look at dual-booting Linux on the Nvidia RTX Spark laptop, the GPU clock throttling bug found, and why WSL still wins.",
+   "url": "https://www.mindstudio.ai/blog/linux-nvidia-rtx-spark-laptop",
+   "source_title": "Nvidia RTX Spark encrypted firmware slows inference speed to 35% on Linux",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50362905",
+   "hn_points": 617,
+   "hn_comments": 293,
+   "published": "2026-11-04T08:46:29+00:00",
+   "score": 6.948,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Postman silently auto-installs AI plugins and attempts to share all API data",
+   "kicker": "",
+   "summary": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streamlines collaboration so you can create better APIs, faster.",
+   "url": "https://github.com/postmanlabs/postman-app-support/issues/14370",
+   "source_title": "Postman silently auto-installs AI plugins and attempts to share all API data",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50354960",
+   "hn_points": 1533,
+   "hn_comments": 500,
+   "published": "2026-11-03T17:22:37+00:00",
+   "score": 6.847,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+   "kicker": "",
+   "summary": "Yesterday’s hot paper was Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights by Rikiya Takehi, Jayden Teoh, Alex Zhang, and Omar Khattab.",
+   "url": "https://simonwillison.net/2026/Nov/3/qwen-can-interpret-model-weights/",
+   "source_title": "Qwen 3.8 27B on my laptop can interpret model weights, too",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50355251",
+   "hn_points": 740,
+   "hn_comments": 214,
+   "published": "2026-11-03T17:40:00+00:00",
+   "score": 6.743,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+   "kicker": "",
+   "summary": "This book provides a compact, derivation-oriented introduction to the mathematical foundations of modern generative artificial intelligence.",
+   "url": "https://arxiv.org/abs/2605.29713",
+   "source_title": "The Little Book of Generative AI Foundations: An Intuitive Mathematical Primer",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50358582",
+   "hn_points": 399,
+   "hn_comments": 60,
+   "published": "2026-11-03T21:40:53+00:00",
+   "score": 6.305,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Google will turn off search for schools that reject AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/11/03/us/google-search-schools-restrict-ai.html",
+   "source_title": "Google will turn off search for schools that reject AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50353192",
+   "hn_points": 679,
+   "hn_comments": 471,
+   "published": "2026-11-03T15:25:47+00:00",
+   "score": 6.764,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Just a little AI resistance, as a treat",
+   "kicker": "",
+   "summary": "At the recent EMFCamp, I bumped in to Professor Kate Devlin who was talking a little about the AI Resist List. Here's an example. As mentioned in a previous post, I'm contacting companies which send malformed calendar invites.",
+   "url": "https://shkspr.mobi/blog/2026/11/just-a-little-ai-resistance-as-a-treat/",
+   "source_title": "Just a little AI resistance, as a treat",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50352257",
+   "hn_points": 178,
+   "hn_comments": 107,
+   "published": "2026-11-03T14:14:12+00:00",
+   "score": 5.736,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Uncracked City, detective game where you question LLM suspects that lie",
+   "kicker": "Show HN",
+   "summary": "To give you some context on the project. I'm a solo founder and I use AI heavily in my work. The idea came from wanting players to discover cities.",
+   "url": "https://uncracked.city",
+   "source_title": "Show HN: Uncracked City, detective game where you question LLM suspects that lie",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50358352",
+   "hn_points": 129,
+   "hn_comments": 76,
+   "published": "2026-11-03T21:20:03+00:00",
+   "score": 5.645,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Geoffrey Hinton: it might turn out we were better off without AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/uk-news/2026/nov/03/ai-godfather-geoffrey-hinton-better-off-without-ai",
+   "source_title": "Geoffrey Hinton: it might turn out we were better off without AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50363554",
+   "hn_points": 322,
+   "hn_comments": 328,
+   "published": "2026-11-04T10:23:34+00:00",
+   "score": 6.568,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic reports $17B in Q3 revenue, commitments of $895B in revised S-1",
+   "kicker": "",
+   "summary": "Anthropic unveiled its S-1 prospectus last week, but the initial filing only included the company's financials through the first half of the year.",
+   "url": "https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html",
+   "source_title": "Anthropic reports $17B in Q3 revenue, commitments of $895B in revised S-1",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50337439",
+   "hn_points": 239,
+   "hn_comments": 286,
+   "published": "2026-11-02T14:38:45+00:00",
+   "score": 5.55,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
+   "kicker": "",
+   "summary": "",
+   "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-tech-giants-hidden-ai-debt-swells-90-to-3.2tn-in-6-months",
+   "source_title": "US tech giants' hidden AI debt swells 90% to $3.2T in 6 months",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50358422",
+   "hn_points": 421,
+   "hn_comments": 171,
+   "published": "2026-11-03T21:26:44+00:00",
+   "score": 6.468,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Kairos: Open-source risk and fraud decisioning platform",
+   "kicker": "Show HN",
+   "summary": "Hey HN, Ayan here from Finic. We’re launching Kairos, an open source alternative to Sift, Sardine, and other real-time fraud decisioning platforms.",
+   "url": "https://github.com/finic-ai/kairos",
+   "source_title": "Show HN: Kairos – Open-source risk and fraud decisioning platform",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50358314",
+   "hn_points": 107,
+   "hn_comments": 37,
+   "published": "2026-11-03T21:16:48+00:00",
+   "score": 5.439,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "There is no posttraining data commons",
+   "kicker": "",
+   "summary": "The LLM revolution ran on a pre-training commons that humanity built for other reasons. Post-training consumes tasks, not documents, and no such commons exists.",
+   "url": "https://openathena.ai/blog/there-is-no-posttraining-data-commons/",
+   "source_title": "There is no posttraining data commons",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50352641",
+   "hn_points": 128,
+   "hn_comments": 30,
+   "published": "2026-11-03T14:45:47+00:00",
+   "score": 5.385,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How I use AI (Oct 2026)",
+   "kicker": "",
+   "summary": "",
+   "url": "https://ben.stolovitz.com/posts/how-use-ai-oct-2026/",
+   "source_title": "How I use AI (Oct 2026)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50355767",
+   "hn_points": 265,
+   "hn_comments": 323,
+   "published": "2026-11-03T18:11:11+00:00",
+   "score": 6.202,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI is destroying my CS degree",
+   "kicker": "",
+   "summary": "",
+   "url": "https://lordtoots.bearblog.dev/ai-is-destroying-my-cs-degree/",
+   "source_title": "AI is destroying my CS degree",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50353300",
+   "hn_points": 129,
+   "hn_comments": 121,
+   "published": "2026-11-03T15:35:06+00:00",
+   "score": 5.585,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "RTX 5090 Street Prices Top $9k as Nvidia GPU Costs Climb",
+   "kicker": "",
+   "summary": "",
+   "url": "https://aroundprague.cz/en/news/us/rtx-5090-street-prices-top-9-000-as-nvidia-gpu-costs-climb",
+   "source_title": "RTX 5090 Street Prices Top $9k as Nvidia GPU Costs Climb",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50363861",
+   "hn_points": 78,
+   "hn_comments": 88,
+   "published": "2026-11-04T11:02:23+00:00",
+   "score": 5.241,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Google researchers demand freedom to tell the world what they know about AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.washingtonpost.com/technology/2026/11/03/google-deepmind-staff-protest-lifetime-ban-criticizing-company/",
+   "source_title": "Google researchers demand freedom to tell the world what they know about AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50355504",
+   "hn_points": 92,
+   "hn_comments": 107,
+   "published": "2026-11-03T17:55:26+00:00",
+   "score": 5.114,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "The AI Boom May Be Sowing Seeds of Another Financial Crisis",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.bloomberg.com/opinion/articles/2026-11-03/ai-investment-boom-demands-stronger-financial-oversight",
+   "source_title": "The AI Boom May Be Sowing Seeds of Another Financial Crisis",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50358414",
+   "hn_points": 76,
+   "hn_comments": 92,
+   "published": "2026-11-03T21:25:48+00:00",
+   "score": 5.053,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Agentic cheminformatics with Google Antigravity",
+   "kicker": "",
+   "summary": "Learn how Google Antigravity and our Cheminformatics Skills accelerate drug discovery workflows, search compounds, and propose novel rigidified macrocycles.",
+   "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity/",
+   "source_title": "Agentic cheminformatics with Google Antigravity",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-03T17:01:49+00:00",
+   "score": 4.03,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Palette: teaching a small model to build decks in your design language",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+   "source_title": "Palette: teaching a small model to build decks in your design language",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-03T16:35:36+00:00",
+   "score": 2.721,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 297,
+  "clusters": 54,
+  "enriched": 31,
+  "ai_by_model": {},
+  "rule_based": 20
+ }
+}

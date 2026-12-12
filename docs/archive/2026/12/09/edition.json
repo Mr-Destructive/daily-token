@@ -1,0 +1,629 @@
+{
+ "format": 2,
+ "date": "2026-12-09",
+ "generated_at": "2026-12-12T13:41:50+00:00",
+ "brief": "36 stories from 10 sources.",
+ "stories": [
+  {
+   "headline": "Nano Banana 3 brings precise creative control to your images",
+   "kicker": "",
+   "summary": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+   "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+   "source_title": "Nano Banana 3 brings precise creative control to your images",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50810966",
+   "hn_points": 1314,
+   "hn_comments": 593,
+   "published": "2026-12-08T14:20:38+00:00",
+   "score": 10.306,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I am curious about the anti-AI motivations",
+   "kicker": "",
+   "summary": "I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I don't think the majority of the anti-AI movement directly stems from that.",
+   "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+   "source_title": "I am curious about the anti-AI motivations",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50812260",
+   "hn_points": 525,
+   "hn_comments": 1381,
+   "published": "2026-12-08T18:25:27+00:00",
+   "score": 6.81,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "kicker": "",
+   "summary": "Researcher Kevin Bass linked 19 senators at a Jensen Huang hearing to $1.2 million in Anthropic-related political contributions.",
+   "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+   "source_title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50812001",
+   "hn_points": 593,
+   "hn_comments": 368,
+   "published": "2026-12-08T18:09:27+00:00",
+   "score": 6.707,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "kicker": "",
+   "summary": "Un cri de cœur chiffré: why restricting LLM usage for cryptography research is bad Large language models are proving to be extraordinarily powerful instruments of scientific and mathematical discovery. Cryptography, and in particular cryptanalysis, is no exception.",
+   "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+   "source_title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50813672",
+   "hn_points": 507,
+   "hn_comments": 212,
+   "published": "2026-12-08T19:57:30+00:00",
+   "score": 6.578,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "kicker": "",
+   "summary": "We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "source_title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50811208",
+   "hn_points": 230,
+   "hn_comments": 245,
+   "published": "2026-12-08T17:19:39+00:00",
+   "score": 6.062,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Copilot Fusion",
+   "kicker": "",
+   "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "source_title": "Copilot Fusion",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50811663",
+   "hn_points": 226,
+   "hn_comments": 129,
+   "published": "2026-12-08T17:50:55+00:00",
+   "score": 5.979,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI made me quit my developer career",
+   "kicker": "",
+   "summary": "After 13 years, I’m quitting my job as a front-end developer. Not because of the company or the people.",
+   "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+   "source_title": "AI made me quit my developer career",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50816789",
+   "hn_points": 120,
+   "hn_comments": 151,
+   "published": "2026-12-09T00:33:18+00:00",
+   "score": 5.757,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "State of AI, 2026",
+   "kicker": "",
+   "summary": "",
+   "url": "https://openrouter.ai/state-of-ai/2026",
+   "source_title": "State of AI, 2026",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50810899",
+   "hn_points": 633,
+   "hn_comments": 202,
+   "published": "2026-12-08T17:00:16+00:00",
+   "score": 6.644,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Why I worry about superhuman AI persuasion",
+   "kicker": "",
+   "summary": "AI manipulation and social influence is within the human range today, but could soon be superhuman, and may be key in many of the earliest routes to AI takeover.",
+   "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
+   "source_title": "Why I worry about superhuman AI persuasion",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50813038",
+   "hn_points": 61,
+   "hn_comments": 90,
+   "published": "2026-12-08T19:15:16+00:00",
+   "score": 5.173,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Create and edit images in Search with Nano Banana 3, our best image model yet",
+   "kicker": "",
+   "summary": "Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+   "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+   "source_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+   "sources": [
+    "Google",
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T17:00:00+00:00",
+   "score": 5.029,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Minimail: A Gmail client for multiple accounts and AI agents",
+   "kicker": "Show HN",
+   "summary": "I have multiple Gmail accounts and got tired of Spark upselling me AI features. So I decided to build my own email client. It runs locally, uses my Claude Code subscription and connects to Claude/Codex when I need them.",
+   "url": "https://github.com/riseandignite/minimail",
+   "source_title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50807502",
+   "hn_points": 58,
+   "hn_comments": 36,
+   "published": "2026-12-08T12:47:36+00:00",
+   "score": 4.891,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Our policy now prohibits using Claude to research ways to break cryptography",
+   "kicker": "",
+   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "url": "https://www.anthropic.com/legal/aup",
+   "source_title": "Our policy now prohibits using Claude to research ways to break cryptography",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50819079",
+   "hn_points": 56,
+   "hn_comments": 4,
+   "published": "2026-12-08T19:08:47+00:00",
+   "score": 4.832,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
+   "kicker": "",
+   "summary": "I've been thinking a lot lately about The Diamond Age: Or, A Young Lady's Illustrated Primer.",
+   "url": "https://cloudnetworking.pro/the-leverage-compiler-what-the-diamond-age-got-right-about-the-ai-divide/",
+   "source_title": "The Leverage Compiler: What the Diamond Age Got Right About the AI Divide",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50821077",
+   "hn_points": 30,
+   "hn_comments": 11,
+   "published": "2026-12-09T10:58:22+00:00",
+   "score": 4.712,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic makes first payment in record £1.1B settlement",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+   "source_title": "Anthropic makes first payment in record £1.1B settlement",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50809692",
+   "hn_points": 159,
+   "hn_comments": 116,
+   "published": "2026-12-08T15:34:23+00:00",
+   "score": 5.706,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Tensordyne is making AI more efficient using logarithms",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+   "source_title": "Tensordyne is making AI more efficient using logarithms",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50819034",
+   "hn_points": 92,
+   "hn_comments": 18,
+   "published": "2026-12-09T06:11:44+00:00",
+   "score": 5.44,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "How much water and electricity does AI use?",
+   "kicker": "",
+   "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+   "source_title": "How much water and electricity does AI use?",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-09T09:00:00+00:00",
+   "score": 4.3,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Scaling a coordinated response to critical vulnerabilities",
+   "kicker": "",
+   "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+   "url": "https://openai.com/index/vulnerability-response-with-ai",
+   "source_title": "Scaling a coordinated response to critical vulnerabilities",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T18:00:00+00:00",
+   "score": 4.05,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Nvidia legal chief distances himself from customer vetting over smuggling",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
+   "source_title": "Nvidia legal chief distances himself from customer vetting over smuggling",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50807583",
+   "hn_points": 97,
+   "hn_comments": 104,
+   "published": "2026-12-08T12:56:20+00:00",
+   "score": 5.039,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
+   "source_title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly attack",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50819199",
+   "hn_points": 34,
+   "hn_comments": 32,
+   "published": "2026-12-09T06:37:05+00:00",
+   "score": 4.917,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "A.I. may threaten vital tool for digital security, NSA fears",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
+   "source_title": "A.I. may threaten vital tool for digital security, NSA fears",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50812735",
+   "hn_points": 58,
+   "hn_comments": 81,
+   "published": "2026-12-08T18:55:56+00:00",
+   "score": 4.823,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+   "kicker": "",
+   "summary": "",
+   "url": "https://research.meta.ai/blog/muse-ember-1-1",
+   "source_title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50809981",
+   "hn_points": 57,
+   "hn_comments": 4,
+   "published": "2026-12-08T15:56:08+00:00",
+   "score": 4.685,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "kicker": "",
+   "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+   "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+   "source_title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T19:53:50+00:00",
+   "score": 3.59,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "kicker": "",
+   "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "source_title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T19:44:47+00:00",
+   "score": 3.586,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "kicker": "",
+   "summary": "NYT wants all Grok models trained on its articles destroyed.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+   "source_title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T19:22:29+00:00",
+   "score": 3.579,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+   "kicker": "",
+   "summary": "Car buyers prepare to pay the toll as memory chip shortage comes for automakers.",
+   "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
+   "source_title": "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T17:53:05+00:00",
+   "score": 3.548,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics",
+   "kicker": "",
+   "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+   "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+   "source_title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T17:00:00+00:00",
+   "score": 3.529,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "kicker": "",
+   "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company, a spinout from Niantic, which created the hugely popular mobile game Pokémon Go, says the model will help machines navigate the real world.",
+   "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "source_title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T17:00:00+00:00",
+   "score": 3.529,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "CIA is sharing secret economic intelligence with top AI companies officials say",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+   "source_title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50816886",
+   "hn_points": 40,
+   "hn_comments": 10,
+   "published": "2026-12-09T00:45:55+00:00",
+   "score": 4.461,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "kicker": "",
+   "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models.",
+   "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+   "source_title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+   "sources": [
+    "NVIDIA"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T16:12:03+00:00",
+   "score": 2.513,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+   "kicker": "",
+   "summary": "Before assigning a workload to a GPU node or returning a repaired node to service, it’s essential to evaluate the node’s health.",
+   "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
+   "source_title": "Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T18:23:01+00:00",
+   "score": 2.258,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+   "kicker": "",
+   "summary": "Precision medicine is grounded in understanding how unique genetic signatures can change in individuals.",
+   "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
+   "source_title": "Reduce Reference Bias and Improve Splice Junction Detection with NVIDIA Parabricks and DeepSAP",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T17:24:54+00:00",
+   "score": 2.238,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+   "kicker": "",
+   "summary": "Thunderstorms, squall lines, and the eyewalls of tropical cyclones are a few kilometers across, yet they produce much of the world’s extreme rain.",
+   "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
+   "source_title": "Run Global Kilometer-Scale Weather Simulations with 50x More Energy Efficiency",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T17:00:00+00:00",
+   "score": 2.229,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+   "kicker": "",
+   "summary": "Long-running coding tasks require an agent to work across source files, consult documentation, and repeatedly edit and test its changes.",
+   "url": "https://developer.nvidia.com/blog/scale-coding-agents-with-amazon-ergo-on-nvidia-vera-rubin-and-nvidia-blackwell/",
+   "source_title": "Scale Coding Agents with Amazon Ergo on NVIDIA Vera Rubin and NVIDIA Blackwell",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T15:33:42+00:00",
+   "score": 2.199,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "kicker": "",
+   "summary": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+   "source_title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T21:31:51+00:00",
+   "score": 2.124,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "kicker": "",
+   "summary": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+   "source_title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T19:17:05+00:00",
+   "score": 2.077,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "LLMs are driving Lisp OS experimentation",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theregister.com/software/2026/12/08/llms-are-driving-lisp-os-experimentation/5315291",
+   "source_title": "LLMs are driving Lisp OS experimentation",
+   "sources": [
+    "The Register"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-08T17:30:00+00:00",
+   "score": 3.04,
+   "written_by": "rules",
+   "section": "research"
+  }
+ ],
+ "stats": {
+  "items": 261,
+  "clusters": 58,
+  "enriched": 29,
+  "ai_by_model": {},
+  "rule_based": 36
+ }
+}

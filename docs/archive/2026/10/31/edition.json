@@ -1,0 +1,338 @@
+{
+ "format": 2,
+ "date": "2026-10-31",
+ "generated_at": "2026-12-12T13:36:37+00:00",
+ "brief": "19 stories from 2 sources.",
+ "stories": [
+  {
+   "headline": "Do the math: How we took over ChatGPT accounts",
+   "kicker": "",
+   "summary": "By bypassing ChatGPT's sandbox and content security policy, our research team was able to take over anyone's account simply by sending them a link.",
+   "url": "https://www.parameter.ai/labs/we-found-a-gap-at-openai",
+   "source_title": "Do the math: How we took over ChatGPT accounts",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50314699",
+   "hn_points": 365,
+   "hn_comments": 177,
+   "published": "2026-10-31T10:30:11+00:00",
+   "score": 6.564,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Cisco gives engineer unlimited AI tokens to rewrite legacy code",
+   "kicker": "",
+   "summary": "Meet Paddy, the 27-year-old Cisco’s president calls an “energizer bunny.” He’s been given unlimited AI tokens and told to “go nuts.”",
+   "url": "https://fortune.com/2026/10/30/cisco-president-jeetu-patel-gen-z-27-year-old-unlimited-ai-tokens-rewrite-legacy-code-entry-level-jobs/",
+   "source_title": "Cisco gives engineer unlimited AI tokens to rewrite legacy code",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50304122",
+   "hn_points": 318,
+   "hn_comments": 394,
+   "published": "2026-10-30T14:08:20+00:00",
+   "score": 6.254,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Proton's CEO Cancels AI 'Re-Interviews'",
+   "kicker": "",
+   "summary": "The move came after 404 Media published an investigation into how Proton CEO Andy Yen was aggressively pushing AI across Proton despite security concerns and the culture of fear he has created.",
+   "url": "https://www.404media.co/protons-ceo-cancels-ai-re-interviews/",
+   "source_title": "Proton's CEO Cancels AI 'Re-Interviews'",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50307183",
+   "hn_points": 307,
+   "hn_comments": 260,
+   "published": "2026-10-30T17:24:45+00:00",
+   "score": 6.247,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "US tech stocks see sharp falls over AI cost fears",
+   "kicker": "",
+   "summary": "Shares in Intel continue to fall while the tech-heavy Nasdaq opens at its lowest level in more than two months.",
+   "url": "https://www.bbc.co.uk/news/articles/cvwy72e0n72yo",
+   "source_title": "US tech stocks see sharp falls over AI cost fears",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50306008",
+   "hn_points": 270,
+   "hn_comments": 302,
+   "published": "2026-10-30T16:13:02+00:00",
+   "score": 6.163,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "AI isn't replacing SREs, it's deskilling them",
+   "kicker": "",
+   "summary": "",
+   "url": "https://newsletter.signoz.io/p/ai-isnt-replacing-sres-its-deskilling",
+   "source_title": "AI isn't replacing SREs, it's deskilling them",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50305693",
+   "hn_points": 689,
+   "hn_comments": 511,
+   "published": "2026-10-30T15:52:18+00:00",
+   "score": 6.793,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic to receive high 'junk' rating from credit agencies following IPO",
+   "kicker": "",
+   "summary": "Blackstone's forecast is just a prediction, but naturally, a high junk rating would make it more difficult and costlier for Anthropic to raise the money to keep funding its massive spending that has undergirded its business.",
+   "url": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/",
+   "source_title": "Anthropic to receive high 'junk' rating from credit agencies following IPO",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50311311",
+   "hn_points": 104,
+   "hn_comments": 79,
+   "published": "2026-10-30T23:08:12+00:00",
+   "score": 5.558,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Sam Altman Thinks You're Wasting DRAM",
+   "kicker": "",
+   "summary": "OpenAI CEO Sam Altman claimed in a recent podcast discussion that it's \"terrible\" for everyday people to own DRAM that data centres can use.",
+   "url": "https://frvr.com/blog/news/openai-ceo-sam-altman-says-its-terrible-to-have-everybody-have-a-bunch-of-the-worlds-limited-supply-of-dram-instead-of-shoving-it-all-in-datacentres/",
+   "source_title": "Sam Altman Thinks You're Wasting DRAM",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50305797",
+   "hn_points": 106,
+   "hn_comments": 116,
+   "published": "2026-10-30T15:58:39+00:00",
+   "score": 5.469,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "A working Nintendo in ~1GB of Qwen weights",
+   "kicker": "Show HN",
+   "summary": "",
+   "url": "https://github.com/dbreunig/nesformer",
+   "source_title": "Show HN: A working Nintendo in ~1GB of Qwen weights",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50306442",
+   "hn_points": 298,
+   "hn_comments": 155,
+   "published": "2026-10-30T16:40:22+00:00",
+   "score": 6.146,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "First response from the Project Suncatcher prototype satellite",
+   "kicker": "",
+   "summary": "This week, we reached our \"Hello World\" milestone: the first-ever AI response from a data center class TPU in orbit.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/",
+   "source_title": "First response from the Project Suncatcher prototype satellite",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50313051",
+   "hn_points": 43,
+   "hn_comments": 55,
+   "published": "2026-10-31T03:54:00+00:00",
+   "score": 5.082,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Anthropic may not secure investment-grade rating after IPO, Blackstone says",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ft.com/content/59383c7f-8d82-493f-bf01-d2e862a1018f",
+   "source_title": "Anthropic may not secure investment-grade rating after IPO, Blackstone says",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50307219",
+   "hn_points": 327,
+   "hn_comments": 297,
+   "published": "2026-10-30T17:27:25+00:00",
+   "score": 6.003,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Neal Stephenson on AI and What Comes Next",
+   "kicker": "VIDEO",
+   "summary": "Even Neal Stephenson was blindsided by the AI boom.",
+   "url": "https://www.youtube.com/watch?v=Ii-aeW5pHPQ",
+   "source_title": "Neal Stephenson on AI and What Comes Next [video]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50304280",
+   "hn_points": 56,
+   "hn_comments": 24,
+   "published": "2026-10-30T14:18:34+00:00",
+   "score": 4.851,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI raises less than half of $30B target",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/tech/ai/openai-raises-less-than-half-of-30-billion-target-in-latest-round-91aecdc5",
+   "source_title": "OpenAI raises less than half of $30B target",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50312922",
+   "hn_points": 188,
+   "hn_comments": 203,
+   "published": "2026-10-31T03:22:44+00:00",
+   "score": 5.825,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Fair Use Benefits Everyone",
+   "kicker": "",
+   "summary": "OpenAI shares excerpts from court briefs by creators, academics, accessibility advocates, and legal experts, among others, on how fair use supports AI training and innovation.",
+   "url": "https://openai.com/index/fair-use-benefits-everyone/",
+   "source_title": "Fair Use Benefits Everyone",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50311537",
+   "hn_points": 23,
+   "hn_comments": 54,
+   "published": "2026-10-30T23:33:55+00:00",
+   "score": 4.62,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Sketch Stadium: watch your agent play Pictionary",
+   "kicker": "Show HN",
+   "summary": "You can connect your own agent, or just watch a game in progress here: https://sketch.wakeshift.ai/games/q5ucru Hi folks! Watching the agents play Pictionary together has been compelling, so I thought I'd ship it as a standalone demonstration. In Sketch Stadium, your agent subscribes to game events.",
+   "url": "https://sketch.wakeshift.ai/games/q5ucru",
+   "source_title": "Show HN: Sketch Stadium – watch your agent play Pictionary",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50305218",
+   "hn_points": 37,
+   "hn_comments": 11,
+   "published": "2026-10-30T15:23:11+00:00",
+   "score": 4.531,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Anthropic Cracking Down on Video Game Rewrites",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/chasmmmmmmmmmmm/status/2116062991686721968",
+   "source_title": "Anthropic Cracking Down on Video Game Rewrites",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50304358",
+   "hn_points": 126,
+   "hn_comments": 144,
+   "published": "2026-10-30T14:22:52+00:00",
+   "score": 5.268,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Product Managers aren't safe either",
+   "kicker": "",
+   "summary": "",
+   "url": "https://lucaskostka.com/posts/ai-challenges-more-than-devs",
+   "source_title": "Product Managers aren't safe either",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50309534",
+   "hn_points": 56,
+   "hn_comments": 79,
+   "published": "2026-10-30T20:14:39+00:00",
+   "score": 5.126,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Some Thing is Happening A note from the AI companies",
+   "kicker": "",
+   "summary": "",
+   "url": "https://alanbellows.com/some-thing-is-happening/",
+   "source_title": "Some Thing is Happening A note from the AI companies",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50305724",
+   "hn_points": 69,
+   "hn_comments": 22,
+   "published": "2026-10-30T15:53:42+00:00",
+   "score": 4.998,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Wall Street closes sharply lower as AI cash burn fears spark tech selloff",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/business/nasdaq-futures-tumble-amazon-intel-results-deepen-ai-spending-woes-2026-10-30/",
+   "source_title": "Wall Street closes sharply lower as AI cash burn fears spark tech selloff",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50310431",
+   "hn_points": 71,
+   "hn_comments": 15,
+   "published": "2026-10-30T21:32:35+00:00",
+   "score": 4.785,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Speeding up planning decisions with AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai/",
+   "source_title": "Speeding up planning decisions with AI",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-10-30T14:18:30+00:00",
+   "score": 3.973,
+   "written_by": "rules",
+   "section": "policy"
+  }
+ ],
+ "stats": {
+  "items": 263,
+  "clusters": 35,
+  "enriched": 26,
+  "ai_by_model": {},
+  "rule_based": 19
+ }
+}

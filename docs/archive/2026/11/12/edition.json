@@ -1,0 +1,407 @@
+{
+ "format": 2,
+ "date": "2026-11-12",
+ "generated_at": "2026-12-12T13:38:18+00:00",
+ "brief": "23 stories from 5 sources.",
+ "stories": [
+  {
+   "headline": "Anthropic IPO",
+   "kicker": "",
+   "summary": "Anthropic is an AI safety and research company building reliable, interpretable, and steerable AI systems. Find investor news, filings, and events.",
+   "url": "https://ipo.anthropic.com/us/",
+   "source_title": "Anthropic IPO",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50465829",
+   "hn_points": 1009,
+   "hn_comments": 922,
+   "published": "2026-11-12T11:46:41+00:00",
+   "score": 7.19,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "kicker": "",
+   "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+   "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+   "source_title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50454306",
+   "hn_points": 15,
+   "hn_comments": 0,
+   "published": "2026-11-11T15:00:15+00:00",
+   "score": 7.173,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "United Airlines bans AI agents from booking flights on behalf of travelers",
+   "kicker": "",
+   "summary": "Using an artificial intelligence agent to make flight reservations poses security risks and could violate federal rules, according to United.",
+   "url": "https://www.cbsnews.com/news/united-airlines-bans-ai-agents-booking-flights/",
+   "source_title": "United Airlines bans AI agents from booking flights on behalf of travelers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50458900",
+   "hn_points": 684,
+   "hn_comments": 710,
+   "published": "2026-11-11T21:24:35+00:00",
+   "score": 6.947,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino",
+   "kicker": "VIDEO",
+   "summary": "My 1994 Jeep Cherokee has no OBD2 port and no scan tool that works on it.",
+   "url": "https://www.youtube.com/watch?v=WPj3aQ-xxpI",
+   "source_title": "Claude Code and Codex reverse engineered my 1994 Jeep's ECU over a $3 Arduino [video]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50463399",
+   "hn_points": 458,
+   "hn_comments": 244,
+   "published": "2026-11-12T05:29:24+00:00",
+   "score": 6.733,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "My AI agents found an unmapped Maya site?",
+   "kicker": "",
+   "summary": "AI agents analyzed public lidar data overnight and found a Maya site under the jungle. It turned out archaeologists had mapped it already, but it wasn't in Mexico's official register yet.",
+   "url": "https://pietromiotti.com/latest/maya-site",
+   "source_title": "My AI agents found an unmapped Maya site?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50452455",
+   "hn_points": 1036,
+   "hn_comments": 393,
+   "published": "2026-11-11T12:05:22+00:00",
+   "score": 6.706,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Gemini Decisions API",
+   "kicker": "",
+   "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+   "source_title": "Gemini Decisions API",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50456791",
+   "hn_points": 571,
+   "hn_comments": 161,
+   "published": "2026-11-11T18:32:42+00:00",
+   "score": 6.585,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Retirement Savings Are Fueling the AI Bubble",
+   "kicker": "",
+   "summary": "Americans overwhelming oppose the AI data center buildout. Their retirement accounts are funding it anyway.",
+   "url": "https://lpeproject.org/blog/your-retirement-savings-are-fueling-the-ai-bubble/",
+   "source_title": "Retirement Savings Are Fueling the AI Bubble",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50457164",
+   "hn_points": 165,
+   "hn_comments": 198,
+   "published": "2026-11-11T19:06:43+00:00",
+   "score": 5.871,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Faster Retrieval for Better, More Efficient RAG",
+   "kicker": "",
+   "summary": "Maximum inner product search (MIPS) sits at the core of recommendation systems, search, and retrieval-augmented generation (RAG).",
+   "url": "https://machinelearning.apple.com/research/faster-retrieval",
+   "source_title": "Faster Retrieval for Better, More Efficient RAG",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50455633",
+   "hn_points": 243,
+   "hn_comments": 40,
+   "published": "2026-11-11T16:57:45+00:00",
+   "score": 5.855,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
+   "kicker": "",
+   "summary": "",
+   "url": "https://michael.bacarella.com/2026/11/10/false-smoke-alarm-jane-street-datacenter/",
+   "source_title": "A false smoke alarm almost drowned Jane Street's only NYC datacenter",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50455394",
+   "hn_points": 592,
+   "hn_comments": 277,
+   "published": "2026-11-11T16:38:44+00:00",
+   "score": 6.637,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Huawei releases MACaQ, its internal quantizer for local inference",
+   "kicker": "",
+   "summary": "SOTA model-agnostic quantization for GGUF, local inference and beyond, accepted at AAAI'27. Quantize and run text, image, video and audio models with llama.cpp, vLLM, Diffusers and PyTorch.",
+   "url": "https://github.com/huawei-csl/MACaQ",
+   "source_title": "Huawei releases MACaQ, its internal quantizer for local inference",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50458166",
+   "hn_points": 137,
+   "hn_comments": 34,
+   "published": "2026-11-11T20:23:57+00:00",
+   "score": 5.559,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Jensen Huang said to have had relationship with executive who reports to him",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/11/11/technology/jensen-huang-nvidia-affair.html",
+   "source_title": "Jensen Huang said to have had relationship with executive who reports to him",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50459321",
+   "hn_points": 412,
+   "hn_comments": 540,
+   "published": "2026-11-11T22:03:58+00:00",
+   "score": 6.317,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Klad, a paint app your coding agent can drive (source-available)",
+   "kicker": "Show HN",
+   "summary": "I've been developing applications for a long time and have turned to game development as well lately. One of the things that frustrated me the most was that using AI agents for game development is very annoying in the art department.",
+   "url": "https://github.com/klad-app/klad",
+   "source_title": "Show HN: Klad, a paint app your coding agent can drive (source-available)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50454951",
+   "hn_points": 85,
+   "hn_comments": 34,
+   "published": "2026-11-11T16:00:50+00:00",
+   "score": 5.18,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AWS Emulator and the engineer's job when agents write the code",
+   "kicker": "",
+   "summary": "AWS Emulator, launched today and written and tested entirely by agents, gives you a local copy of more than 200 AWS services to test against.",
+   "url": "https://www.allthingsdistributed.com/2026/11/aws-emulator-and-the-engineers-job-when-agents-write-the-code.html",
+   "source_title": "AWS Emulator and the engineer's job when agents write the code",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50456740",
+   "hn_points": 111,
+   "hn_comments": 2,
+   "published": "2026-11-11T18:28:31+00:00",
+   "score": 5.072,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Atuin Threads: All your agent sessions on every machine",
+   "kicker": "",
+   "summary": "",
+   "url": "https://blog.atuin.sh/threads-agent-sessions/",
+   "source_title": "Atuin Threads: All your agent sessions on every machine",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50453637",
+   "hn_points": 242,
+   "hn_comments": 87,
+   "published": "2026-11-11T14:10:46+00:00",
+   "score": 5.894,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A2UI 1.0",
+   "kicker": "",
+   "summary": "Discover A2UI 1.0, an open protocol for generative UI enabling AI agents to respond with rich, interactive, and native screens across web, mobile, and desktop platforms.",
+   "url": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/",
+   "source_title": "A2UI 1.0",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50461919",
+   "hn_points": 44,
+   "hn_comments": 9,
+   "published": "2026-11-12T01:42:01+00:00",
+   "score": 4.825,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Modern Web Guidance 1.0: The web platform expertise your coding agent is missing",
+   "kicker": "",
+   "summary": "Modern Web Guidance 1.0 brings expert-vetted web platform skills, browser compatibility data, and codebase modernization to your AI coding agents.",
+   "url": "https://developer.chrome.com/blog/modern-web-guidance-v1",
+   "source_title": "Modern Web Guidance 1.0: The web platform expertise your coding agent is missing",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50460398",
+   "hn_points": 34,
+   "hn_comments": 9,
+   "published": "2026-11-11T23:22:29+00:00",
+   "score": 4.624,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI, activity, and outcomes in software engineering",
+   "kicker": "",
+   "summary": "",
+   "url": "https://cabird.com/talks/shipping-faster/",
+   "source_title": "AI, activity, and outcomes in software engineering",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50455332",
+   "hn_points": 132,
+   "hn_comments": 112,
+   "published": "2026-11-11T16:33:28+00:00",
+   "score": 5.609,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Laser-armed AI submarine robots patrol Norwegian salmon farms, killing sea lice",
+   "kicker": "",
+   "summary": "3,500 Stingray AI laser robots deployed around salmon pens along the Norwegian coast 24/7 protect over 112 million fish from sea lice.",
+   "url": "https://www.tomshardware.com/tech-industry/drones/3-500-ai-laser-robots-patrol-norwegian-salmon-farms-killing-sea-lice-parasites-get-zapped-by-high-tech-alternative-to-harsh-chemical-baths",
+   "source_title": "Laser-armed AI submarine robots patrol Norwegian salmon farms, killing sea lice",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50456926",
+   "hn_points": 34,
+   "hn_comments": 12,
+   "published": "2026-11-11T18:44:23+00:00",
+   "score": 4.561,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Torrents are perfect for model distribution",
+   "kicker": "",
+   "summary": "",
+   "url": "https://pirateface.co/articles/every-ai-model-should-be-a-torrent",
+   "source_title": "Torrents are perfect for model distribution",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50464055",
+   "hn_points": 38,
+   "hn_comments": 16,
+   "published": "2026-11-12T07:20:22+00:00",
+   "score": 4.597,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+   "kicker": "",
+   "summary": "We introduce an investigational machine learning framework that translates passive wearable signals into a modifiable coachable health age, uses an action-conditioned world model to simulate personalized 12-week \"what-if\" habit trajectories, and expands to routine blood biomarkers to track early cardiovascular-kidney-metabolic (CKM) health.",
+   "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
+   "source_title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-11T19:54:00+00:00",
+   "score": 3.09,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/3d-lora-finetuning",
+   "source_title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-12T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory",
+   "kicker": "",
+   "summary": "",
+   "url": "https://developer.nvidia.com/blog/validating-gpu-platforms-with-runtime-ai-inventory-via-the-nvidia-dsx-ai-factory/",
+   "source_title": "Validating GPU Platforms with Runtime AI Inventory via the NVIDIA DSX AI Factory",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-11T17:00:00+00:00",
+   "score": 2.229,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Start and Restore GPU Workloads in Seconds with NVIDIA Snapshot",
+   "kicker": "",
+   "summary": "",
+   "url": "https://developer.nvidia.com/blog/start-and-restore-gpu-workloads-in-seconds-with-nvidia-snapshot/",
+   "source_title": "Start and Restore GPU Workloads in Seconds with NVIDIA Snapshot",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-10T15:00:00+00:00",
+   "score": 1.688,
+   "written_by": "rules",
+   "section": "infra"
+  }
+ ],
+ "stats": {
+  "items": 241,
+  "clusters": 35,
+  "enriched": 26,
+  "ai_by_model": {},
+  "rule_based": 23
+ }
+}

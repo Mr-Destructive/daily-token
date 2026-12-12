@@ -1,0 +1,321 @@
+{
+ "format": 2,
+ "date": "2026-11-02",
+ "generated_at": "2026-12-12T13:36:54+00:00",
+ "brief": "18 stories from 1 sources.",
+ "stories": [
+  {
+   "headline": "It wasn't AI that flipped Proton's charge",
+   "kicker": "",
+   "summary": "Proton's CEO called a request for security testing \"loser thinking\". Using AI to write code is fine, but for a privacy company, the guardrails around that code are the product.",
+   "url": "https://blog.raed.dev/posts/proton-loser-thinking/",
+   "source_title": "It wasn't AI that flipped Proton's charge",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50328488",
+   "hn_points": 170,
+   "hn_comments": 101,
+   "published": "2026-11-01T18:53:55+00:00",
+   "score": 5.797,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "AI fan wikis riddled with errors are muddying the waters of games culture",
+   "kicker": "",
+   "summary": "LLM-powered wikis, often full of inaccurate or irrelevant information, are starting to take over, leaving fans sidelined and publishers playing whack-a-mole.",
+   "url": "https://www.eurogamer.net/ai-fan-wikis-errors-complicating-games-culture",
+   "source_title": "AI fan wikis riddled with errors are muddying the waters of games culture",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50332086",
+   "hn_points": 101,
+   "hn_comments": 117,
+   "published": "2026-11-02T01:47:07+00:00",
+   "score": 5.646,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI Can Write More of the Code. We Still Have to Engineer the System",
+   "kicker": "",
+   "summary": "Durable decisions, relevant context and verifiable increments: a pragmatic perspective on keeping engineering judgment in AI-assisted development.",
+   "url": "https://picon.dev/en/publications/ai-assisted-engineering/",
+   "source_title": "AI Can Write More of the Code. We Still Have to Engineer the System",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50331998",
+   "hn_points": 48,
+   "hn_comments": 33,
+   "published": "2026-11-02T01:35:02+00:00",
+   "score": 5.034,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "America on Data Centers: listen to 10,000+ city council comments",
+   "kicker": "",
+   "summary": "10,202 public comments on data centers, on the record at 906 local-government meetings in 48 states. Each comment is shown verbatim with its timestamp and source video.",
+   "url": "https://www.americansentiment.com/datacenters",
+   "source_title": "America on Data Centers: listen to 10,000+ city council comments",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50331404",
+   "hn_points": 36,
+   "hn_comments": 141,
+   "published": "2026-11-02T00:17:33+00:00",
+   "score": 5.022,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48",
+   "kicker": "",
+   "summary": "",
+   "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-china-ai-export-controls-announcement-48-2/",
+   "source_title": "China's First Frontier AI Export Controls: Mofcom Announcement No. 48",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50334038",
+   "hn_points": 159,
+   "hn_comments": 90,
+   "published": "2026-11-02T07:27:28+00:00",
+   "score": 5.973,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Proton's AI manifesto for software engineering",
+   "kicker": "",
+   "summary": "How will Proton navigate the AI transition? Read the internal memo by Proton CTO Bart Butler.",
+   "url": "https://proton.me/blog/ai-manifesto",
+   "source_title": "Proton's AI manifesto for software engineering",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50334263",
+   "hn_points": 27,
+   "hn_comments": 18,
+   "published": "2026-11-01T21:58:17+00:00",
+   "score": 4.542,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A USB-C LTE modem that gives my computer a phone line",
+   "kicker": "Show HN",
+   "summary": "A phone line over USB-C: LTE data, SMS and voice calls with the call audio on USB. A 4-layer KiCad board designed by Koppar from a one-page spec.",
+   "url": "https://github.com/Koppar-AI/koppar-lte-modem",
+   "source_title": "Show HN: A USB-C LTE modem that gives my computer a phone line",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50317331",
+   "hn_points": 62,
+   "hn_comments": 44,
+   "published": "2026-10-31T15:56:41+00:00",
+   "score": 4.522,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "So I guess everyone uses LLMs to think now",
+   "kicker": "",
+   "summary": "",
+   "url": "https://eva.ac/blog/llms/",
+   "source_title": "So I guess everyone uses LLMs to think now",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50330253",
+   "hn_points": 81,
+   "hn_comments": 138,
+   "published": "2026-11-01T21:49:04+00:00",
+   "score": 5.452,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Embedding boolean circuits in a neural network",
+   "kicker": "",
+   "summary": "Construct AND, OR, and NOT gates with fixed neural weights, then combine them into circuits that read model activations.",
+   "url": "https://edwardbenson.com/2026/10/embedding-boolean-circuits-in-a-neural-network",
+   "source_title": "Embedding boolean circuits in a neural network",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50326545",
+   "hn_points": 33,
+   "hn_comments": 7,
+   "published": "2026-11-01T15:27:44+00:00",
+   "score": 4.412,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "When Modernization Breaks Working Code: A Study of LLMs on Legacy PHP",
+   "kicker": "",
+   "summary": "Pasting a legacy file into an LLM and asking it to \"modernize this\" is an easy shortcut. But is the result better than leaving the code alone?",
+   "url": "https://arxiv.org/abs/2610.40269",
+   "source_title": "When Modernization Breaks Working Code: A Study of LLMs on Legacy PHP",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50330033",
+   "hn_points": 22,
+   "hn_comments": 14,
+   "published": "2026-11-01T21:22:28+00:00",
+   "score": 4.38,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "I Am the Reason OpenAI Is Killing Unlimited Chats",
+   "kicker": "",
+   "summary": "",
+   "url": "https://chaosmanage.github.io/i-killed-unlimited-chatgpt/",
+   "source_title": "I Am the Reason OpenAI Is Killing Unlimited Chats",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50327416",
+   "hn_points": 92,
+   "hn_comments": 57,
+   "published": "2026-11-01T17:01:34+00:00",
+   "score": 5.015,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "WiCi: Connecting GPUs over WiFi",
+   "kicker": "",
+   "summary": "WiCi is a systems research lab focused on wireless GPU computing and local AI infrastructure. We develop systems that let people run advanced AI locally, with control over their compute and data.",
+   "url": "https://wici.ai",
+   "source_title": "WiCi: Connecting GPUs over WiFi",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50321939",
+   "hn_points": 18,
+   "hn_comments": 11,
+   "published": "2026-11-01T01:29:51+00:00",
+   "score": 3.82,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Muse AI agent is a commercial surveillance network disguised as an AI assistant",
+   "kicker": "",
+   "summary": "",
+   "url": "https://paulfwalsh.substack.com/p/metas-muse-ai-agent-is-a-commercial",
+   "source_title": "Muse AI agent is a commercial surveillance network disguised as an AI assistant",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50328293",
+   "hn_points": 60,
+   "hn_comments": 6,
+   "published": "2026-11-01T18:33:02+00:00",
+   "score": 4.814,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Alleged Mythos Class Anthropic Checkpoint Leak",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/burner22/numbat",
+   "source_title": "Alleged Mythos Class Anthropic Checkpoint Leak",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50327240",
+   "hn_points": 37,
+   "hn_comments": 14,
+   "published": "2026-11-01T16:43:36+00:00",
+   "score": 4.588,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Electrocutions, disease and no pay: worker exploitation in Europe's datacentres",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/global-development/2026/oct/30/electrocutions-disease-and-no-pay-how-workers-risk-exploitation-in-europes-datacentres",
+   "source_title": "Electrocutions, disease and no pay: worker exploitation in Europe's datacentres",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50334421",
+   "hn_points": 22,
+   "hn_comments": 15,
+   "published": "2026-11-02T08:41:05+00:00",
+   "score": 4.568,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Proposed data centre will release 23 Hiroshima atomic bomb worth of energy a day",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.cbc.ca/lite/story/9.7403677",
+   "source_title": "Proposed data centre will release 23 Hiroshima atomic bomb worth of energy a day",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50328556",
+   "hn_points": 18,
+   "hn_comments": 27,
+   "published": "2026-11-01T19:00:52+00:00",
+   "score": 3.996,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "The question we should all be asking about AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.cnn.com/2026/10/30/business/ai-stocks-bonds-debt",
+   "source_title": "The question we should all be asking about AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50325107",
+   "hn_points": 23,
+   "hn_comments": 23,
+   "published": "2026-11-01T12:44:36+00:00",
+   "score": 3.987,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI Made Me Homeless",
+   "kicker": "",
+   "summary": "",
+   "url": "https://medium.com/effortless-programming/ai-made-me-homeless-a7266d716e59",
+   "source_title": "AI Made Me Homeless",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50322251",
+   "hn_points": 15,
+   "hn_comments": 11,
+   "published": "2026-11-01T02:38:11+00:00",
+   "score": 3.439,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 191,
+  "clusters": 21,
+  "enriched": 16,
+  "ai_by_model": {},
+  "rule_based": 18
+ }
+}

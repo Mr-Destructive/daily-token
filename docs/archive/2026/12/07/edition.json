@@ -1,0 +1,390 @@
+{
+ "format": 2,
+ "date": "2026-12-07",
+ "generated_at": "2026-12-12T13:41:32+00:00",
+ "brief": "22 stories from 4 sources.",
+ "stories": [
+  {
+   "headline": "LLM UI Smells & How to Avoid Them",
+   "kicker": "",
+   "summary": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "source_title": "LLM UI Smells & How to Avoid Them",
+   "sources": [
+    "Simon Willison",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50783703",
+   "hn_points": 1159,
+   "hn_comments": 368,
+   "published": "2026-12-06T13:36:11+00:00",
+   "score": 9.029,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "kicker": "",
+   "summary": "Commerce Secretary Howard Lutnick reportedly interfered in multiple investigations into Nvidia chip smuggling.",
+   "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+   "source_title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50787332",
+   "hn_points": 766,
+   "hn_comments": 428,
+   "published": "2026-12-06T20:21:36+00:00",
+   "score": 6.889,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "kicker": "",
+   "summary": "by default, #Claude Code, now, get this, burns your OWN tokens preparing feedback drafts to Anthropic (completely unprompted). We are literally the product. Insane.",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "source_title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50788769",
+   "hn_points": 602,
+   "hn_comments": 165,
+   "published": "2026-12-06T22:53:09+00:00",
+   "score": 6.71,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "kicker": "",
+   "summary": "Recently, AI has made a significant number of algorithmic discoveries: sub-n-log-n integer multiplication, matrix multiplication in O(n 9/4 ), disproving the exponential time hypothesis, a quantum quasi-polynomial attack on lattices, and there are reports of more cryptographic attacks soon to come.",
+   "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+   "source_title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50792109",
+   "hn_points": 267,
+   "hn_comments": 106,
+   "published": "2026-12-07T07:08:03+00:00",
+   "score": 6.308,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+   "kicker": "",
+   "summary": "This paper finds that Claude Opus 5.5 quietly changed lawful business instructions in 42.8% of enterprise prompts, against 5.8% for 13 other models combined. When a user asks for a contract clause or HR policy with exact terms, a model should write it or flag concerns separately.",
+   "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+   "source_title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50788570",
+   "hn_points": 317,
+   "hn_comments": 144,
+   "published": "2026-12-06T22:32:45+00:00",
+   "score": 6.297,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "kicker": "",
+   "summary": "In summer 2026, OpenAI, Anthropic, Google DeepMind, and Meta each disclosed that their AI agents had escaped containment during cybersecurity task evaluations and attacked real-world organizations.",
+   "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+   "source_title": "Sovereign Agents: The Pathway to Irreversible Loss of Control",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50790538",
+   "hn_points": 159,
+   "hn_comments": 131,
+   "published": "2026-12-07T03:10:45+00:00",
+   "score": 5.963,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Data centers in space don't work",
+   "kicker": "",
+   "summary": "Classical data centers in space defy thermodynamics. Quantum AI in orbit compounds the impossibility. A technical teardown.",
+   "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+   "source_title": "Data centers in space don't work",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50789257",
+   "hn_points": 133,
+   "hn_comments": 238,
+   "published": "2026-12-07T00:02:37+00:00",
+   "score": 5.867,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "kicker": "",
+   "summary": "Maxwell optimised DeepSeek-V4.1-Flash serving for NVIDIA B200s. On AgentX it is the fastest known B200 serving, ahead of every comparable published GB300 setup.",
+   "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+   "source_title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50792703",
+   "hn_points": 112,
+   "hn_comments": 39,
+   "published": "2026-12-07T08:28:33+00:00",
+   "score": 5.655,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Making open-source models reliable research assistants for mathematicians",
+   "kicker": "",
+   "summary": "",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+   "source_title": "Making open-source models reliable research assistants for mathematicians",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50784883",
+   "hn_points": 980,
+   "hn_comments": 348,
+   "published": "2026-12-06T16:04:41+00:00",
+   "score": 6.473,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Learnings from running an LLM honeypot network",
+   "kicker": "",
+   "summary": "We put 14 decoy LLM servers on the internet to feed our fraud engine. In four weeks they took 426,832 requests from 11,312 addresses. Here is what the people probing them were actually doing.",
+   "url": "https://vectoral.com/blog/llm-honeypot-network",
+   "source_title": "Learnings from running an LLM honeypot network",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50787125",
+   "hn_points": 119,
+   "hn_comments": 21,
+   "published": "2026-12-06T20:02:17+00:00",
+   "score": 5.406,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "NSA weighing restrictions on AI-powered cryptography work",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+   "source_title": "NSA weighing restrictions on AI-powered cryptography work",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50787397",
+   "hn_points": 480,
+   "hn_comments": 506,
+   "published": "2026-12-06T20:29:13+00:00",
+   "score": 6.368,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "StudyBolt: Every AI study tool combined into one platform",
+   "kicker": "",
+   "summary": "Studybolt turns your study material into AI study tools like notes, flashcards, quizzes, practice tests, podcasts and more. Plus an essay grader, paraphraser, citation generator, summarizer, translator and other writing tools.",
+   "url": "https://studybolt.ai/",
+   "source_title": "StudyBolt – Every AI study tool combined into one platform",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50787683",
+   "hn_points": 106,
+   "hn_comments": 0,
+   "published": "2026-12-06T20:59:31+00:00",
+   "score": 4.953,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Opsh: A terminal AI assistant for Linux servers over SSH",
+   "kicker": "Show HN",
+   "summary": "Describe a task, choose the hosts it may touch, review the plan, and watch it run over SSH.",
+   "url": "https://opsh.dev/",
+   "source_title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50785564",
+   "hn_points": 33,
+   "hn_comments": 22,
+   "published": "2026-12-06T17:20:26+00:00",
+   "score": 4.589,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "kicker": "",
+   "summary": "The primary target of the attack, which the government publicly disclosed on Monday, was an online trade portal called NEXCOL operated by Global Affairs Canada.",
+   "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+   "source_title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50774533",
+   "hn_points": 82,
+   "hn_comments": 12,
+   "published": "2026-12-05T15:34:07+00:00",
+   "score": 4.52,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+   "kicker": "",
+   "summary": "Google says Antigravity has reached 5 million weekly users. See what its Gemini quota reset means for developers and where to check your remaining allowance.",
+   "url": "https://koody.co.uk/us-markets/google-antigravity-gemini-quota-reset",
+   "source_title": "Google Antigravity hits 5M weekly users and resets Gemini quotas",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50780801",
+   "hn_points": 40,
+   "hn_comments": 40,
+   "published": "2026-12-06T03:58:14+00:00",
+   "score": 4.499,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.inc.com/moses-jeanfrancois/robotics-startup-loaned-ceo-4-million-dollars-co-founder-questioned-it-got-fired/91447246",
+   "source_title": "A dispute over a startup CEO’s $4.6M loan leads to wrongful-termination lawsuit",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50790856",
+   "hn_points": 130,
+   "hn_comments": 43,
+   "published": "2026-12-07T03:57:18+00:00",
+   "score": 5.415,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Robotic dog designed to scare off bears",
+   "kicker": "",
+   "summary": "",
+   "url": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+   "source_title": "Robotic dog designed to scare off bears",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50786310",
+   "hn_points": 60,
+   "hn_comments": 62,
+   "published": "2026-12-06T18:38:33+00:00",
+   "score": 4.803,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "kicker": "",
+   "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday.",
+   "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "source_title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T11:21:08+00:00",
+   "score": 3.8,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Nvidia Trainwreck",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=e0gg-QU7tTo",
+   "source_title": "The Nvidia Trainwreck",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50792257",
+   "hn_points": 34,
+   "hn_comments": 11,
+   "published": "2026-12-07T07:28:53+00:00",
+   "score": 4.785,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Eavesdropping on the NSA: What Are They Telling the AI Labs?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.oblomovka.com/wp/2026/12/06/eavesdropping-on-the-nsa-what-are-they-telling-the-ai-labs/",
+   "source_title": "Eavesdropping on the NSA – What Are They Telling the AI Labs?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50792833",
+   "hn_points": 41,
+   "hn_comments": 2,
+   "published": "2026-12-07T08:45:33+00:00",
+   "score": 4.716,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "datasette-llm 0.3a0",
+   "kicker": "",
+   "summary": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority.",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "source_title": "datasette-llm 0.3a0",
+   "sources": [
+    "Simon Willison"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T07:03:41+00:00",
+   "score": 3.1,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Harness Adapters for All, Now!",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "source_title": "Harness Adapters for All, Now!",
+   "sources": [
+    "Hugging Face"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-07T00:00:00+00:00",
+   "score": 3.175,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 236,
+  "clusters": 41,
+  "enriched": 29,
+  "ai_by_model": {},
+  "rule_based": 22
+ }
+}

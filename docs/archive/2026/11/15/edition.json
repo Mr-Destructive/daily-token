@@ -1,0 +1,338 @@
+{
+ "format": 2,
+ "date": "2026-11-15",
+ "generated_at": "2026-12-12T13:38:51+00:00",
+ "brief": "19 stories from 2 sources.",
+ "stories": [
+  {
+   "headline": "Court denies motion to dismiss DRAM price fixing case",
+   "kicker": "",
+   "summary": "Judge Noël Wise found buyers plausibly alleged the chipmakers conspired to cut conventional DRAM supply and shift capacity to HBM, distinguishing the Ninth Circuit's DRAM II.",
+   "url": "https://litnews.ai/articles/garciaguirre-samsung-sk-hynix-micron-dram-conspiracy-suit-survives-dismissal",
+   "source_title": "Court denies motion to dismiss DRAM price fixing case",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50502988",
+   "hn_points": 538,
+   "hn_comments": 237,
+   "published": "2026-11-15T01:18:36+00:00",
+   "score": 6.739,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "DeepSeek V3 in ~200 lines of pure Jax",
+   "kicker": "Show HN",
+   "summary": "DeepSeek V3 (MLA, DeepSeekMoE, aux-loss-free balancing, MTP) in ~200 lines of pure JAX, trained on a MacBook Air.",
+   "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
+   "source_title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50497589",
+   "hn_points": 276,
+   "hn_comments": 30,
+   "published": "2026-11-14T15:04:15+00:00",
+   "score": 5.856,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia deliberately kept GPU prices high through circular financing deals",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
+   "source_title": "Nvidia deliberately kept GPU prices high through circular financing deals",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50501631",
+   "hn_points": 453,
+   "hn_comments": 242,
+   "published": "2026-11-14T22:26:30+00:00",
+   "score": 6.578,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "A visual explanation of reinforcement learning",
+   "kicker": "",
+   "summary": "To try to answer this question, we’ll build a digital being with a simple brain, and watch it learn a new behavior. In our previous article, we created a creature called a spark that could steer towards light. And we saw how small changes to its neural circuitry gave rise to very different behaviors.",
+   "url": "https://aatishb.com/myriad/how-brains-learn/",
+   "source_title": "A visual explanation of reinforcement learning",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50496885",
+   "hn_points": 170,
+   "hn_comments": 9,
+   "published": "2026-11-14T13:31:06+00:00",
+   "score": 5.383,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Will we put data centers in space?",
+   "kicker": "",
+   "summary": "How soon could AI data centers move to orbit? Forethought analyzes launch costs, cooling physics, and other engineering and governance factors needed to make space compute viable.",
+   "url": "https://www.forethought.org/research/will-we-really-put-data-centers-in-space",
+   "source_title": "Will we put data centers in space?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50498945",
+   "hn_points": 74,
+   "hn_comments": 231,
+   "published": "2026-11-14T17:35:33+00:00",
+   "score": 5.376,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Agweb: a browser for agents that stays out of your way",
+   "kicker": "Show HN",
+   "summary": "A browser built for agents - no focus stealing, a tiny footprint, all tabs in one view.",
+   "url": "https://github.com/paul-nameless/agweb",
+   "source_title": "Show HN: Agweb – a browser for agents that stays out of your way",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50497147",
+   "hn_points": 109,
+   "hn_comments": 37,
+   "published": "2026-11-14T14:08:12+00:00",
+   "score": 5.301,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude asked to renumber pages deletes professor's syllabus, year of notes",
+   "kicker": "",
+   "summary": "A University of Chicago lecturer has revealed a rogue Claude AI agent deleted his entire syllabus and year's worth of lecture notes by mistake.",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/rogue-claude-ai-tasked-with-renumbering-pages-accidentally-deletes-law-professors-entire-syllabus-one-year-of-lecture-notes-youre-right-to-be-angry-i-deleted-your-files-through-my-own-carelessness-humbled-agent-admits",
+   "source_title": "Claude asked to renumber pages deletes professor's syllabus, year of notes",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50499114",
+   "hn_points": 51,
+   "hn_comments": 75,
+   "published": "2026-11-14T17:51:13+00:00",
+   "score": 5.014,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Claude Delusion",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.netmeister.org/blog/claude-delusion.html",
+   "source_title": "The Claude Delusion",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50496921",
+   "hn_points": 153,
+   "hn_comments": 202,
+   "published": "2026-11-14T13:36:17+00:00",
+   "score": 5.713,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What a task costs on Opus 5.5",
+   "kicker": "",
+   "summary": "The same token price can cost very different amounts per task. Learn what Claude Code tasks cost on Opus 5.5 and which settings change the bill.",
+   "url": "https://claude.dev/blog/what-a-task-costs-on-opus-5-5/",
+   "source_title": "What a task costs on Opus 5.5",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50503241",
+   "hn_points": 24,
+   "hn_comments": 24,
+   "published": "2026-11-15T01:57:36+00:00",
+   "score": 4.592,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Agile Manifesto for Agents",
+   "kicker": "",
+   "summary": "Twelve commandments for vibe coding and agents in a team: understand the scope before implementation, coordinate bounded work, and deliver software the enterprise can operate.",
+   "url": "https://debarshibasak.github.io/readables/blogs/agent-first-development",
+   "source_title": "Agile Manifesto for Agents",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50496562",
+   "hn_points": 32,
+   "hn_comments": 9,
+   "published": "2026-11-14T12:38:43+00:00",
+   "score": 4.364,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A comprehensive guide to the bank of Nvidia",
+   "kicker": "",
+   "summary": "Every financial news publication has written about Nvidia’s commitments. We built a comprehensive database.",
+   "url": "https://hntrbrk.com/investigations/nvidia",
+   "source_title": "A comprehensive guide to the bank of Nvidia",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50505376",
+   "hn_points": 18,
+   "hn_comments": 3,
+   "published": "2026-11-15T09:26:06+00:00",
+   "score": 4.271,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Open-source AI without Jensen",
+   "kicker": "",
+   "summary": "The resignation of Nvidia CEO Jensen Huang is a major setback for the US development of an open model ecosystem.",
+   "url": "https://www.interconnects.ai/p/open-source-ai-without-jensen",
+   "source_title": "Open-source AI without Jensen",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50496590",
+   "hn_points": 27,
+   "hn_comments": 7,
+   "published": "2026-11-14T12:44:01+00:00",
+   "score": 4.237,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Why platform teams fail (and AI makes it worse)",
+   "kicker": "",
+   "summary": "Why platform teams end up as ops teams with a new name, and how generative AI is making it worse. Lessons on golden paths, guardrails, and buy-in.",
+   "url": "https://willdady.com/why-platform-teams-fail",
+   "source_title": "Why platform teams fail (and AI makes it worse)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50496525",
+   "hn_points": 24,
+   "hn_comments": 7,
+   "published": "2026-11-14T12:32:36+00:00",
+   "score": 4.164,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Jensen Huang allegedly manufactured the GPU shortage",
+   "kicker": "",
+   "summary": "",
+   "url": "https://wccftech.com/jensen-huang-financed-ai-startups-absorb-excess-silicon/",
+   "source_title": "Jensen Huang allegedly manufactured the GPU shortage",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50505905",
+   "hn_points": 66,
+   "hn_comments": 62,
+   "published": "2026-11-15T10:53:50+00:00",
+   "score": 5.096,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Smuggling of 1.5M AI GPUs could be the cause of Huang's departure",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/mass-smuggling-of-nvidia-ai-gpus-could-be-the-underlying-cause-of-jensen-huangs-departure-analysts-claim-more-than-1-5-gigawatts-of-banned-chips-tracked-to-china-despite-export-controls",
+   "source_title": "Smuggling of 1.5M AI GPUs could be the cause of Huang's departure",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50498051",
+   "hn_points": 61,
+   "hn_comments": 43,
+   "published": "2026-11-14T15:58:57+00:00",
+   "score": 5.01,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Nvidia board urged to consider 'return of Jensen Huang' by two major investors",
+   "kicker": "",
+   "summary": "Two Nvidia investors with about $2.13 billion of stock disclosed as of June 30 are calling for a deliberate leadership search after Huang’s resignation.",
+   "url": "https://www.cnbc.com/2026/11/14/nvidia-investors-jensen-huang-return-board-letter.html",
+   "source_title": "Nvidia board urged to consider 'return of Jensen Huang' by two major investors",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50499553",
+   "hn_points": 18,
+   "hn_comments": 2,
+   "published": "2026-11-14T18:38:56+00:00",
+   "score": 3.997,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "The Downfall of Jensen Huang: Nvidia's Greed and Corruption",
+   "kicker": "VIDEO",
+   "summary": "",
+   "url": "https://www.youtube.com/watch?v=YYU_geUwQoA",
+   "source_title": "The Downfall of Jensen Huang: Nvidia's Greed and Corruption [video]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50483391",
+   "hn_points": 81,
+   "hn_comments": 13,
+   "published": "2026-11-13T13:45:06+00:00",
+   "score": 4.485,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Is there a 'right amount' of AI?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://coyotetracks.org/blog/right-amount-of-ai/",
+   "source_title": "Is there a 'right amount' of AI?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50480659",
+   "hn_points": 38,
+   "hn_comments": 63,
+   "published": "2026-11-13T09:27:05+00:00",
+   "score": 4.141,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Faster Scientific Simulations with New FP64 Algorithms in NVIDIA cuBLAS",
+   "kicker": "",
+   "summary": "",
+   "url": "https://developer.nvidia.com/blog/faster-scientific-simulations-with-new-fp64-algorithms-in-nvidia-cublas/",
+   "source_title": "Faster Scientific Simulations with New FP64 Algorithms in NVIDIA cuBLAS",
+   "sources": [
+    "NVIDIA Developer"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-11-13T22:13:51+00:00",
+   "score": 1.838,
+   "written_by": "rules",
+   "section": "infra"
+  }
+ ],
+ "stats": {
+  "items": 245,
+  "clusters": 32,
+  "enriched": 27,
+  "ai_by_model": {},
+  "rule_based": 19
+ }
+}
