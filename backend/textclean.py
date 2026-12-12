@@ -42,7 +42,13 @@ _WS = re.compile(r"\s+")
 _JUNK_SENTENCE = re.compile(
     r"\b(subscribe|newsletter|sign up|log in|cookies?|notifications|all rights reserved|"
     r"click here|follow us|share this|advertisement|is (an? |the )?[\w' ]{0,40}(editor|reporter|writer|correspondent)\b|"
-    r"this (article|page) is about|see here)\b", re.I)
+    r"this (article|page) is about|see here|by creating an account on github|"
+    r"fuck\w*|shit\w*)\b", re.I)
+
+
+def _shouting(sentence: str) -> bool:
+    letters = [c for c in sentence if c.isalpha()]
+    return len(letters) >= 20 and sum(c.isupper() for c in letters) / len(letters) > 0.4
 _NUMBER = re.compile(r"(?<![\w.])\d[\d,]*(?:\.\d+)?")
 _TOKEN = re.compile(r"[a-z0-9][a-z0-9.+\-']*[a-z0-9+]|[a-z0-9]")
 
@@ -138,6 +144,8 @@ def strip_html(value) -> str:
 def normalize_space(text: str) -> str:
     text = unicodedata.normalize("NFC", text)
     text = text.replace(" ", " ").replace("​", "").replace("﻿", "")
+    # Non-breaking and other hyphen variants (GPT\u20116.3) become a plain hyphen.
+    text = re.sub("[\u2010\u2011\u2012\u2212\u00ad]", "-", text)
     text = "".join(ch for ch in text if ch in "\n\t" or unicodedata.category(ch)[0] != "C")
     return _WS.sub(" ", text).strip()
 
@@ -216,7 +224,7 @@ def summarize_extract(text: str, max_chars: int = 320, max_sentences: int = 3, t
     # cannot know how the sentence ended.
     if sentences and (sentences[-1].endswith(("…", "...")) or not _complete(sentences[-1])):
         sentences.pop()
-    sentences = [x for x in sentences if not _JUNK_SENTENCE.search(x)]
+    sentences = [x for x in sentences if not _JUNK_SENTENCE.search(x) and not _shouting(x)]
     title_tokens = content_tokens(title)
     chosen: list[str] = []
     total = 0

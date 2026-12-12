@@ -116,6 +116,13 @@ class RoutingTests(unittest.TestCase):
         self.assertNotIn("unauth|unauth-model", world.log)  # provider cooldown (24h)
         self.assertNotIn("junk|junk-model", world.log)       # 2h cooldown still running
 
+    def test_rejected_story_is_retried_on_a_different_model(self):
+        world = FakeWorld({"bad": "offtopic", "good": "ok"}, {"bad": ["m"], "good": ["m"]})
+        stories, report, health = self.run_once(world, ["bad", "good"], T0, n=3)
+        self.assertEqual(world.log, ["bad|m", "good|m"])
+        self.assertTrue(all(s["written_by"] == "good/m" for s in stories))
+        self.assertEqual(health.data["models"]["bad|m"]["rejected"], 3)
+
     def test_rate_limited_model_is_reprobed_with_one_story_after_cooldown(self):
         world = FakeWorld({"limited": "429"}, {"limited": ["m"]})
         self.run_once(world, ["limited"], T0)

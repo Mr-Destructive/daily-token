@@ -151,6 +151,27 @@ class SelectionTests(unittest.TestCase):
                                            "Subscribe to the Free Future Newsletter for updates."),
                          "Wikipedia editors removed 4,000 AI-written articles.")
 
+    def test_nonbreaking_hyphen_titles_cluster(self):
+        a = item("Introducing GPT\u20116.3 Astra", "https://openai.com/astra", "openai")
+        b = item("OpenAI says GPT-6.3 Astra now natively understands video", "https://verge.com/astra", "verge_ai")
+        self.assertEqual(len(ed.select_clusters([a, b], NOW)), 1)
+
+    def test_ask_hn_and_shouting_are_dropped(self):
+        ask = item("Technical books for learning AI?", "https://news.ycombinator.com/item?id=5", "hackernews", kind="hn")
+        self.assertEqual(ed.select_clusters([ask], NOW), [])
+        self.assertEqual(summarize_extract("WAKE UP: THE HOUSE IS MOVING TWO BILLS TO CRUSH OPEN MODELS RIGHT NOW!"), "")
+        self.assertEqual(summarize_extract("Contribute to QwenLM/Qwen-SVG development by creating an account on GitHub."), "")
+
+    def test_hacker_news_fills_at_most_half(self):
+        hn = [item(f"Distinct LLM topic number {i} {'abcdefghijklmnopqrstuvwxyz'[i % 26] * 3}", f"https://site{i}.com/x",
+                   "hackernews", kind="hn", hn_points=500, desc="A full sentence about it.") for i in range(40)]
+        feeds = [item(f"Feed agent story {i} {'zyxwvutsrqponmlkjihgfedcba'[i % 26] * 4}", f"https://f{i}.com/y",
+                      f"feed{i}", desc="Another full sentence.") for i in range(30)]
+        for f in feeds:
+            f["source_name"] = f["source"]
+        stories = ed.build_stories(ed.select_clusters(hn + feeds, NOW), NOW)
+        self.assertLessEqual(sum(s["sources"] == ["Hacker News"] for s in stories), 18)
+
     def test_different_stories_stay_apart(self):
         a = item("Jensen Huang had another bad day in Congress", "https://a.com/1")
         b = item("Here is Jensen Huang's plan to stop Nvidia chip diversion", "https://a.com/2")

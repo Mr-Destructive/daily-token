@@ -97,7 +97,6 @@ def run(args) -> int:
         print("[1/5] Collecting sources...")
         raw_items, feed_health = sources.collect(since, now + timedelta(hours=6))
         print(sources.format_health(feed_health))
-        (state_dir / "raw_news.json").write_text(json.dumps({"collected_at": now.isoformat(), "items": raw_items}, indent=1))
     else:
         print(f"[1/5] Using {len(raw_items)} saved items from {args.raw}")
 
@@ -111,6 +110,9 @@ def run(args) -> int:
         print("[3/5] Fetching article text for stories with thin feed descriptions...")
         enriched = sources.enrich(clusters)
         print(f"   filled {enriched} descriptions from article pages")
+        # Saved after enrichment so `--raw output/raw_news.json --offline` reproduces this run.
+        selected = [m for members in clusters for m in members]
+        (state_dir / "raw_news.json").write_text(json.dumps({"collected_at": now.isoformat(), "items": selected}, indent=1))
     stories = ed.build_stories(clusters, now)
 
     ai_report = {"by_model": {}, "rules": len(stories), "calls": 0}

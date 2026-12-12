@@ -250,7 +250,8 @@ def compose_story(items: list[dict], now: datetime) -> dict:
         "score": score_cluster(items, now),
         "written_by": "rules",
     }
-    story["section"] = assign_section({**title_item, "title": story["headline"], "description": story["source_text"]})
+    story["section"] = assign_section({**title_item, "title": f"{title_item.get('title', '')} {story['kicker']}",
+                                       "description": story["source_text"]})
     return story
 
 
@@ -294,6 +295,8 @@ def select_clusters(items: list[dict], now: datetime, window_hours: float = 48,
                 continue
             if not is_ai_related(item):
                 continue
+            if item.get("kind") == "hn" and "news.ycombinator.com/item" in url:
+                continue  # Ask/Tell HN self-posts are discussions, not news
             keep.append(item)
         except Exception:
             continue
@@ -317,6 +320,8 @@ def build_stories(clusters: list[list[dict]], now: datetime, max_stories: int = 
     """Turn ranked clusters into stories, capping any single source for variety."""
     stories, per_source = [], {}
     title_only, title_only_cap = 0, max(4, max_stories // 4)
+    # Hacker News alone may fill at most half the paper, so publishers and labs stay visible.
+    hn_only, hn_only_cap = 0, max_stories // 2
     for members in clusters:
         try:
             story = compose_story(members, now)
@@ -330,11 +335,15 @@ def build_stories(clusters: list[list[dict]], now: datetime, max_stories: int = 
             cap = 2
         if per_source.get(primary, 0) >= cap:
             continue
+        is_hn_only = story["sources"] == ["Hacker News"]
+        if is_hn_only and hn_only >= hn_only_cap:
+            continue
         if not story["summary"]:
             # Headline-only stories are kept to a minority of the paper.
             if title_only >= title_only_cap:
                 continue
             title_only += 1
+        hn_only += is_hn_only
         per_source[primary] = per_source.get(primary, 0) + 1
         stories.append(story)
         if len(stories) >= max_stories:

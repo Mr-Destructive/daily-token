@@ -508,6 +508,7 @@ def write_with_ai(stories: list[dict], health: Health, providers: list[dict] | N
             if not pending or report["calls"] >= max_calls or time.monotonic() > deadline:
                 break
             size = 1 if health.on_probation(cand["key"]) else int(cand["provider"].get("batch", 5))
+            carry = []  # stories this model wrote badly: retried once on the *next* candidate
             while pending and report["calls"] < max_calls and time.monotonic() < deadline:
                 batch, pending = pending[:size], pending[size:]
                 report["calls"] += 1
@@ -524,7 +525,7 @@ def write_with_ai(stories: list[dict], health: Health, providers: list[dict] | N
                     log(f"   AI: {cand['key']} returned unparsable output")
                     pending = batch + pending
                     break
-                accepted, rejected, retry = 0, 0, []
+                accepted, rejected = 0, 0
                 for sid, story in batch:
                     ok, reason = validate(story, results.get(sid))
                     if ok:
@@ -540,16 +541,15 @@ def write_with_ai(stories: list[dict], health: Health, providers: list[dict] | N
                         attempts[sid] += 1
                         report["rejections"].append(f"{cand['key']} story {sid}: {reason}")
                         if attempts[sid] < 2:
-                            retry.append((sid, story))
+                            carry.append((sid, story))
                 if accepted == 0 or rejected > accepted:
                     health.failure(cand["key"], "poor", f"{rejected}/{len(batch)} results rejected", rejected=rejected)
                     log(f"   AI: {cand['key']} output rejected ({rejected}/{len(batch)}); moving on")
-                    pending = retry + pending
                     break
                 health.success(cand["key"], latency, accepted, rejected)
-                pending = retry + pending
                 if size == 1:  # probation passed
                     size = int(cand["provider"].get("batch", 5))
+            pending = carry + pending
         _probe_demoted(candidates, stories, health, transport, report, max_calls, deadline, call_timeout, log)
     except Exception as err:  # the paper must never depend on this module behaving
         log(f"   AI: unexpected error, keeping rule-based text: {type(err).__name__}: {err}")
