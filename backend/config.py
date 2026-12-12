@@ -70,7 +70,7 @@ HACKERNEWS_STORY_LIMIT = 100
 RSS_FEEDS = {
     # AI Hubs
     "openai": "https://openai.com/news/rss.xml",
-    "anthropic": "https://www.anthropic.com/feed.xml",
+    # anthropic: no RSS feed (feed.xml 404s); covered by LABS_TO_SCRAPE below
     "deepmind": "https://deepmind.google/blog/feed/",
     "google_research": "https://research.google/blog/rss/",
     "huggingface": "https://huggingface.co/blog/feed.xml",
@@ -82,8 +82,8 @@ RSS_FEEDS = {
     # Tech News AI Sections
     "techcrunch_ai": "https://techcrunch.com/category/artificial-intelligence/feed/",
     "venturebeat_ai": "https://venturebeat.com/category/ai/feed/",
-    "verge_ai": "https://www.theverge.com/ai-artificial-intelligence/rss/index.xml",
-    "wired_ai": "https://www.wired.com/feed/category/ai/latest/rss",
+    "verge_ai": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+    "wired_ai": "https://www.wired.com/feed/tag/ai/latest/rss",
     "zdnet_ai": "https://www.zdnet.com/topic/artificial-intelligence/rss.xml",
     
     # Research

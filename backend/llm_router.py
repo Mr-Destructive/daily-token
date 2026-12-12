@@ -31,6 +31,10 @@ class LLMModel:
     timeout: int = 30
 
 
+# Free OpenRouter model used when OPENROUTER_MODEL is unset, and as a fallback if it is stale
+OPENROUTER_DEFAULT_MODEL = "google/gemma-4-31b-it:free"
+
+
 class ModelProvider(Enum):
     """Supported providers"""
     HUGGINGFACE = "huggingface"
@@ -41,14 +45,15 @@ class BasicFallbackModel:
     """Zero-cost emergency fallback that requires no API keys"""
     def generate(self, prompt: str) -> str:
         # Check if this is a categorization prompt
-        if "Categorize this news story" in prompt or "Respond with ONLY: \"CATEGORY | CONFIDENCE\"" in prompt:
-            # Try to guess category from content
-            prompt_lower = prompt.lower()
-            if any(word in prompt_lower for word in ["overview", "summary", "general"]): return "2 | 0.8"
-            if any(word in prompt_lower for word in ["release", "model", "new version"]): return "3 | 0.8"
-            if any(word in prompt_lower for word in ["insight", "advice", "tweet", "opinion"]): return "4 | 0.8"
-            if any(word in prompt_lower for word in ["lab", "accident", "dark", "failure"]): return "5 | 0.8"
-            return "1 | 0.8" # Default to all articles
+        if "Categorize this" in prompt and "category_id" in prompt:
+            # Guess from the story text only (the prompt template itself mentions every category)
+            story = prompt.split("STORY:", 1)[-1].split("REQUIRED JSON FORMAT", 1)[0].lower()
+            category_id = 1  # Default to the front page so the edition is never empty
+            if any(word in story for word in ["release", "launch", "unveil", "weights", "open-source model"]):
+                category_id = 7
+            elif any(word in story for word in ["safety", "accident", "lawsuit", "breach", "regulat"]):
+                category_id = 9
+            return json.dumps({"category_id": category_id, "confidence": 0.5})
 
         # Extract title/summary from prompt to build a crude response
         lines = prompt.split('\n')
@@ -96,7 +101,7 @@ class LLMRouter:
         LLMModel(
             name="DeepSeek-V3.2",
             provider="huggingface",
-            model_id="deepseek-ai/DeepSeek-V3.2-Exp",
+            model_id="deepseek-ai/DeepSeek-V3.2",
             input_cost=0.27,
             output_cost=0.41,
             context_window=163840,
@@ -105,9 +110,9 @@ class LLMRouter:
         ),
         # Tier 4: OpenRouter High-Reasoning Free Fallback
         LLMModel(
-            name="OpenRouter-DeepSeek-R1",
+            name="OpenRouter-Free",
             provider="openrouter",
-            model_id="deepseek/deepseek-r1:free",
+            model_id=os.getenv("OPENROUTER_MODEL", "").strip() or OPENROUTER_DEFAULT_MODEL,
             input_cost=0.0,
             output_cost=0.0,
             context_window=128000,
@@ -237,7 +242,7 @@ class LLMRouter:
         Call via appropriate provider endpoint
         """
         try:
-            url = "https://api-inference.huggingface.co/v1/chat/completions"
+            url = "https://router.huggingface.co/v1/chat/completions"
             headers = {
                 "Authorization": f"Bearer {self.hf_token}",
                 "Content-Type": "application/json"
@@ -252,16 +257,21 @@ class LLMRouter:
                     "Content-Type": "application/json"
                 }
 
+            payload = {
+                "model": model.model_id,
+                "messages": [{"role": "user", "content": prompt}],
+                "temperature": 0.7,
+                "max_tokens": 800,
+            }
+            if model.provider == "openrouter" and model.model_id != OPENROUTER_DEFAULT_MODEL:
+                # OpenRouter tries these in order if the primary model is unavailable
+                payload["models"] = [model.model_id, OPENROUTER_DEFAULT_MODEL]
+
             with httpx.Client() as client:
                 response = client.post(
                     url,
                     headers=headers,
-                    json={
-                        "model": model.model_id,
-                        "messages": [{"role": "user", "content": prompt}],
-                        "temperature": 0.7,
-                        "max_tokens": 800,
-                    },
+                    json=payload,
                     timeout=model.timeout
                 )
                 
