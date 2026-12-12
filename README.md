@@ -1,62 +1,62 @@
 # The Daily Token
 
-The Daily Token is an automated news curation engine that transforms the latest developments in artificial intelligence into a beautifully formatted digital newspaper. It bridges the gap between raw data from HackerNews and laboratory RSS feeds, and a readable, curated experience designed for those who want to stay informed about the rapidly evolving AI landscape without being overwhelmed by the noise.
+A daily AI newspaper, built by GitHub Actions and served by GitHub Pages at
+https://dev.meetgor.com/daily-token/.
 
-The system intelligently categorizes, summarizes, and organizes stories into a 5-page layout, choosing relevant imagery directly from source articles. Whether you prefer an interactive 3D page-flip experience, a clean Markdown summary, or a plain text digest, The Daily Token provides a sophisticated way to consume the day's most significant technical breakthroughs and research.
+## How an edition is made
 
-## Technical Setup
+`python backend/main.py` runs five steps:
 
-The Daily Token uses a robust backend pipeline powered by a hierarchy of Large Language Models and an intelligent image extraction engine.
+1. **Collect** (`backend/sources.py`): Hacker News (Algolia search, Firebase fallback) and
+   18 official RSS/Atom feeds, each with a timeout. A dead feed is logged and skipped;
+   the run log prints a feed-health table.
+2. **Select** (`backend/edition.py`): keep the last 48 hours and AI topics, drop anything
+   printed in the last 7 editions, merge the same story across sources, rank it, and give
+   it a section by keyword rules.
+3. **Fill thin descriptions**: for top stories with no feed text, read the article's meta
+   description or opening paragraphs.
+4. **Write**: every story first gets rule-based text (headline from the source title,
+   1-3 whole sentences from the source's own description). Then `backend/llm.py` asks
+   AI models to rewrite it. Every AI result is checked (facts must come from the source,
+   no slop words, no em dashes, whole sentences) and kept only if it passes.
+5. **Publish**: a sanity gate refuses empty or thin editions, then `backend/render.py`
+   writes `docs/archive/YYYY/MM/DD/edition.json` and re-renders every page.
 
-### Prerequisites
+## AI providers
 
-- Python 3.11 or higher
-- API Keys for your preferred providers:
-  - HF_TOKEN (Hugging Face Inference API - Primary)
-  - OPENROUTER_API_KEY (OpenRouter - Secondary Fallback)
-  - GEMINI_API_KEY (Google Gemini - Optional Fallback)
+AI is used first, with the rule-based text as the fallback. Providers are rows in
+`backend/llm_providers.json`; a row is used only if its key is set as an environment
+variable (or repository secret):
 
-### Installation
+| Provider | Secret |
+|---|---|
+| GitHub Models | none: uses the workflow's `GITHUB_TOKEN` (`models: read`) |
+| Groq | `GROQ_API_KEY` |
+| Cerebras | `CEREBRAS_API_KEY` |
+| Google Gemini | `GEMINI_API_KEY` |
+| Mistral | `MISTRAL_API_KEY` |
+| OpenRouter (free models only) | `OPENROUTER_API_KEY` (optional `OPENROUTER_MODEL`) |
+| Hugging Face router | `HF_TOKEN` (optional `HF_MODEL`) |
+| Any OpenAI-compatible API | `LLM_BASE_URL` + `LLM_API_KEY` (optional `LLM_MODEL`) |
 
-1. Clone the repository and navigate to the project directory.
-2. Run the setup script to create a virtual environment and install dependencies:
-   ```bash
-   bash setup.sh
-   ```
-3. Create a `.env` file in the root directory based on `.env.example`:
-   ```bash
-   HF_TOKEN=your_huggingface_token
-   OPENROUTER_API_KEY=your_openrouter_key
-   ```
+Models are discovered from each provider's `/models` list on every run. Success,
+failures, rejected output and cooldowns are tracked in `output/llm_health.json`; failing
+models sink and are re-tried later. To add a provider, add a row to the JSON file.
 
-### Running the Pipeline
+## Commands
 
-To generate the current day's edition:
 ```bash
-source venv/bin/activate
-python backend/main.py
+pip install -r requirements.txt
+python backend/main.py                        # today's edition
+python backend/main.py --raw FILE --offline   # replay saved items, no network
+python backend/main.py --render-only          # re-render all pages
+python backend/backfill_archive.py 2026-10-28 2026-12-11   # rebuild empty days
+python backend/check_links.py docs            # every internal link must return 200
+python -m unittest discover -s backend/tests  # tests, no network
 ```
 
-The script will:
-1. Archive the previous day's edition into `output/archive/`.
-2. Aggregate stories from HackerNews (Top, Best, and New pools) and configured RSS feeds.
-3. Route categorization and summarization through the LLM hierarchy (HF -> OpenRouter -> Meta-AI).
-4. Extract and download high-quality preview images from source article SEO metadata.
-5. Export the newspaper in HTML, JSON, Markdown, Text, and RSS formats to `output/current/`.
+## Monitoring
 
-### Configuration
-
-All high-level behavior, including page names, AI keywords for filtering, and RSS sources, can be customized in `config.py` at the root of the project.
-
-### Automated Deployment
-
-The project includes a GitHub Actions workflow in `.github/workflows/generate-newspaper.yml` that runs the pipeline daily. To enable this, add your API keys as Repository Secrets in your GitHub settings.
-
-## System Architecture
-
-The project is structured into modular components:
-- Scraper: Handles multi-pool HackerNews fetching and RSS aggregation.
-- LLM Router: Dynamically selects and falls back between multiple model providers.
-- News Processor: Manages the logic for story relevance, categorization, and summarization.
-- Image Fetcher: Uses BeautifulSoup to extract authentic article thumbnails.
-- Exporter: Generates multiple output formats and maintains the dated archive.
+Each run commits `output/health.json`: whether the edition was published, the gate
+reason, the feed-health table and which models wrote what. A failed run fails the
+workflow (GitHub emails the repository owner) and publishes nothing.
