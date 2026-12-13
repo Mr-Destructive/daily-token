@@ -1,0 +1,373 @@
+{
+ "format": 2,
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T05:45:50+00:00",
+ "brief": "21 stories from 5 sources.",
+ "stories": [
+  {
+   "headline": "OpenAI reportedly sees major revenue slowdown",
+   "kicker": "",
+   "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+   "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+   "source_title": "OpenAI reportedly sees major revenue slowdown",
+   "sources": [
+    "TechCrunch",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50869544",
+   "hn_points": 153,
+   "hn_comments": 140,
+   "published": "2026-12-12T17:27:55+00:00",
+   "score": 8.751,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "kicker": "",
+   "summary": "openai/math family 384: ERH for Dedekind zeta functions, RH, GRH for primitive Dirichlet characters, Hecke and Artin L-functions Source: openai/math at commit 0a7d702ba75d, Lean v4.34.1, Mathlib d13f23b7.",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "source_title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50870672",
+   "hn_points": 283,
+   "hn_comments": 146,
+   "published": "2026-12-12T22:48:46+00:00",
+   "score": 6.24,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "The abc conjecture",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "source_title": "The abc conjecture [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50867875",
+   "hn_points": 523,
+   "hn_comments": 495,
+   "published": "2026-12-12T18:11:14+00:00",
+   "score": 6.375,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Claude Ultra Plan now only 10x Pro",
+   "kicker": "",
+   "summary": "Choose the Claude plan that fits how you solve problems. Free, Pro, Max, Ultra, Team, and Enterprise tiers, plus API pricing for developers.",
+   "url": "https://claude.com/pricing",
+   "source_title": "Claude Ultra Plan now only 10x Pro",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50869666",
+   "hn_points": 60,
+   "hn_comments": 62,
+   "published": "2026-12-12T21:12:15+00:00",
+   "score": 5.161,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+   "kicker": "",
+   "summary": "Russia's doomsday radio, cracked with open sources: a 1986 Soviet manual, code tables in Russian municipal records and 3,759 logged messages.",
+   "url": "https://100toolkit.com/blog/uvb-76/",
+   "source_title": "AI has cracked Russia's doomsday radio, the most famous numbers station",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50869673",
+   "hn_points": 49,
+   "hn_comments": 18,
+   "published": "2026-12-12T21:12:56+00:00",
+   "score": 4.884,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+   "kicker": "",
+   "summary": "We are going through a period of mass delusion and some mass hysteria about AI progress; a naive view has taken hold of a sizeable portion of AI researchers because it sounds convincing, or because there are strong economic incentives to promote this view.",
+   "url": "https://twitter.com/kjaved_/status/2131425163702874339",
+   "source_title": "The mass delusion of RSI: Betting AI progress on hill climbing to local optima",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50870210",
+   "hn_points": 30,
+   "hn_comments": 10,
+   "published": "2026-12-12T22:03:58+00:00",
+   "score": 4.54,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "OpenAI claims a proof of Schanuel's conjecture",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+   "source_title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50869920",
+   "hn_points": 115,
+   "hn_comments": 73,
+   "published": "2026-12-12T21:35:37+00:00",
+   "score": 5.281,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "kicker": "",
+   "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks.",
+   "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "source_title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50868301",
+   "hn_points": 22,
+   "hn_comments": 3,
+   "published": "2026-12-12T18:52:38+00:00",
+   "score": 4.16,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+   "source_title": "Anthropic employees using newfound wealth to build sprawling doomsday compounds",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50868206",
+   "hn_points": 66,
+   "hn_comments": 49,
+   "published": "2026-12-12T18:43:23+00:00",
+   "score": 5.136,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I left AI agents running for 15 days to build a video codec",
+   "kicker": "Show HN",
+   "summary": "Experimental demo, provided as is; it grants no patent licence. Runs locally in WebAssembly; built on open-source codec work, with thanks, by AI coding agents.",
+   "url": "https://cribbinsb.github.io/nanocodec/",
+   "source_title": "Show HN: I left AI agents running for 15 days to build a video codec",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50866957",
+   "hn_points": 16,
+   "hn_comments": 2,
+   "published": "2026-12-12T16:36:49+00:00",
+   "score": 3.892,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Google may have paused its work with data labeling startup Mercor",
+   "kicker": "",
+   "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+   "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+   "source_title": "Google may have paused its work with data labeling startup Mercor",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-12T20:50:56+00:00",
+   "score": 3.614,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Researchers derailed AI cyberattacks with video games",
+   "kicker": "",
+   "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "source_title": "Researchers derailed AI cyberattacks with video games",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-12T19:13:02+00:00",
+   "score": 3.58,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "kicker": "",
+   "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+   "source_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-12T18:00:00+00:00",
+   "score": 3.555,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Character.ai to sell 21M chat histories in bankruptcy",
+   "kicker": "",
+   "summary": "Character.AI built its product on persistent, role-playing conversations. Users talk with characters for weeks or months, and the company stores every exchange on its servers.",
+   "url": "https://www.techspot.com/news/114731-42-state-attorneys-general-move-block-characterai-sale.html",
+   "source_title": "Character.ai to sell 21M chat histories in bankruptcy",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50849793",
+   "hn_points": 24,
+   "hn_comments": 4,
+   "published": "2026-12-11T07:32:13+00:00",
+   "score": 3.504,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "kicker": "",
+   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+   "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+   "source_title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-11T16:05:06+00:00",
+   "score": 3.015,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "kicker": "",
+   "summary": "Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison.",
+   "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+   "source_title": "Elizabeth Warren is sharpening her knives for the AI industry",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-11T13:00:00+00:00",
+   "score": 2.951,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+   "kicker": "",
+   "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+   "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+   "source_title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-12T13:00:00+00:00",
+   "score": 2.951,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Nvidia to stop selling GPUs to some \"regional cloud providers\"",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/",
+   "source_title": "Nvidia to stop selling GPUs to some \"regional cloud providers\"",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50855516",
+   "hn_points": 26,
+   "hn_comments": 1,
+   "published": "2026-12-11T16:45:43+00:00",
+   "score": 3.623,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "10 years: From a landmark paper to one million AI eye screenings",
+   "kicker": "",
+   "summary": "Ten years since our 2016 landmark JAMA paper on using machine learning to detect diabetic retinopathy. Reflecting on how the research evolved to a licensed AI model adapted by third party partners in clinics, with more than one million screenings across India, Thailand, and Australia.",
+   "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+   "source_title": "10 years: From a landmark paper to one million AI eye screenings",
+   "sources": [
+    "Google Research"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-11T17:00:02+00:00",
+   "score": 2.534,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "kicker": "",
+   "summary": "",
+   "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+   "source_title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50869724",
+   "hn_points": 15,
+   "hn_comments": 0,
+   "published": "2026-12-12T21:18:38+00:00",
+   "score": 3.51,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Warning Signs Flashing Red About America's Unprecedented Bet on AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
+   "source_title": "The Warning Signs Flashing Red About America's Unprecedented Bet on AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50855668",
+   "hn_points": 18,
+   "hn_comments": 3,
+   "published": "2026-12-11T16:54:18+00:00",
+   "score": 3.203,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 198,
+  "clusters": 23,
+  "enriched": 11,
+  "ai_by_model": {},
+  "rule_based": 21
+ }
+}
