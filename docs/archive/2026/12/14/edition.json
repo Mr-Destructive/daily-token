@@ -1,0 +1,338 @@
+{
+ "format": 2,
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T05:21:11+00:00",
+ "brief": "19 stories from 5 sources.",
+ "stories": [
+  {
+   "headline": "AI is writing the equivalent of the public internet every 15 days",
+   "kicker": "",
+   "summary": "We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains the methodology.",
+   "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+   "source_title": "AI is writing the equivalent of the public internet every 15 days",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50879862",
+   "hn_points": 384,
+   "hn_comments": 251,
+   "published": "2026-12-13T19:06:06+00:00",
+   "score": 6.427,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "kicker": "",
+   "summary": "AI Hulud is a new variant of the Shai-Hulud worm, and it targets the AI agent instead of the developer. The worm plants files in repositories that Claude, Gemini and Cursor read the moment the folder is opened: a session-start hook, an always-on Cursor rule and a folder-open task.",
+   "url": "https://www.air.security/blog-posts/ai-hulud",
+   "source_title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50879674",
+   "hn_points": 95,
+   "hn_comments": 61,
+   "published": "2026-12-13T18:47:49+00:00",
+   "score": 5.393,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Young viewers are losing interest in AI-made content",
+   "kicker": "",
+   "summary": "",
+   "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+   "source_title": "Young viewers are losing interest in AI-made content",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50883914",
+   "hn_points": 256,
+   "hn_comments": 276,
+   "published": "2026-12-14T01:37:28+00:00",
+   "score": 6.329,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+   "source_title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50876782",
+   "hn_points": 277,
+   "hn_comments": 41,
+   "published": "2026-12-13T14:26:20+00:00",
+   "score": 5.898,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Ace Music V1 Flash: Local open weight text to song",
+   "kicker": "",
+   "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "source_title": "Ace Music V1 Flash: Local open weight text to song",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50874344",
+   "hn_points": 42,
+   "hn_comments": 65,
+   "published": "2026-12-13T09:30:38+00:00",
+   "score": 4.72,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Psilocybin Boosts Mitochondrial Energy to Fuel Neural Rewiring",
+   "kicker": "",
+   "summary": "Psilocybin temporarily boosts mitochondrial energy in the prefrontal cortex and raises GDF15 to fuel brain rewiring.",
+   "url": "https://neurosciencenews.com/psilocybin-mitochondria-neurons-32486/",
+   "source_title": "Psilocybin Boosts Mitochondrial Energy to Fuel Neural Rewiring",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50878595",
+   "hn_points": 17,
+   "hn_comments": 1,
+   "published": "2026-12-13T16:54:24+00:00",
+   "score": 3.889,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "kicker": "",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+   "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "source_title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-13T21:51:05+00:00",
+   "score": 3.644,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Kaiser nurses set to strike over AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+   "source_title": "Kaiser nurses set to strike over AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50882583",
+   "hn_points": 45,
+   "hn_comments": 21,
+   "published": "2026-12-13T22:58:35+00:00",
+   "score": 4.598,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude users’ biggest request is AI safety",
+   "kicker": "",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+   "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "source_title": "Claude users’ biggest request is AI safety",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-13T19:33:17+00:00",
+   "score": 3.596,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "There’s more to the AI viking slop that’s circulating the internet",
+   "kicker": "",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+   "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "source_title": "There’s more to the AI viking slop that’s circulating the internet",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-13T16:00:00+00:00",
+   "score": 3.522,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI boom drives record rise in computer prices",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06",
+   "source_title": "AI boom drives record rise in computer prices",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50883720",
+   "hn_points": 19,
+   "hn_comments": 9,
+   "published": "2026-12-14T01:14:40+00:00",
+   "score": 4.036,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What AI has taken from my students",
+   "kicker": "",
+   "summary": "",
+   "url": "https://stanforddaily.com/2026/12/10/what-ai-has-taken-from-my-students/",
+   "source_title": "What AI has taken from my students",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50873924",
+   "hn_points": 25,
+   "hn_comments": 3,
+   "published": "2026-12-13T08:22:40+00:00",
+   "score": 4.025,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
+   "kicker": "",
+   "summary": "",
+   "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
+   "source_title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50876647",
+   "hn_points": 15,
+   "hn_comments": 14,
+   "published": "2026-12-13T14:15:04+00:00",
+   "score": 4.024,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "kicker": "",
+   "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web pages from the terminal. shot-scraper video uses a YAML format to describe a sequence of actions to be taken against a website while recording a video.",
+   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+   "source_title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+   "sources": [
+    "Simon Willison"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-13T23:45:15+00:00",
+   "score": 2.984,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "I Tried Google’s Nano Banana 3, and AI’s Editing Era Is Officially Here",
+   "kicker": "",
+   "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision, making it easier than ever to pass off synthetic tweaks as the real thing.",
+   "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "source_title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-13T11:30:00+00:00",
+   "score": 2.928,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A.I. Wealth Is Transforming Philanthropy",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.newyorker.com/news/annals-of-money/ai-wealth-is-already-transforming-philanthropy",
+   "source_title": "A.I. Wealth Is Transforming Philanthropy",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50869116",
+   "hn_points": 20,
+   "hn_comments": 13,
+   "published": "2026-12-12T20:14:42+00:00",
+   "score": 3.805,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "SciFi Book Awards Browser",
+   "kicker": "",
+   "summary": "",
+   "url": "https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid",
+   "source_title": "SciFi Book Awards Browser",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50872955",
+   "hn_points": 22,
+   "hn_comments": 14,
+   "published": "2026-12-13T04:48:48+00:00",
+   "score": 3.748,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+   "kicker": "",
+   "summary": "Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem.",
+   "url": "https://arxiv.org/abs/2612.17398",
+   "source_title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T05:00:00+00:00",
+   "score": 1.893,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "LLMs as Automated Trading Strategy Generators",
+   "kicker": "",
+   "summary": "Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts.",
+   "url": "https://arxiv.org/abs/2612.17405",
+   "source_title": "LLMs as Automated Trading Strategy Generators",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T05:00:00+00:00",
+   "score": 1.893,
+   "written_by": "rules",
+   "section": "research"
+  }
+ ],
+ "stats": {
+  "items": 221,
+  "clusters": 78,
+  "enriched": 9,
+  "ai_by_model": {},
+  "rule_based": 19
+ }
+}
