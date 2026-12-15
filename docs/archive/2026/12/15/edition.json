@@ -1,0 +1,630 @@
+{
+ "format": 2,
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T11:44:00+00:00",
+ "brief": "36 stories from 7 sources.",
+ "stories": [
+  {
+   "headline": "Gemini Agent",
+   "kicker": "",
+   "summary": "Meet the new Gemini agent: personal, proactive, and powerful. Get morning briefs, delegate tasks, and stay ahead effortlessly.",
+   "url": "https://gemini.google/overview/agent/",
+   "source_title": "Gemini Agent",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50893169",
+   "hn_points": 553,
+   "hn_comments": 267,
+   "published": "2026-12-14T17:12:31+00:00",
+   "score": 6.484,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "kicker": "",
+   "summary": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them.",
+   "url": "https://twitter.com/paulg/status/2132515722815316160",
+   "source_title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50894420",
+   "hn_points": 206,
+   "hn_comments": 276,
+   "published": "2026-12-14T18:25:33+00:00",
+   "score": 5.915,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "DeepSeek-v4.1-Flash-1214",
+   "kicker": "",
+   "summary": "",
+   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+   "source_title": "DeepSeek-v4.1-Flash-1214",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50889013",
+   "hn_points": 2199,
+   "hn_comments": 929,
+   "published": "2026-12-14T12:40:17+00:00",
+   "score": 6.71,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "kicker": "",
+   "summary": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. $0.018 per million input tokens, $0.38 per million output tokens.",
+   "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+   "source_title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50890044",
+   "hn_points": 176,
+   "hn_comments": 69,
+   "published": "2026-12-14T13:59:18+00:00",
+   "score": 5.548,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Verification of the Alpöge-Anonymous-Claude Lean Proofs",
+   "kicker": "",
+   "summary": "Independent checks of the 15 Lean projects received on 12 December 2026, against the 41 statements published on 7 December ( statements_only.tar.gz ) Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-14 16:28 UTC. All checks have finished.",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+   "source_title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50899093",
+   "hn_points": 112,
+   "hn_comments": 89,
+   "published": "2026-12-15T00:05:28+00:00",
+   "score": 5.518,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+   "kicker": "",
+   "summary": "A study of more than 300,000 Vietnam veterans links Agent Orange exposure to 30% higher odds of developing myelodysplastic syndromes.",
+   "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+   "source_title": "Agent Orange associated with higher myelodysplastic syndromes in Vietnam vets",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50892628",
+   "hn_points": 116,
+   "hn_comments": 94,
+   "published": "2026-12-14T16:45:03+00:00",
+   "score": 5.394,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "LLM Memory Calculator",
+   "kicker": "",
+   "summary": "Estimate LLM weight and KV-cache memory and find the highest-scoring models within your GPU budget using Artificial Analysis scores.",
+   "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+   "source_title": "LLM Memory Calculator",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50891904",
+   "hn_points": 125,
+   "hn_comments": 20,
+   "published": "2026-12-14T16:01:18+00:00",
+   "score": 5.227,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Brazil's Nubank will provide an MCP server for AI agents",
+   "kicker": "",
+   "summary": "Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança e autonomia de sempre.",
+   "url": "https://nu-mcp.nubank.com.br/?lang=en",
+   "source_title": "Brazil's Nubank will provide an MCP server for AI agents",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50899739",
+   "hn_points": 63,
+   "hn_comments": 28,
+   "published": "2026-12-15T01:24:02+00:00",
+   "score": 5.052,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "kicker": "",
+   "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\"",
+   "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+   "source_title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+   "sources": [
+    "TechCrunch",
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T19:00:00+00:00",
+   "score": 4.952,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "3M open-weight models, and what's inside one",
+   "kicker": "",
+   "summary": "Who makes and uses open-weight models, what's inside one, from its weights and tokenizer to its experts, and what people do with the files when they shrink, change, and share them.",
+   "url": "https://ngrok.com/blog/open-weight-models",
+   "source_title": "3M open-weight models, and what's inside one",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50893372",
+   "hn_points": 76,
+   "hn_comments": 18,
+   "published": "2026-12-14T17:23:32+00:00",
+   "score": 4.943,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "kicker": "",
+   "summary": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices.",
+   "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+   "source_title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+   "sources": [
+    "TechCrunch",
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T18:16:12+00:00",
+   "score": 4.936,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+   "kicker": "",
+   "summary": "radio ga ga reconfigures agentic AI as a shared domestic appliance rather than a personal screen-based device.",
+   "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+   "source_title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50888828",
+   "hn_points": 72,
+   "hn_comments": 48,
+   "published": "2026-12-14T12:20:10+00:00",
+   "score": 4.929,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google’s new Gemini agent takes on Muse and Instinct",
+   "kicker": "",
+   "summary": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "source_title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "sources": [
+    "TechCrunch",
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T17:00:00+00:00",
+   "score": 4.91,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+   "kicker": "",
+   "summary": "Independent checks of the 15 Lean projects received on 12 December 2026, against the 41 statements published on 7 December ( statements_only.tar.gz ) Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-14 16:28 UTC. All checks have finished.",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+   "source_title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50897003",
+   "hn_points": 34,
+   "hn_comments": 23,
+   "published": "2026-12-14T20:58:22+00:00",
+   "score": 4.568,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+   "kicker": "",
+   "summary": "Understand how macOS 27.3 changes Accessibility API (AX) permissions, which applications may break, where the new permission model falls short, and how to update apps.",
+   "url": "https://www.recall.ai/blog/ax-app-access",
+   "source_title": "macOS 27.3's New Accessibility Permission Will Break Many Desktop Apps",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50899045",
+   "hn_points": 37,
+   "hn_comments": 6,
+   "published": "2026-12-15T00:00:08+00:00",
+   "score": 4.521,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI Is Not Intelligent",
+   "kicker": "",
+   "summary": "Are AI software applications genuinely intelligent? The question has been a matter of heated controversy for decades.",
+   "url": "https://firstthings.com/ai-is-not-intelligent/",
+   "source_title": "AI Is Not Intelligent",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50888819",
+   "hn_points": 33,
+   "hn_comments": 72,
+   "published": "2026-12-14T12:19:32+00:00",
+   "score": 4.516,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
+   "kicker": "",
+   "summary": "Managers' posted pay tops same-experience peers by 5% in non-software engineering and 29% in healthcare and nursing, and only 49% of manager titles lead a team.",
+   "url": "https://jobs.mobiusengine.ai/research/manager-jobs",
+   "source_title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50894685",
+   "hn_points": 29,
+   "hn_comments": 24,
+   "published": "2026-12-14T18:43:02+00:00",
+   "score": 4.433,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Beal's Conjecture Solved",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "source_title": "Beal's Conjecture Solved [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50902382",
+   "hn_points": 78,
+   "hn_comments": 61,
+   "published": "2026-12-15T08:37:12+00:00",
+   "score": 5.13,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "kicker": "",
+   "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+   "url": "https://openai.com/index/norad-tracks-santa-2026",
+   "source_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T20:00:00+00:00",
+   "score": 3.972,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Meet Skydive",
+   "kicker": "",
+   "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "url": "https://openai.com/index/meet-skydive",
+   "source_title": "Meet Skydive",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T18:00:00+00:00",
+   "score": 3.931,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Is insurance the answer?",
+   "kicker": "",
+   "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+   "url": "https://openai.com/index/is-insurance-the-answer",
+   "source_title": "Is insurance the answer?",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T18:00:00+00:00",
+   "score": 3.931,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "DeepSeek-v4.1-Flash-1214 weights are out",
+   "kicker": "",
+   "summary": "",
+   "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+   "source_title": "DeepSeek-v4.1-Flash-1214 weights are out",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50888693",
+   "hn_points": 79,
+   "hn_comments": 18,
+   "published": "2026-12-14T12:06:02+00:00",
+   "score": 4.856,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Preserving human understanding in the age of superintelligence",
+   "kicker": "",
+   "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+   "url": "https://openai.com/index/preserving-human-understanding",
+   "source_title": "Preserving human understanding in the age of superintelligence",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T12:00:00+00:00",
+   "score": 3.806,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "kicker": "",
+   "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend.",
+   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "source_title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T11:30:59+00:00",
+   "score": 3.796,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "How AI is impacting Math 55 at Harvard",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+   "source_title": "How AI is impacting Math 55 at Harvard",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50886353",
+   "hn_points": 96,
+   "hn_comments": 102,
+   "published": "2026-12-14T06:52:28+00:00",
+   "score": 4.784,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI taught robots to think. Now they need to learn to move",
+   "kicker": "",
+   "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body.",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "source_title": "AI taught robots to think. Now they need to learn to move.",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T08:24:23+00:00",
+   "score": 3.731,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "kicker": "",
+   "summary": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+   "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+   "source_title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T00:46:47+00:00",
+   "score": 3.572,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Ugh, Fine, Let's Talk About AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/",
+   "source_title": "Ugh, Fine, Let's Talk About AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50888512",
+   "hn_points": 48,
+   "hn_comments": 20,
+   "published": "2026-12-14T11:40:43+00:00",
+   "score": 4.562,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Apple’s iOS 27.3 update expands Siri AI",
+   "kicker": "",
+   "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones.",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source_title": "Apple’s iOS 27.3 update expands Siri AI",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T18:32:19+00:00",
+   "score": 3.442,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "The AI clone economy",
+   "kicker": "",
+   "summary": "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey.",
+   "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+   "source_title": "The AI clone economy",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T18:07:49+00:00",
+   "score": 3.434,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "kicker": "",
+   "summary": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\"",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "source_title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T17:37:01+00:00",
+   "score": 3.423,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Gemini AI is getting a Muse-like agentic makeover",
+   "kicker": "",
+   "summary": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here.",
+   "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+   "source_title": "Gemini AI is getting a Muse-like agentic makeover",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T17:00:00+00:00",
+   "score": 3.41,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The free Gemini Agent begins rolling out in Gemini app today",
+   "kicker": "",
+   "summary": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+   "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+   "source_title": "The free Gemini Agent begins rolling out in Gemini app today",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T17:00:04+00:00",
+   "score": 3.41,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "kicker": "",
+   "summary": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+   "source_title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T12:00:59+00:00",
+   "score": 3.306,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "kicker": "",
+   "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing.",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "source_title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-14T10:00:00+00:00",
+   "score": 3.264,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google’s Latest AI Model Let Me Strip My Selfie, and Yank the Briefs Down",
+   "kicker": "",
+   "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area, all while never typing a single prompt.",
+   "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+   "source_title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T10:00:00+00:00",
+   "score": 3.264,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 274,
+  "clusters": 126,
+  "enriched": 23,
+  "ai_by_model": {},
+  "rule_based": 36
+ }
+}
