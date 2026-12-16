@@ -1,0 +1,631 @@
+{
+ "format": 2,
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T07:11:54+00:00",
+ "brief": "36 stories from 7 sources.",
+ "stories": [
+  {
+   "headline": "Lyria 4: Evolving music generation into co-production",
+   "kicker": "",
+   "summary": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "source_title": "Lyria 4: Evolving music generation into co-production",
+   "sources": [
+    "Google DeepMind",
+    "Ars Technica",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50908817",
+   "hn_points": 96,
+   "hn_comments": 94,
+   "published": "2026-12-15T18:00:31+00:00",
+   "score": 10.4,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Gemini Decision 2: A frontier decision model",
+   "kicker": "",
+   "summary": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "source_title": "Gemini Decision 2: A frontier decision model",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50911482",
+   "hn_points": 356,
+   "hn_comments": 102,
+   "published": "2026-12-15T09:55:26+00:00",
+   "score": 9.534,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenPilot 1.0",
+   "kicker": "",
+   "summary": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "source_title": "OpenPilot 1.0",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50909348",
+   "hn_points": 769,
+   "hn_comments": 292,
+   "published": "2026-12-15T19:14:36+00:00",
+   "score": 6.791,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Go Contributions in the LLM Era",
+   "kicker": "",
+   "summary": "Expectations of and policy for LLM-generated contributions to Go.",
+   "url": "https://go.dev/blog/llm-era",
+   "source_title": "Go Contributions in the LLM Era",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50905666",
+   "hn_points": 398,
+   "hn_comments": 138,
+   "published": "2026-12-15T06:18:45+00:00",
+   "score": 6.066,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "We call upon Congress to protect open source and open-weight A.I",
+   "kicker": "",
+   "summary": "",
+   "url": "https://openintelligence.foundation/protect-open-models/",
+   "source_title": "We call upon Congress to protect open source and open-weight A.I.",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50913048",
+   "hn_points": 667,
+   "hn_comments": 243,
+   "published": "2026-12-16T00:36:57+00:00",
+   "score": 6.834,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "AI attack tools are making margin calls on tech debt",
+   "kicker": "",
+   "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks.",
+   "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "source_title": "AI attack tools are making margin calls on tech debt",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50914441",
+   "hn_points": 138,
+   "hn_comments": 89,
+   "published": "2026-12-16T03:26:39+00:00",
+   "score": 5.808,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "kicker": "",
+   "summary": "We’re rolling out email for dots on ChatGPT Plus. Once you have access, you can claim an email address for your dot and send it tasks from your inbox, forward a thread or attachment, or CC your dot on a conversation and tell it how to help. Your dot can email you back and send updates.",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "source_title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50906936",
+   "hn_points": 148,
+   "hn_comments": 102,
+   "published": "2026-12-15T16:30:49+00:00",
+   "score": 5.64,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "AMDA: Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+   "kicker": "Show HN",
+   "summary": "CUDA-compatible AMD GPU computing stack in pure Rust.",
+   "url": "https://github.com/cleett/amda",
+   "source_title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50906026",
+   "hn_points": 156,
+   "hn_comments": 37,
+   "published": "2026-12-15T15:21:50+00:00",
+   "score": 5.518,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "How Gemini 4 is helping scientists accelerate their research",
+   "kicker": "",
+   "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "source_title": "How Gemini 4 is helping scientists accelerate their research",
+   "sources": [
+    "Google DeepMind",
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T17:30:00+00:00",
+   "score": 5.515,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Way faster lossless compression with LLMs",
+   "kicker": "",
+   "summary": "Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better results for agent logs.",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+   "source_title": "Way faster lossless compression with LLMs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50913660",
+   "hn_points": 106,
+   "hn_comments": 34,
+   "published": "2026-12-16T01:42:12+00:00",
+   "score": 5.49,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI was cheap until we couldn't work without it",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "source_title": "AI was cheap until we couldn't work without it",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50911359",
+   "hn_points": 185,
+   "hn_comments": 230,
+   "published": "2026-12-15T21:57:34+00:00",
+   "score": 5.994,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "kicker": "",
+   "summary": "",
+   "url": "https://jo3-l.dev/posts/chonky-sdk/",
+   "source_title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50906767",
+   "hn_points": 201,
+   "hn_comments": 114,
+   "published": "2026-12-15T16:19:24+00:00",
+   "score": 5.836,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+   "kicker": "",
+   "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
+   "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+   "source_title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50907830",
+   "hn_points": 43,
+   "hn_comments": 8,
+   "published": "2026-12-15T17:29:55+00:00",
+   "score": 4.602,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "kicker": "",
+   "summary": "Large language models (LLMs) have demonstrated remarkable capabilities, but continue to exhibit structural limitations. They do not inherently learn continuously or maintain persistent memory, and their reasoning can be limited and difficult to audit.",
+   "url": "https://arxiv.org/abs/2612.19018",
+   "source_title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50906326",
+   "hn_points": 53,
+   "hn_comments": 3,
+   "published": "2026-12-15T15:44:26+00:00",
+   "score": 4.584,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+   "kicker": "",
+   "summary": "TIME's Dario Amodei Person of the Year cover raises disclosure concerns over funding ties between Tarbell, Anthropic backers, and TIME's owner.",
+   "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+   "source_title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50901955",
+   "hn_points": 46,
+   "hn_comments": 11,
+   "published": "2026-12-15T07:26:51+00:00",
+   "score": 4.47,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Evidence from Scaling Agents at Anthropic",
+   "kicker": "",
+   "summary": "Eight months of agents at work at Anthropic, and what larger agent teams add in AI research and beyond.",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "source_title": "Evidence from Scaling Agents at Anthropic",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50902486",
+   "hn_points": 34,
+   "hn_comments": 8,
+   "published": "2026-12-15T08:52:19+00:00",
+   "score": 4.283,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",
+   "kicker": "",
+   "summary": "A zoning commission in Arizona has given SpaceX approval to use land to build a new six-gigawatt AI data center, despite huge public opposition to the move in a near-10 hour public meeting.",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife",
+   "source_title": "SpaceX wins vote for controversial $50B, 6GW Colossus 3 AZ datacenter",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50913504",
+   "hn_points": 16,
+   "hn_comments": 12,
+   "published": "2026-12-16T01:25:01+00:00",
+   "score": 4.236,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+   "source_title": "Jensen Huang Admitted Sex With More Foreign Women, Prompting Concerns",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50912915",
+   "hn_points": 96,
+   "hn_comments": 66,
+   "published": "2026-12-16T00:22:37+00:00",
+   "score": 5.187,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/meta-is-ripping-books-apart-to-scan-them-in-a-desperate-bid-to-catch-up-with-ai-competitors/5316523",
+   "source_title": "Meta is ripping books apart to scan them in bid to catch up with competitors",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50908952",
+   "hn_points": 62,
+   "hn_comments": 60,
+   "published": "2026-12-15T18:44:36+00:00",
+   "score": 5.095,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Can AI models think creatively? Scientists fed them fake universes to find out",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/",
+   "source_title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50913292",
+   "hn_points": 49,
+   "hn_comments": 48,
+   "published": "2026-12-16T01:02:34+00:00",
+   "score": 5.057,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "The judgement bubble",
+   "kicker": "",
+   "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "source_title": "The judgement bubble",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T18:00:00+00:00",
+   "score": 4.025,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Dynamic Weird Machine Programming",
+   "kicker": "",
+   "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "source_title": "Dynamic Weird Machine Programming",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T18:00:00+00:00",
+   "score": 4.025,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Browser in the Agent API",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+   "source_title": "Browser in the Agent API",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50905922",
+   "hn_points": 91,
+   "hn_comments": 57,
+   "published": "2026-12-15T15:13:59+00:00",
+   "score": 4.946,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Meesho lets AI clear low-risk pull requests",
+   "kicker": "",
+   "summary": "Built with GPT-6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+   "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+   "source_title": "How Meesho lets AI clear low-risk pull requests",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T08:00:00+00:00",
+   "score": 3.817,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "AI use is accelerating. So is the gap between companies",
+   "kicker": "",
+   "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+   "url": "https://openai.com/index/enterprise-ai-in-2027",
+   "source_title": "AI use is accelerating. So is the gap between companies.",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T06:00:00+00:00",
+   "score": 3.775,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "kicker": "",
+   "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+   "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "source_title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T23:48:41+00:00",
+   "score": 3.646,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "kicker": "",
+   "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+   "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "source_title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T23:35:00+00:00",
+   "score": 3.641,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Gemini’s computer use is now free on Mac",
+   "kicker": "",
+   "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "source_title": "Gemini’s computer use is now free on Mac",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T21:45:14+00:00",
+   "score": 3.603,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "kicker": "",
+   "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "source_title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T21:34:10+00:00",
+   "score": 3.599,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "The New York Times reaches AI licensing deal with Google",
+   "kicker": "",
+   "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "source_title": "The New York Times reaches AI licensing deal with Google",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T21:09:49+00:00",
+   "score": 3.591,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "A new kind of cyberattack is targeting coding agents",
+   "kicker": "",
+   "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
+   "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "source_title": "A new kind of cyberattack is targeting coding agents",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T20:49:47+00:00",
+   "score": 3.584,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI is getting smarter: and better at hiding what it’s up to",
+   "kicker": "",
+   "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "source_title": "AI is getting smarter — and better at hiding what it’s up to",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T19:00:00+00:00",
+   "score": 3.546,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "kicker": "",
+   "summary": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "source_title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T18:49:20+00:00",
+   "score": 3.542,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Muse AI now has a Windows app",
+   "kicker": "",
+   "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store. Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September.",
+   "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "source_title": "Muse AI now has a Windows app",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T18:46:25+00:00",
+   "score": 3.541,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "How scientists really use AI, according to new data",
+   "kicker": "",
+   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "source_title": "How scientists really use AI, according to new data",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T15:00:00+00:00",
+   "score": 3.463,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "3 things we learned from 60 million AI interactions",
+   "kicker": "",
+   "summary": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+   "source_title": "3 things we learned from 60 million AI interactions",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-15T14:00:00+00:00",
+   "score": 3.442,
+   "written_by": "rules",
+   "section": "releases"
+  }
+ ],
+ "stats": {
+  "items": 342,
+  "clusters": 154,
+  "enriched": 23,
+  "ai_by_model": {},
+  "rule_based": 36
+ }
+}
