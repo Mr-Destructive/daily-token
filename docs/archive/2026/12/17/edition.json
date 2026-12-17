@@ -1,0 +1,634 @@
+{
+ "format": 2,
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T10:00:04+00:00",
+ "brief": "36 stories from 8 sources.",
+ "stories": [
+  {
+   "headline": "Advancing frontier cyber defense with Gemini Titanium",
+   "kicker": "",
+   "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+   "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+   "source_title": "Advancing frontier cyber defense with Gemini Titanium",
+   "sources": [
+    "Google DeepMind",
+    "Google",
+    "TechCrunch",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50921547",
+   "hn_points": 709,
+   "hn_comments": 322,
+   "published": "2026-12-16T16:00:00+00:00",
+   "score": 13.17,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "kicker": "",
+   "summary": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+   "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+   "source_title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50925298",
+   "hn_points": 314,
+   "hn_comments": 118,
+   "published": "2026-12-16T20:03:38+00:00",
+   "score": 9.63,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "kicker": "",
+   "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source_title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "sources": [
+    "TechCrunch",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50921426",
+   "hn_points": 597,
+   "hn_comments": 230,
+   "published": "2026-12-16T15:54:59+00:00",
+   "score": 9.52,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "kicker": "",
+   "summary": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.",
+   "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "source_title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50917761",
+   "hn_points": 568,
+   "hn_comments": 343,
+   "published": "2026-12-16T11:02:32+00:00",
+   "score": 6.44,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "kicker": "",
+   "summary": "An open call to the mathematical community to Condemn Alpöge and Anthropic’s anti-scientific behavior.",
+   "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+   "source_title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50930674",
+   "hn_points": 267,
+   "hn_comments": 250,
+   "published": "2026-12-17T04:20:49+00:00",
+   "score": 6.302,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I'm 80 and built a wisdom playground with AI",
+   "kicker": "Show HN",
+   "summary": "Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.",
+   "url": "https://wisdomtable.ai/",
+   "source_title": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50927560",
+   "hn_points": 298,
+   "hn_comments": 71,
+   "published": "2026-12-16T23:02:25+00:00",
+   "score": 6.095,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Opensky: Open-source alternative to OpenAI Skydive",
+   "kicker": "",
+   "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+   "url": "https://github.com/saadkamal/opensky",
+   "source_title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50920909",
+   "hn_points": 523,
+   "hn_comments": 132,
+   "published": "2026-12-15T14:07:37+00:00",
+   "score": 5.83,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "kicker": "",
+   "summary": "DeepSeek V4.1 Flash 1214 solved 113 of 129 real Go backend tasks (87.6%) in our coding benchmark, tied #4 of 36 models, for $14.86 in total. That is 15 points more than 1017 at about the same cost per solved task.",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "source_title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50922254",
+   "hn_points": 225,
+   "hn_comments": 91,
+   "published": "2026-12-16T16:53:55+00:00",
+   "score": 5.829,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Further theorems beyond the 41 dropped by Alpöge-Anon-Claude",
+   "kicker": "",
+   "summary": "Andrew Sutherland (MIT), checks run with Claude Code. Page last updated 2026-12-16 15:38 UTC. All checks have finished.",
+   "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+   "source_title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50924467",
+   "hn_points": 164,
+   "hn_comments": 117,
+   "published": "2026-12-16T19:15:05+00:00",
+   "score": 5.719,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Allstate has been attacked almost continuously by AI tools",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.allstate.com/serviceupdate",
+   "source_title": "Allstate has been attacked almost continuously by AI tools",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50921788",
+   "hn_points": 501,
+   "hn_comments": 368,
+   "published": "2026-12-16T16:22:03+00:00",
+   "score": 6.484,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI undermines decades of research on effective problem solving",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "source_title": "AI undermines decades of research on effective problem solving",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50921804",
+   "hn_points": 512,
+   "hn_comments": 213,
+   "published": "2026-12-16T16:23:17+00:00",
+   "score": 6.427,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+   "kicker": "",
+   "summary": "DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model Results are for max effort in DeepSeek Harness (DSH). DSH compacts long conversations, so no attempt hit the 1M token context limit.",
+   "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+   "source_title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50916885",
+   "hn_points": 115,
+   "hn_comments": 63,
+   "published": "2026-12-16T09:15:56+00:00",
+   "score": 5.217,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "LoomNano: Three tiny transformers you can train from scratch",
+   "kicker": "",
+   "summary": "Three small transformers trained from scratch for digit tasks and English character prediction. Includes an offline browser demo.",
+   "url": "https://github.com/kaicianflone/LoomNano",
+   "source_title": "LoomNano: Three tiny transformers you can train from scratch",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50922922",
+   "hn_points": 95,
+   "hn_comments": 12,
+   "published": "2026-12-16T17:40:07+00:00",
+   "score": 5.069,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Muse arrives on Meta AI glasses in the US",
+   "kicker": "",
+   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name.",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "source_title": "Muse arrives on Meta AI glasses in the US",
+   "sources": [
+    "TechCrunch",
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T18:30:00+00:00",
+   "score": 4.977,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+   "source_title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50921838",
+   "hn_points": 209,
+   "hn_comments": 212,
+   "published": "2026-12-16T16:24:50+00:00",
+   "score": 5.884,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "kicker": "",
+   "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely.",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "source_title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "sources": [
+    "TechCrunch",
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T14:00:00+00:00",
+   "score": 4.884,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Muse Ember 1.1",
+   "kicker": "",
+   "summary": "",
+   "url": "https://dev.meta.ai/models/muse-ember",
+   "source_title": "Muse Ember 1.1",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50925648",
+   "hn_points": 186,
+   "hn_comments": 81,
+   "published": "2026-12-16T20:31:53+00:00",
+   "score": 5.774,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenCode: Degraded Performance",
+   "kicker": "",
+   "summary": "Live status and incident history for OpenCode Console and hosted inference.",
+   "url": "https://opencode.ai/status/",
+   "source_title": "OpenCode – Degraded Performance",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50926021",
+   "hn_points": 33,
+   "hn_comments": 11,
+   "published": "2026-12-16T20:58:30+00:00",
+   "score": 4.497,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Toronto approves one-year data centre moratorium",
+   "kicker": "",
+   "summary": "",
+   "url": "https://dcnnmagazine.com/news/toronto-approves-one-year-data-centre-moratorium/",
+   "source_title": "Toronto approves one-year data centre moratorium",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50923141",
+   "hn_points": 93,
+   "hn_comments": 114,
+   "published": "2026-12-16T17:53:23+00:00",
+   "score": 5.345,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Why I believe Anthropic is not trustworthy",
+   "kicker": "",
+   "summary": "",
+   "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+   "source_title": "Why I believe Anthropic is not trustworthy",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50922761",
+   "hn_points": 134,
+   "hn_comments": 60,
+   "published": "2026-12-16T17:29:10+00:00",
+   "score": 5.174,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "PerfectTed is making AI everyone’s advantage",
+   "kicker": "",
+   "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+   "url": "https://openai.com/business/customer-stories/perfectted",
+   "source_title": "PerfectTed is making AI everyone’s advantage",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-17T00:00:00+00:00",
+   "score": 4.092,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic Economic Index report: Undercurrents",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+   "source_title": "Anthropic Economic Index report: Undercurrents",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50923471",
+   "hn_points": 47,
+   "hn_comments": 66,
+   "published": "2026-12-16T18:13:35+00:00",
+   "score": 4.873,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "These 10 charts show what changed in AI in 2026",
+   "kicker": "",
+   "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+   "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+   "source_title": "These 10 charts show what changed in AI in 2026",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-17T09:40:09+00:00",
+   "score": 3.793,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "You have to be disagreeable to use AI well",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+   "source_title": "You have to be disagreeable to use AI well",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50925606",
+   "hn_points": 48,
+   "hn_comments": 13,
+   "published": "2026-12-16T20:28:57+00:00",
+   "score": 4.729,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Higgsfield built a fast-growing business around AI video",
+   "kicker": "",
+   "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "source_title": "How Higgsfield built a fast-growing business around AI video",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-17T04:53:24+00:00",
+   "score": 3.694,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Deutsche Telekom turns conversation into connection",
+   "kicker": "",
+   "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+   "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+   "source_title": "How Deutsche Telekom turns conversation into connection",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T00:00:00+00:00",
+   "score": 3.592,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Brex is testing Daybreak to speed up security reviews",
+   "kicker": "",
+   "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+   "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+   "source_title": "How Brex is testing Daybreak to speed up security reviews",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T00:00:00+00:00",
+   "score": 3.592,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+   "kicker": "",
+   "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+   "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+   "source_title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T18:47:34+00:00",
+   "score": 3.483,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google scraps plan to force schools to allow AI summaries to use search",
+   "kicker": "",
+   "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
+   "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+   "source_title": "Google scraps plan to force schools to allow AI summaries to use search",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T18:20:59+00:00",
+   "score": 3.474,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "kicker": "",
+   "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "source_title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T17:49:10+00:00",
+   "score": 3.463,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "OpenAI thinks AI agents need to get simpler",
+   "kicker": "",
+   "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+   "source_title": "OpenAI thinks AI agents need to get simpler",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T16:33:19+00:00",
+   "score": 3.437,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Bots have taken over the internet. The data confirms it",
+   "kicker": "",
+   "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.",
+   "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+   "source_title": "Bots have taken over the internet. The data confirms it",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T14:00:00+00:00",
+   "score": 3.384,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Modernizing enterprise infrastructure for AI",
+   "kicker": "",
+   "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home.",
+   "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+   "source_title": "Modernizing enterprise infrastructure for AI",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T13:30:00+00:00",
+   "score": 3.373,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "kicker": "",
+   "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+   "source_title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T13:13:06+00:00",
+   "score": 3.367,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "kicker": "",
+   "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+   "source_title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-16T13:00:00+00:00",
+   "score": 3.363,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+   "kicker": "",
+   "summary": "",
+   "url": "https://apnews.com/article/nvidia-chips-stolen-025341a3f23c2fabbbe411d2d311cc8b",
+   "source_title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50927091",
+   "hn_points": 38,
+   "hn_comments": 13,
+   "published": "2026-12-16T22:16:33+00:00",
+   "score": 4.327,
+   "written_by": "rules",
+   "section": "policy"
+  }
+ ],
+ "stats": {
+  "items": 315,
+  "clusters": 148,
+  "enriched": 23,
+  "ai_by_model": {},
+  "rule_based": 36
+ }
+}
