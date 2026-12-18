@@ -1,25 +1,19 @@
 {
- "date": "2026-12-17",
- "ran_at": "2026-12-17T10:00:04+00:00",
+ "date": "2026-12-18",
+ "ran_at": "2026-12-18T09:46:25+00:00",
  "published": true,
- "gate": "36 stories from 7 sources",
+ "gate": "36 stories from 8 sources",
  "stories": 36,
- "enriched": 23,
+ "enriched": 18,
  "ai": {
   "by_model": {},
   "rules": 36,
-  "calls": 10,
+  "calls": 4,
   "candidates": [
-   "huggingface|deepseek-ai/DeepSeek-V3-0324",
-   "openrouter|nvidia/nemotron-3.5-lightning:free",
-   "github|openai/gpt-4.1-mini",
-   "huggingface|deepseek-ai/DeepSeek-V3.1",
-   "openrouter|nvidia/nemotron-3.5-super-vl:free",
-   "github|openai/gpt-4o-mini",
-   "huggingface|meta-llama/Llama-3.3-70B-Instruct",
-   "openrouter|openrouter/free",
-   "huggingface|Qwen/Qwen3-235B-A22B-Instruct-2507",
-   "openrouter|recursive/flint-v1.1:free"
+   "openrouter|google/gemma-4-26b-a4b-it:free",
+   "openrouter|google/gemma-4-31b-it:free",
+   "openrouter|nvidia/nemotron-3-ultra-550b-a55b:free",
+   "openrouter|nvidia/nemotron-3.5-lightning:free"
   ]
  },
  "feeds": [
@@ -29,9 +23,9 @@
    "status": "ok",
    "http": 200,
    "items": 60,
-   "in_window": 5,
+   "in_window": 2,
    "error": "",
-   "seconds": 1.9
+   "seconds": 2.2
   },
   {
    "source": "deepmind",
@@ -39,9 +33,9 @@
    "status": "ok",
    "http": 200,
    "items": 60,
-   "in_window": 4,
+   "in_window": 2,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "source": "google_ai",
@@ -49,9 +43,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 5,
+   "in_window": 4,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "source": "google_research",
@@ -59,9 +53,9 @@
    "status": "ok",
    "http": 200,
    "items": 60,
-   "in_window": 2,
+   "in_window": 1,
    "error": "",
-   "seconds": 1.2
+   "seconds": 1.7
   },
   {
    "source": "huggingface",
@@ -69,9 +63,9 @@
    "status": "ok",
    "http": 200,
    "items": 60,
-   "in_window": 5,
+   "in_window": 6,
    "error": "",
-   "seconds": 0.7
+   "seconds": 0.5
   },
   {
    "source": "microsoft_ai",
@@ -91,7 +85,7 @@
    "items": 20,
    "in_window": 0,
    "error": "",
-   "seconds": 0.7
+   "seconds": 0.3
   },
   {
    "source": "nvidia_developer",
@@ -99,9 +93,9 @@
    "status": "ok",
    "http": 200,
    "items": 60,
-   "in_window": 5,
+   "in_window": 8,
    "error": "",
-   "seconds": 2.2
+   "seconds": 1.6
   },
   {
    "source": "aws_ai",
@@ -111,7 +105,7 @@
    "items": 20,
    "in_window": 9,
    "error": "",
-   "seconds": 1.4
+   "seconds": 1.5
   },
   {
    "source": "bair",
@@ -121,7 +115,7 @@
    "items": 10,
    "in_window": 0,
    "error": "",
-   "seconds": 2.2
+   "seconds": 2.1
   },
   {
    "source": "techcrunch_ai",
@@ -131,7 +125,7 @@
    "items": 20,
    "in_window": 20,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "verge_ai",
@@ -141,7 +135,7 @@
    "items": 10,
    "in_window": 10,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.6
   },
   {
    "source": "ars_ai",
@@ -149,9 +143,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 5,
+   "in_window": 6,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.7
   },
   {
    "source": "techreview_ai",
@@ -169,9 +163,9 @@
    "status": "ok",
    "http": 200,
    "items": 10,
-   "in_window": 4,
+   "in_window": 9,
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.3
   },
   {
    "source": "register_ai",
@@ -181,7 +175,7 @@
    "items": 50,
    "in_window": 0,
    "error": "",
-   "seconds": 1.2
+   "seconds": 1.1
   },
   {
    "source": "simonwillison",
@@ -189,9 +183,9 @@
    "status": "ok",
    "http": 200,
    "items": 30,
-   "in_window": 10,
+   "in_window": 11,
    "error": "",
-   "seconds": 1.1
+   "seconds": 0.9
   },
   {
    "source": "arxiv_ai",
@@ -201,18 +195,18 @@
    "items": 60,
    "in_window": 60,
    "error": "",
-   "seconds": 1.1
+   "seconds": 1.2
   },
   {
    "source": "hackernews",
    "url": "hn.algolia.com",
    "status": "ok",
    "http": 200,
-   "items": 167,
-   "in_window": 167,
+   "items": 181,
+   "in_window": 181,
    "error": "",
-   "seconds": 1.0
+   "seconds": 0.9
   }
  ],
- "seconds": 54.9
+ "seconds": 20.3
 }
