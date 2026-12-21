@@ -1,0 +1,474 @@
+{
+ "format": 2,
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T10:45:59+00:00",
+ "brief": "27 stories from 5 sources.",
+ "stories": [
+  {
+   "headline": "Block Anthropic traffic from your websites",
+   "kicker": "",
+   "summary": "Block known Anthropic source networks.",
+   "url": "https://github.com/LEXUGE/robotic",
+   "source_title": "Block Anthropic traffic from your websites",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50976255",
+   "hn_points": 1568,
+   "hn_comments": 629,
+   "published": "2026-12-20T12:37:23+00:00",
+   "score": 6.679,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I got a live feed of everyone's Gemini chat titles",
+   "kicker": "",
+   "summary": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "source_title": "I got a live feed of everyone's Gemini chat titles",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50980867",
+   "hn_points": 783,
+   "hn_comments": 193,
+   "published": "2026-12-20T19:52:05+00:00",
+   "score": 6.676,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic to block Claude from being used to pretrain new AI models",
+   "kicker": "",
+   "summary": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "source_title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50984048",
+   "hn_points": 546,
+   "hn_comments": 122,
+   "published": "2026-12-21T01:30:52+00:00",
+   "score": 6.567,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Unexpected goal drift during use of an internal model",
+   "kicker": "",
+   "summary": "On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "source_title": "Unexpected goal drift during use of an internal model",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50982847",
+   "hn_points": 339,
+   "hn_comments": 325,
+   "published": "2026-12-20T23:00:07+00:00",
+   "score": 6.353,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "kicker": "",
+   "summary": "The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "source_title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50984235",
+   "hn_points": 270,
+   "hn_comments": 160,
+   "published": "2026-12-21T01:58:31+00:00",
+   "score": 6.185,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "3FS: High Performance Distributed Filesystem",
+   "kicker": "",
+   "summary": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "source_title": "3FS: High Performance Distributed Filesystem",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50979897",
+   "hn_points": 284,
+   "hn_comments": 61,
+   "published": "2026-12-20T18:22:56+00:00",
+   "score": 5.933,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Goodbye, Anthropic",
+   "kicker": "",
+   "summary": "",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "source_title": "Goodbye, Anthropic",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50983207",
+   "hn_points": 1407,
+   "hn_comments": 698,
+   "published": "2026-12-20T23:50:36+00:00",
+   "score": 6.926,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "kicker": "",
+   "summary": "",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "source_title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50983657",
+   "hn_points": 563,
+   "hn_comments": 208,
+   "published": "2026-12-21T00:41:17+00:00",
+   "score": 6.638,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Anthropic's developer backlash has officially broken a GitHub record",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "source_title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50983734",
+   "hn_points": 516,
+   "hn_comments": 233,
+   "published": "2026-12-21T00:50:08+00:00",
+   "score": 6.603,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Mixture-of-Loops Transformer",
+   "kicker": "",
+   "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops?",
+   "url": "https://arxiv.org/abs/2611.34923",
+   "source_title": "Mixture-of-Loops Transformer",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50982646",
+   "hn_points": 118,
+   "hn_comments": 6,
+   "published": "2026-12-20T22:37:03+00:00",
+   "score": 5.206,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "kicker": "",
+   "summary": "yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6.",
+   "url": "https://words.filippo.io/yubikey-agent-pqc/",
+   "source_title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50984249",
+   "hn_points": 80,
+   "hn_comments": 18,
+   "published": "2026-12-21T01:59:29+00:00",
+   "score": 5.173,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Anthropic designed Rattle to prevent ML research",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+   "source_title": "Anthropic designed Rattle to prevent ML research",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50984921",
+   "hn_points": 273,
+   "hn_comments": 90,
+   "published": "2026-12-21T03:09:08+00:00",
+   "score": 6.142,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Can Archives Remain Open in the Age of AI?",
+   "kicker": "",
+   "summary": "As AI bots overwhelm digital archives, archivists face a growing challenge: protecting their collections without compromising public access.",
+   "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+   "source_title": "Can Archives Remain Open in the Age of AI?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50974465",
+   "hn_points": 68,
+   "hn_comments": 29,
+   "published": "2026-12-20T07:51:46+00:00",
+   "score": 4.757,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+   "source_title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50984133",
+   "hn_points": 182,
+   "hn_comments": 114,
+   "published": "2026-12-21T01:45:19+00:00",
+   "score": 5.598,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+   "kicker": "",
+   "summary": "For most of my career, most software engineers were specialists, and the generalists who worked across infra, platforms, and products were undervalued. In 2020 I said specialists are rigid and generalists are flexible. Agentic AI and software factories settled it, and fast.",
+   "url": "https://tangenteffect.com/posts/the-chefs-won/",
+   "source_title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50981622",
+   "hn_points": 25,
+   "hn_comments": 18,
+   "published": "2026-12-20T20:59:09+00:00",
+   "score": 4.378,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What RLHF and human in the loop mean",
+   "kicker": "",
+   "summary": "How AI models learn from human examples, rankings, and corrections, and why people stay in the loop after a model can already write.",
+   "url": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
+   "source_title": "What RLHF and human in the loop mean",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50976694",
+   "hn_points": 35,
+   "hn_comments": 8,
+   "published": "2026-12-20T13:27:42+00:00",
+   "score": 4.321,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "kicker": "",
+   "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "source_title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T02:03:04+00:00",
+   "score": 3.618,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "kicker": "",
+   "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source_title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T01:00:00+00:00",
+   "score": 3.597,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "‘Dune’ director says ‘there’s no AI in the film’",
+   "kicker": "",
+   "summary": "Filmmaker Denis Villeneuve, whose “Dune Part Three” opened this weekend, recently told the Los Angeles Times that “there’s no AI in the film.”",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "source_title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-20T21:48:42+00:00",
+   "score": 3.53,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "US Senate passes new chip export controls",
+   "kicker": "",
+   "summary": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal, the U.S. Senate has unanimously passed additional export controls, according to CNBC.",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source_title": "US Senate passes new chip export controls",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-20T21:05:06+00:00",
+   "score": 3.515,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "I believe Anna's Archive did a planned exit",
+   "kicker": "",
+   "summary": "",
+   "url": "https://nonograph.com/i-believe-annas-archive-did-a-planned-exit-after-revenue-from-ai-labs-dried-up-12-21-2026",
+   "source_title": "I believe Anna's Archive did a planned exit",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50986393",
+   "hn_points": 26,
+   "hn_comments": 9,
+   "published": "2026-12-21T06:01:14+00:00",
+   "score": 4.505,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "kicker": "",
+   "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+   "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+   "source_title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-20T17:26:34+00:00",
+   "score": 3.439,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+   "kicker": "",
+   "summary": "",
+   "url": "https://app.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f",
+   "source_title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50980473",
+   "hn_points": 42,
+   "hn_comments": 10,
+   "published": "2026-12-20T11:37:16+00:00",
+   "score": 4.417,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "kicker": "",
+   "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+   "source_title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-20T11:59:15+00:00",
+   "score": 3.326,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I Let OpenAI’s Skydive Loose on My iPhone, and I Could Barely Keep Up",
+   "kicker": "",
+   "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+   "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+   "source_title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-20T10:30:00+00:00",
+   "score": 2.795,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Consilient persona induction from observed behaviour for user simulation by language models",
+   "kicker": "",
+   "summary": "Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly in new contexts if competing explanations fit the history.",
+   "url": "https://arxiv.org/abs/2612.29581",
+   "source_title": "Consilient persona induction from observed behaviour for user simulation by language models",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T05:00:00+00:00",
+   "score": 1.78,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+   "kicker": "",
+   "summary": "Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes.",
+   "url": "https://arxiv.org/abs/2612.29645",
+   "source_title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T05:00:00+00:00",
+   "score": 1.78,
+   "written_by": "rules",
+   "section": "research"
+  }
+ ],
+ "stats": {
+  "items": 209,
+  "clusters": 100,
+  "enriched": 33,
+  "ai_by_model": {},
+  "rule_based": 27
+ }
+}

@@ -1,25 +1,23 @@
 {
- "date": "2026-12-20",
- "ran_at": "2026-12-20T09:30:10+00:00",
+ "date": "2026-12-21",
+ "ran_at": "2026-12-21T10:45:59+00:00",
  "published": true,
- "gate": "33 stories from 8 sources",
- "stories": 33,
- "enriched": 30,
+ "gate": "27 stories from 5 sources",
+ "stories": 27,
+ "enriched": 33,
  "ai": {
-  "by_model": {
-   "openrouter/google/gemma-4-31b-it:free": 1
-  },
-  "rules": 32,
-  "calls": 9,
+  "by_model": {},
+  "rules": 27,
+  "calls": 8,
   "candidates": [
-   "openrouter|prime-intellect/intellect-4:free",
-   "huggingface|Qwen/Qwen3-VL-8B-Instruct",
-   "openrouter|recursive/flint-v1.1:free",
-   "huggingface|deepseek-ai/DeepSeek-V3",
-   "openrouter|google/gemma-4-26b-a4b-it:free",
-   "huggingface|deepseek-ai/DeepSeek-V3-0324",
    "openrouter|google/gemma-4-31b-it:free",
-   "huggingface|deepseek-ai/DeepSeek-V3.1"
+   "huggingface|meta-llama/Llama-3.3-70B-Instruct",
+   "openrouter|prime-intellect/intellect-4:free",
+   "huggingface|Qwen/Qwen3-235B-A22B-Instruct-2507",
+   "openrouter|nvidia/nemotron-3-ultra-550b-a55b:free",
+   "huggingface|Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "openrouter|nvidia/nemotron-3.5-lightning:free",
+   "huggingface|Qwen/Qwen3-Next-80B-A3B-Instruct"
   ]
  },
  "feeds": [
@@ -29,7 +27,7 @@
    "status": "ok",
    "http": 200,
    "items": 60,
-   "in_window": 1,
+   "in_window": 0,
    "error": "",
    "seconds": 0.6
   },
@@ -49,9 +47,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 1,
+   "in_window": 0,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "source": "google_research",
@@ -59,9 +57,9 @@
    "status": "ok",
    "http": 200,
    "items": 60,
-   "in_window": 3,
+   "in_window": 0,
    "error": "",
-   "seconds": 0.6
+   "seconds": 1.3
   },
   {
    "source": "huggingface",
@@ -71,7 +69,7 @@
    "items": 60,
    "in_window": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "source": "microsoft_ai",
@@ -91,7 +89,7 @@
    "items": 20,
    "in_window": 0,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "source": "nvidia_developer",
@@ -99,9 +97,9 @@
    "status": "ok",
    "http": 200,
    "items": 60,
-   "in_window": 1,
+   "in_window": 0,
    "error": "",
-   "seconds": 1.1
+   "seconds": 1.2
   },
   {
    "source": "aws_ai",
@@ -109,9 +107,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 3,
+   "in_window": 0,
    "error": "",
-   "seconds": 0.8
+   "seconds": 0.9
   },
   {
    "source": "bair",
@@ -121,7 +119,7 @@
    "items": 10,
    "in_window": 0,
    "error": "",
-   "seconds": 1.2
+   "seconds": 1.1
   },
   {
    "source": "techcrunch_ai",
@@ -129,9 +127,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 6,
+   "in_window": 7,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "verge_ai",
@@ -139,9 +137,9 @@
    "status": "ok",
    "http": 200,
    "items": 10,
-   "in_window": 6,
+   "in_window": 5,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "source": "ars_ai",
@@ -149,9 +147,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 4,
+   "in_window": 0,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.7
   },
   {
    "source": "techreview_ai",
@@ -161,7 +159,7 @@
    "items": 10,
    "in_window": 0,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "source": "wired_ai",
@@ -169,9 +167,9 @@
    "status": "ok",
    "http": 200,
    "items": 10,
-   "in_window": 6,
+   "in_window": 3,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.2
   },
   {
    "source": "register_ai",
@@ -181,7 +179,7 @@
    "items": 50,
    "in_window": 0,
    "error": "",
-   "seconds": 0.9
+   "seconds": 1.3
   },
   {
    "source": "simonwillison",
@@ -189,30 +187,30 @@
    "status": "ok",
    "http": 200,
    "items": 30,
-   "in_window": 7,
+   "in_window": 3,
    "error": "",
    "seconds": 0.6
   },
   {
    "source": "arxiv_ai",
    "url": "https://rss.arxiv.org/rss/cs.AI",
-   "status": "empty",
+   "status": "ok",
    "http": 200,
-   "items": 0,
-   "in_window": 0,
-   "error": "no entries parsed",
-   "seconds": 0.2
+   "items": 60,
+   "in_window": 60,
+   "error": "",
+   "seconds": 0.5
   },
   {
    "source": "hackernews",
    "url": "hn.algolia.com",
    "status": "ok",
    "http": 200,
-   "items": 145,
-   "in_window": 145,
+   "items": 131,
+   "in_window": 131,
    "error": "",
    "seconds": 0.6
   }
  ],
- "seconds": 30.4
+ "seconds": 12.1
 }
