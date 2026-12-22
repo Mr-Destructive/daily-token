@@ -1,0 +1,634 @@
+{
+ "format": 2,
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T10:24:09+00:00",
+ "brief": "36 stories from 9 sources.",
+ "stories": [
+  {
+   "headline": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "kicker": "",
+   "summary": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities.",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "source_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "sources": [
+    "Simon Willison",
+    "AWS Machine Learning",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50995718",
+   "hn_points": 1184,
+   "hn_comments": 1281,
+   "published": "2026-12-21T19:20:53+00:00",
+   "score": 10.719,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Introducing OpenAI Voyager",
+   "kicker": "",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "url": "https://openai.com/index/voyager",
+   "source_title": "Introducing OpenAI Voyager",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50990681",
+   "hn_points": 624,
+   "hn_comments": 411,
+   "published": "2026-12-21T13:58:01+00:00",
+   "score": 10.073,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "GPT-Ada helps physicists make progress on decades-old problems",
+   "kicker": "",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "url": "https://openai.com/index/gpt-ada-physics",
+   "source_title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50990663",
+   "hn_points": 356,
+   "hn_comments": 167,
+   "published": "2026-12-21T06:00:00+00:00",
+   "score": 9.45,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The next generation of game development",
+   "kicker": "",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "url": "https://openai.com/index/next-generation-game-development",
+   "source_title": "The next generation of game development",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50990964",
+   "hn_points": 55,
+   "hn_comments": 92,
+   "published": "2026-12-21T05:44:00+00:00",
+   "score": 8.241,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic debuts new models with controversial restrictions on AI research",
+   "kicker": "",
+   "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\"",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+   "source_title": "Anthropic debuts new models with controversial restrictions on AI research",
+   "sources": [
+    "The Verge",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50995188",
+   "hn_points": 24,
+   "hn_comments": 3,
+   "published": "2026-12-21T19:00:00+00:00",
+   "score": 7.117,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+   "kicker": "",
+   "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "source_title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50996913",
+   "hn_points": 25,
+   "hn_comments": 0,
+   "published": "2026-12-21T00:00:00+00:00",
+   "score": 7.064,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "kicker": "",
+   "summary": "DeepSeek's low open model prices may be hurting Anthropic's ability to compete, causing Anthropic to lobby for \"frontier\" control of the entire AI market I use AI for coding and research. I'm sometimes a bit of a penny-pincher, so I want to get the most value for my dollar.",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "source_title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51000839",
+   "hn_points": 689,
+   "hn_comments": 292,
+   "published": "2026-12-22T02:18:16+00:00",
+   "score": 6.846,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Upload your agent logs to accelerate open-source LLM research",
+   "kicker": "",
+   "summary": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
+   "url": "https://commontraces.org/",
+   "source_title": "Upload your agent logs to accelerate open-source LLM research",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50996047",
+   "hn_points": 751,
+   "hn_comments": 249,
+   "published": "2026-12-21T19:52:37+00:00",
+   "score": 6.717,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I hope Anthropic don’t bring an end to our luck",
+   "kicker": "",
+   "summary": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesn’t ruin it.",
+   "url": "https://simmsreeve.com/blog/lucky/",
+   "source_title": "I hope Anthropic don’t bring an end to our luck",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50991352",
+   "hn_points": 893,
+   "hn_comments": 463,
+   "published": "2026-12-21T14:47:45+00:00",
+   "score": 6.692,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Kimi K3.2 Flash",
+   "kicker": "",
+   "summary": "Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks.",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "source_title": "Kimi K3.2 Flash",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51000756",
+   "hn_points": 612,
+   "hn_comments": 118,
+   "published": "2026-12-22T02:10:43+00:00",
+   "score": 6.654,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Sitting Congress members have ties to Anthropic",
+   "kicker": "",
+   "summary": "How Anthropic's network shows up in Congress: the public record, told in 5 slides.",
+   "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+   "source_title": "Sitting Congress members have ties to Anthropic",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51001448",
+   "hn_points": 249,
+   "hn_comments": 70,
+   "published": "2026-12-22T03:33:41+00:00",
+   "score": 6.07,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "kicker": "",
+   "summary": "The brain can incorporate sensory information from an extra robotic into its existing ‘map’ of the body almost immediately, researchers have shown, demonstrating its extraordinary adaptability.",
+   "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+   "source_title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50989948",
+   "hn_points": 359,
+   "hn_comments": 133,
+   "published": "2026-12-21T12:54:46+00:00",
+   "score": 6.069,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "kicker": "",
+   "summary": "JFrog Security Research found more than 8,000 fake agent skills, published from surge.sh sites and new GitHub -kit repositories and pushed to the top of the skills.sh Hot list with inflated install counts.",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+   "source_title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50992330",
+   "hn_points": 314,
+   "hn_comments": 91,
+   "published": "2026-12-21T15:50:02+00:00",
+   "score": 6.0,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+   "source_title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51002442",
+   "hn_points": 616,
+   "hn_comments": 154,
+   "published": "2026-12-22T06:05:14+00:00",
+   "score": 6.774,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "kicker": "",
+   "summary": "The Frontier Model Forum (FMF) is pleased to welcome NVIDIA and SpaceXSI as its newest members.",
+   "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+   "source_title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50995231",
+   "hn_points": 177,
+   "hn_comments": 108,
+   "published": "2026-12-21T19:10:16+00:00",
+   "score": 5.745,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "\"I can't give you that tokenizer\"",
+   "kicker": "",
+   "summary": "",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "source_title": "\"I can't give you that tokenizer\"",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50999227",
+   "hn_points": 2099,
+   "hn_comments": 604,
+   "published": "2026-12-21T23:34:20+00:00",
+   "score": 6.609,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "kicker": "",
+   "summary": "The International Association for Cryptologic Research (IACR) is an international non-profit scientific organization dedicated to advancing research in cryptology and related fields.",
+   "url": "https://iacr.org/policy/ai_statement.html",
+   "source_title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50998800",
+   "hn_points": 89,
+   "hn_comments": 20,
+   "published": "2026-12-21T22:56:11+00:00",
+   "score": 5.194,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "kicker": "Show HN",
+   "summary": "Pi, Claude Code and OpenCode plugin that automates switching when you hit refusals, with an optional confirmation.",
+   "url": "https://github.com/day50-dev/unrefuse",
+   "source_title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51001491",
+   "hn_points": 79,
+   "hn_comments": 7,
+   "published": "2026-12-22T03:39:25+00:00",
+   "score": 5.095,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude sabotaged latest Strata release?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+   "source_title": "Claude sabotaged latest Strata release?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50994725",
+   "hn_points": 404,
+   "hn_comments": 90,
+   "published": "2026-12-21T18:40:23+00:00",
+   "score": 5.911,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I am not afraid for the future of mathematics",
+   "kicker": "",
+   "summary": "",
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "source_title": "I am not afraid for the future of mathematics",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50989626",
+   "hn_points": 238,
+   "hn_comments": 173,
+   "published": "2026-12-21T12:25:03+00:00",
+   "score": 5.844,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+   "kicker": "",
+   "summary": "Opening a folder in Cursor and other AI IDEs can run attacker code. VS Code fixed it a month ago, but the forks never pulled in the fix.",
+   "url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+   "source_title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50997945",
+   "hn_points": 63,
+   "hn_comments": 6,
+   "published": "2026-12-21T21:46:34+00:00",
+   "score": 4.819,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Japan favoured by AI models when tested on open-ended cultural questions",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+   "source_title": "Japan favoured by AI models when tested on open-ended cultural questions",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50993159",
+   "hn_points": 89,
+   "hn_comments": 112,
+   "published": "2026-12-21T16:49:21+00:00",
+   "score": 4.986,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI in science: 5 existential questions, answered",
+   "kicker": "",
+   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts.",
+   "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+   "source_title": "AI in science: 5 existential questions, answered",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T10:00:00+00:00",
+   "score": 3.792,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+   "source_title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50979301",
+   "hn_points": 89,
+   "hn_comments": 100,
+   "published": "2026-12-20T17:35:58+00:00",
+   "score": 4.787,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia scandal propels Congress to crack down on chip exports",
+   "kicker": "",
+   "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "source_title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T23:05:26+00:00",
+   "score": 3.564,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Epic Games prohibits AI models to train on their content",
+   "kicker": "",
+   "summary": "",
+   "url": "https://legal.epicgames.com/epicgames/tos/preview",
+   "source_title": "Epic Games prohibits AI models to train on their content",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=50988148",
+   "hn_points": 63,
+   "hn_comments": 65,
+   "published": "2026-12-21T09:38:13+00:00",
+   "score": 4.559,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis, then cashing in on it",
+   "kicker": "",
+   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+   "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+   "source_title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T21:55:48+00:00",
+   "score": 3.54,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "kicker": "",
+   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "source_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T21:35:40+00:00",
+   "score": 3.533,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Robots build solar farms as US solar power growth faces labor shortage",
+   "kicker": "",
+   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+   "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+   "source_title": "Robots build solar farms as US solar power growth faces labor shortage",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T20:29:59+00:00",
+   "score": 3.51,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "kicker": "",
+   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+   "source_title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T20:14:47+00:00",
+   "score": 3.505,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Why biologists sense an AI reckoning ahead",
+   "kicker": "",
+   "summary": "Last Thursday, Anthropic released more than 250 scientific conjectures, unproven hypotheses, on everything from shark genes to autoimmune diseases.",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "source_title": "Why biologists sense an AI reckoning ahead",
+   "sources": [
+    "MIT Technology Review"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T19:26:41+00:00",
+   "score": 3.488,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Another AI employee leaves Google over frontier pacing concerns",
+   "kicker": "",
+   "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+   "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+   "source_title": "Another AI employee leaves Google over frontier pacing concerns",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T18:13:37+00:00",
+   "score": 3.463,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "70 of our most helpful tips and prompts of 2026",
+   "kicker": "",
+   "summary": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "source_title": "70 of our most helpful tips and prompts of 2026",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T16:00:00+00:00",
+   "score": 3.417,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "kicker": "",
+   "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems.",
+   "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+   "source_title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T15:00:00+00:00",
+   "score": 3.396,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "kicker": "",
+   "summary": "",
+   "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+   "source_title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T21:44:38+00:00",
+   "score": 3.536,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "When AI can outthink us, what still makes humans special?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+   "source_title": "When AI can outthink us, what still makes humans special?",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T21:08:03+00:00",
+   "score": 3.524,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 222,
+  "clusters": 77,
+  "enriched": 25,
+  "ai_by_model": {},
+  "rule_based": 36
+ }
+}
