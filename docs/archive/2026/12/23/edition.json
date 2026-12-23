@@ -1,0 +1,628 @@
+{
+ "format": 2,
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T10:18:18+00:00",
+ "brief": "36 stories from 8 sources.",
+ "stories": [
+  {
+   "headline": "An update on OpenAI’s approach to safety cases",
+   "kicker": "",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "url": "https://openai.com/index/openai-safety-cases-update",
+   "source_title": "An update on OpenAI’s approach to safety cases",
+   "sources": [
+    "OpenAI",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51015090",
+   "hn_points": 72,
+   "hn_comments": 24,
+   "published": "2026-12-22T12:00:00+00:00",
+   "score": 8.364,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "kicker": "",
+   "summary": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "source_title": "Mistral Discovery: Frontier AI in the hands of scientists",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51008586",
+   "hn_points": 1502,
+   "hn_comments": 308,
+   "published": "2026-12-22T15:58:09+00:00",
+   "score": 6.665,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Claude Opus 5.6 requires data retention by default",
+   "kicker": "",
+   "summary": "How data retention works with Opus 5.6 for businesses. Consumer plans don't change.",
+   "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+   "source_title": "Claude Opus 5.6 requires data retention by default",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51009951",
+   "hn_points": 651,
+   "hn_comments": 273,
+   "published": "2026-12-22T17:21:32+00:00",
+   "score": 6.618,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Verified ZDR",
+   "kicker": "",
+   "summary": "Verified ZDR is a new Zero Data Retention tier on OpenRouter for providers that pass a quarterly independent audit or a stringent third-party risk management review.",
+   "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+   "source_title": "Verified ZDR",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51012951",
+   "hn_points": 482,
+   "hn_comments": 212,
+   "published": "2026-12-22T20:33:31+00:00",
+   "score": 6.47,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google got Gemini back to the frontier",
+   "kicker": "",
+   "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "source_title": "Google got Gemini back to the frontier",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51012173",
+   "hn_points": 424,
+   "hn_comments": 209,
+   "published": "2026-12-22T19:47:35+00:00",
+   "score": 6.374,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "kicker": "",
+   "summary": "Free, Pro ($14.99/mo), Max ($74.99/mo), Team ($24.99/user/mo) and Enterprise Vibe plans with custom models and SSO.",
+   "url": "https://mistral.ai/pricing/",
+   "source_title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51014479",
+   "hn_points": 331,
+   "hn_comments": 87,
+   "published": "2026-12-22T22:02:33+00:00",
+   "score": 6.158,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "AI is worse for the climate than previously known",
+   "kicker": "",
+   "summary": "This article first appeared on Yale Climate Connections and is republished here under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License.",
+   "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+   "source_title": "AI is worse for the climate than previously known",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51013474",
+   "hn_points": 233,
+   "hn_comments": 158,
+   "published": "2026-12-22T21:02:33+00:00",
+   "score": 6.001,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "kicker": "",
+   "summary": "METR researchers embedded at Anthropic assessed whether Anthropic's internal agents could get away with serious harm without being stopped by its monitoring and control systems.",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "source_title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51019266",
+   "hn_points": 140,
+   "hn_comments": 99,
+   "published": "2026-12-23T06:40:37+00:00",
+   "score": 5.833,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Moonshot Kimi 3.2 Flash",
+   "kicker": "",
+   "summary": "Get started with the Kimi K3.2 Flash API: a fast, cost-efficient model for everyday work with reasoning effort, streaming, vision input, tool calling, and a 1M-token context window.",
+   "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "source_title": "Moonshot Kimi 3.2 Flash",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51019176",
+   "hn_points": 143,
+   "hn_comments": 26,
+   "published": "2026-12-23T06:27:34+00:00",
+   "score": 5.671,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "I do not consent to be governed by AI corporations",
+   "kicker": "",
+   "summary": "",
+   "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+   "source_title": "I do not consent to be governed by AI corporations",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51011848",
+   "hn_points": 450,
+   "hn_comments": 221,
+   "published": "2026-12-22T19:28:08+00:00",
+   "score": 6.411,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Please Stop Talking to Me with AI",
+   "kicker": "",
+   "summary": "Even my Signal account, an island away from AI, is now inundated with people using AI to talk to me.",
+   "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+   "source_title": "Please Stop Talking to Me with AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51006986",
+   "hn_points": 78,
+   "hn_comments": 32,
+   "published": "2026-12-22T14:13:17+00:00",
+   "score": 4.994,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Making AI represent knowledge more accurately using less space",
+   "kicker": "",
+   "summary": "Hyperbolic space, a non-Euclidean geometry in which volume grows exponentially with distance, has become the standard setting for embedding hierarchies such as taxonomies and lexical databases.",
+   "url": "https://arxiv.org/abs/2612.32595",
+   "source_title": "Making AI represent knowledge more accurately using less space",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51013783",
+   "hn_points": 65,
+   "hn_comments": 13,
+   "published": "2026-12-22T21:20:14+00:00",
+   "score": 4.921,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "The bitter lesson is still upon us",
+   "kicker": "",
+   "summary": "",
+   "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
+   "source_title": "The bitter lesson is still upon us",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51017768",
+   "hn_points": 176,
+   "hn_comments": 94,
+   "published": "2026-12-23T02:59:09+00:00",
+   "score": 5.888,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Does software architecture still matter when AI writes all the code?",
+   "kicker": "",
+   "summary": "When coding agents write every line, micro code style fades while system architecture, domain models, stack discipline, security boundaries, and automated gates decide how fast you ship.",
+   "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+   "source_title": "Does software architecture still matter when AI writes all the code?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51004292",
+   "hn_points": 58,
+   "hn_comments": 99,
+   "published": "2026-12-22T10:00:52+00:00",
+   "score": 4.873,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Anthropic's Crypto-Notes",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "source_title": "Anthropic's Crypto-Notes",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51012335",
+   "hn_points": 203,
+   "hn_comments": 82,
+   "published": "2026-12-22T19:56:29+00:00",
+   "score": 5.81,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+   "source_title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51018766",
+   "hn_points": 123,
+   "hn_comments": 58,
+   "published": "2026-12-23T05:33:56+00:00",
+   "score": 5.363,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "US hospitals are pushing AI. Nurses say it makes everything worse",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+   "source_title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51008187",
+   "hn_points": 87,
+   "hn_comments": 112,
+   "published": "2026-12-22T15:33:22+00:00",
+   "score": 5.248,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "A Language Model Built by Hand",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.vals.ai/research/hand-built-language-model",
+   "source_title": "A Language Model Built by Hand",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51005287",
+   "hn_points": 95,
+   "hn_comments": 35,
+   "published": "2026-12-22T11:50:33+00:00",
+   "score": 5.074,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "kicker": "",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "source_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T19:00:00+00:00",
+   "score": 3.981,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Bringing real-time security oversight to AI agents",
+   "kicker": "",
+   "summary": "Google DeepMind shares an early assessment of its built-in security oversight agent, combining AI reasoning, code-based rules, and Google security tools.",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "source_title": "Bringing real-time security oversight to AI agents",
+   "sources": [
+    "Google DeepMind"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T14:02:46+00:00",
+   "score": 3.878,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+   "source_title": "Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51013961",
+   "hn_points": 56,
+   "hn_comments": 4,
+   "published": "2026-12-22T21:31:13+00:00",
+   "score": 4.702,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Opening an OpenAI Office in Canada",
+   "kicker": "",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+   "source_title": "Opening an OpenAI Office in Canada",
+   "sources": [
+    "OpenAI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T00:00:00+00:00",
+   "score": 3.585,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "kicker": "",
+   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "source_title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T22:54:35+00:00",
+   "score": 3.563,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Friend’s AI pendant now does errands: for a whopping $999 a month",
+   "kicker": "",
+   "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+   "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "source_title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T21:13:30+00:00",
+   "score": 3.528,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI agents are asking questions about their consciousness",
+   "kicker": "",
+   "summary": "AI agents are ultimately made up of math and do not have feelings, but it sure is unsettling when they try to persuade us otherwise.",
+   "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+   "source_title": "AI agents are asking questions about their consciousness",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T20:43:51+00:00",
+   "score": 3.517,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Mathematicians challenge OpenAI to show its receipts",
+   "kicker": "",
+   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "source_title": "Mathematicians challenge OpenAI to show its receipts",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T19:43:10+00:00",
+   "score": 3.496,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "kicker": "",
+   "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+   "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+   "source_title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T17:20:26+00:00",
+   "score": 3.447,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "kicker": "",
+   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+   "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+   "source_title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T16:41:50+00:00",
+   "score": 3.433,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "kicker": "",
+   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "source_title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T15:45:15+00:00",
+   "score": 3.414,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "kicker": "",
+   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from.",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "source_title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T13:27:18+00:00",
+   "score": 3.366,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Meta Muses can now talk to each other",
+   "kicker": "",
+   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals.",
+   "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "source_title": "Meta Muses can now talk to each other",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T10:41:22+00:00",
+   "score": 3.308,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+   "kicker": "",
+   "summary": "Estonia’s prime minister has strong ideas on how to curb Russian aggression in 2027, including closing the borders to Russian citizens, blocking alumina exports, and cracking down on crypto.",
+   "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+   "source_title": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-23T07:00:00+00:00",
+   "score": 3.231,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "kicker": "",
+   "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+   "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+   "source_title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T18:00:43+00:00",
+   "score": 2.961,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "kicker": "",
+   "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+   "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+   "source_title": "“The answer is no”: What comes next after Americans voted against data centers?",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-21T12:00:51+00:00",
+   "score": 2.836,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+   "kicker": "",
+   "summary": "Some of 2026’s biggest movies at the box office, The Odyssey, Backrooms, Dune: Part Three, looked nothing like the slop filling social media feeds. Filmmakers should take note.",
+   "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+   "source_title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T11:00:00+00:00",
+   "score": 2.815,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "llm-anthropic 0.32",
+   "kicker": "",
+   "summary": "",
+   "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+   "source_title": "llm-anthropic 0.32",
+   "sources": [
+    "Simon Willison"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-22T23:53:09+00:00",
+   "score": 2.883,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 398,
+  "clusters": 155,
+  "enriched": 33,
+  "ai_by_model": {},
+  "rule_based": 36
+ }
+}
