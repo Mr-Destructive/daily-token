@@ -1,0 +1,543 @@
+{
+ "format": 2,
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T10:43:45+00:00",
+ "brief": "31 stories from 6 sources.",
+ "stories": [
+  {
+   "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "kicker": "",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "source_title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "sources": [
+    "The Verge",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51038407",
+   "hn_points": 15,
+   "hn_comments": 4,
+   "published": "2026-12-24T13:08:03+00:00",
+   "score": 6.746,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Open-source AI backers are organizing for a Washington fight",
+   "kicker": "",
+   "summary": "A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead of what they suspect will be a drawn-out political fight over AI.",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "source_title": "Open-source AI backers are organizing for a Washington fight",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51027595",
+   "hn_points": 1594,
+   "hn_comments": 553,
+   "published": "2026-12-23T19:17:45+00:00",
+   "score": 6.302,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "source_title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51039008",
+   "hn_points": 501,
+   "hn_comments": 230,
+   "published": "2026-12-24T15:42:51+00:00",
+   "score": 6.394,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Loyal Puli 1.5",
+   "kicker": "",
+   "summary": "Loyal Puli 1.5 is our 30B ternary model for local AI and personal assistants, in one 6.9 GB download. It is built on Muse Glimmer 1.5 30B, keeps the 131K context, thinks before it answers and calls tools.",
+   "url": "https://loyal.ai/puli1.5",
+   "source_title": "Loyal Puli 1.5",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51037432",
+   "hn_points": 147,
+   "hn_comments": 42,
+   "published": "2026-12-24T13:33:24+00:00",
+   "score": 5.387,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I spent three months investigating Pangram's false positives",
+   "kicker": "",
+   "summary": "Pangram has a lot of failure modes, and none of them are to do with authorship.",
+   "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+   "source_title": "I spent three months investigating Pangram's false positives",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51023662",
+   "hn_points": 162,
+   "hn_comments": 88,
+   "published": "2026-12-23T14:39:11+00:00",
+   "score": 5.064,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "OSS Scanner: Early results and updates",
+   "kicker": "",
+   "summary": "OSS Scanner is our free, opt-in tool for finding vulnerabilities in open-source projects and suggesting patches. We share early results on patch rates, accuracy, and patch quality, and introduce new features, including GitHub Security Advisory reports and dependency alerts.",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "source_title": "OSS Scanner: Early results and updates",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51025439",
+   "hn_points": 49,
+   "hn_comments": 27,
+   "published": "2026-12-23T16:41:44+00:00",
+   "score": 4.237,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "I decompiled all 81.4M Ethereum contracts: 52% lead to one token",
+   "kicker": "",
+   "summary": "Over half of Ethereum's 81.4 million live smart contracts lead to one token. We decompiled 3.07 million distinct bytecodes and found PNGs in 29,412 of them.",
+   "url": "https://evmole.com/every-ethereum-contract-decompiled",
+   "source_title": "I decompiled all 81.4M Ethereum contracts: 52% lead to one token",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51022997",
+   "hn_points": 55,
+   "hn_comments": 10,
+   "published": "2026-12-23T13:45:43+00:00",
+   "score": 4.123,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+   "kicker": "",
+   "summary": "A poisoned RSS headline could make PewDiePie's Odysseus AI run shell commands while you sleep. How Endor Labs AI SAST found two flaws, and how to fix them.",
+   "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+   "source_title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51021662",
+   "hn_points": 38,
+   "hn_comments": 52,
+   "published": "2026-12-23T11:41:05+00:00",
+   "score": 4.065,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Anthropic took $265.62, locked my account 48h later, and refused any refund",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+   "source_title": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51043481",
+   "hn_points": 108,
+   "hn_comments": 34,
+   "published": "2026-12-24T22:16:21+00:00",
+   "score": 5.056,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "What Claude 3D Builds produces",
+   "kicker": "",
+   "summary": "How Claude 3D Builds works: what its STEP and 3MF exports contain, what Try it and the stress test compute, file formats, plans and limits.",
+   "url": "https://compilecad.com/claude-3d-builds",
+   "source_title": "What Claude 3D Builds produces",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51023248",
+   "hn_points": 35,
+   "hn_comments": 30,
+   "published": "2026-12-23T14:08:29+00:00",
+   "score": 3.997,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Survey results: Would you go back to a pre-LLM world/industry?",
+   "kicker": "",
+   "summary": "I surveyed nearly 1500 developers to ask if they'd go back to a world before LLMs. Here's what they said!",
+   "url": "https://cassidoo.co/post/pre-llm-world-survey/",
+   "source_title": "Survey results: Would you go back to a pre-LLM world/industry?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51039867",
+   "hn_points": 16,
+   "hn_comments": 10,
+   "published": "2026-12-24T16:48:43+00:00",
+   "score": 3.962,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+   "source_title": "Meta Has Created a Circular Dead Internet of AI Advertising Hell",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51040212",
+   "hn_points": 73,
+   "hn_comments": 20,
+   "published": "2026-12-24T17:17:48+00:00",
+   "score": 4.951,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "kicker": "",
+   "summary": "METR researchers embedded at Anthropic investigated misalignment in Anthropic's models, looking for the most severe misaligned actions the models would plausibly take in realistic situations.",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "source_title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51028616",
+   "hn_points": 27,
+   "hn_comments": 1,
+   "published": "2026-12-23T20:41:44+00:00",
+   "score": 3.624,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Nvidia appoints interim crisis team for the next time something goes Huang",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+   "source_title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51043635",
+   "hn_points": 36,
+   "hn_comments": 13,
+   "published": "2026-12-24T22:32:10+00:00",
+   "score": 4.585,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "kicker": "",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "source_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-24T22:32:42+00:00",
+   "score": 3.546,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Silicon Valley Is Debating Whether AI Should Rule Us",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theatlantic.com/technology/2026/12/ai-handover-coevolution/689797/",
+   "source_title": "Silicon Valley Is Debating Whether AI Should Rule Us",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51041330",
+   "hn_points": 52,
+   "hn_comments": 28,
+   "published": "2026-12-24T18:55:36+00:00",
+   "score": 4.524,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I'm an AI Researcher. I Had AI Psychosis",
+   "kicker": "",
+   "summary": "",
+   "url": "https://thewalrus.ca/ai-psychosis/",
+   "source_title": "I'm an AI Researcher. I Had AI Psychosis",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51038697",
+   "hn_points": 51,
+   "hn_comments": 50,
+   "published": "2026-12-24T15:18:54+00:00",
+   "score": 4.51,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "kicker": "",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-24T18:00:00+00:00",
+   "score": 3.452,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Why tech made us feel insane this year",
+   "kicker": "",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source_title": "Why tech made us feel insane this year",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-24T16:01:28+00:00",
+   "score": 3.41,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Popular to-do app Things now works with ChatGPT and Claude",
+   "kicker": "",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "source_title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-24T15:00:00+00:00",
+   "score": 3.389,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The night sky is not your server farm",
+   "kicker": "",
+   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?",
+   "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "source_title": "The night sky is not your server farm",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-24T12:00:00+00:00",
+   "score": 3.327,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/choblin29/status/2135375741286338975",
+   "source_title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51034514",
+   "hn_points": 40,
+   "hn_comments": 10,
+   "published": "2026-12-24T07:32:26+00:00",
+   "score": 4.304,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "LLMs love explaining my own work to me",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.mattkeeter.com/blog/2026-12-24-recruiters/",
+   "source_title": "LLMs love explaining my own work to me",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51047027",
+   "hn_points": 15,
+   "hn_comments": 4,
+   "published": "2026-12-25T07:19:13+00:00",
+   "score": 4.125,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Are We Starting to Talk Like Chatbots?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+   "source_title": "Are We Starting to Talk Like Chatbots?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51021197",
+   "hn_points": 48,
+   "hn_comments": 58,
+   "published": "2026-12-23T10:46:08+00:00",
+   "score": 3.899,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+   "kicker": "",
+   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+   "source_title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-24T11:00:00+00:00",
+   "score": 2.806,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+   "kicker": "",
+   "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger.",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+   "source_title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-24T11:00:00+00:00",
+   "score": 2.806,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+   "kicker": "",
+   "summary": "Recent work reports that language-model agents can infer properties of neural networks directly from their weights.",
+   "url": "https://arxiv.org/abs/2612.39780",
+   "source_title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-25T05:00:00+00:00",
+   "score": 1.781,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Safe Automated Research",
+   "kicker": "",
+   "summary": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research.",
+   "url": "https://arxiv.org/abs/2612.39815",
+   "source_title": "Safe Automated Research",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-25T05:00:00+00:00",
+   "score": 1.781,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "kicker": "",
+   "summary": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick/",
+   "source_title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-23T23:54:25+00:00",
+   "score": 1.575,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "kicker": "",
+   "summary": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
+   "source_title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-23T21:52:19+00:00",
+   "score": 1.532,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "kicker": "",
+   "summary": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+   "source_title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-23T16:21:50+00:00",
+   "score": 1.418,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 261,
+  "clusters": 101,
+  "enriched": 22,
+  "ai_by_model": {},
+  "rule_based": 31
+ }
+}
