@@ -1,0 +1,374 @@
+{
+ "format": 2,
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T10:12:47+00:00",
+ "brief": "21 stories from 5 sources.",
+ "stories": [
+  {
+   "headline": "Inference Cooperative publishes member documentation on joining, API access, governance",
+   "kicker": "",
+   "summary": "The Inference Cooperative has published member-readable documentation covering how to join and use the service, the model catalogue, API access, governance and policies.",
+   "url": "https://docs.inference.coop/",
+   "source_title": "Inference Cooperative",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51050669",
+   "hn_points": 372,
+   "hn_comments": 125,
+   "published": "2026-12-25T15:49:54+00:00",
+   "score": 6.148,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Jev 1.16",
+   "kicker": "",
+   "summary": "TypeSafe AI is an AI lab building machine-native intelligence infrastructure for automation, designed to make decisions within software. Try our first System One Model, Jev, in early access.",
+   "url": "https://typesafe.ai/blog/jev-1-16",
+   "source_title": "Jev 1.16",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51052794",
+   "hn_points": 164,
+   "hn_comments": 88,
+   "published": "2026-12-25T19:15:02+00:00",
+   "score": 5.678,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Bash is the only tool a coding agent needs",
+   "kicker": "",
+   "summary": "I took read, write and edit away from GPT and Claude. All 240 runs passed, on up to 38% fewer input tokens. Opus 5.6 had already stopped using the edit tool.",
+   "url": "https://ytimesy.com/blog/bash-only",
+   "source_title": "Bash is the only tool a coding agent needs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51055600",
+   "hn_points": 100,
+   "hn_comments": 101,
+   "published": "2026-12-26T00:25:10+00:00",
+   "score": 5.505,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "source_title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51053188",
+   "hn_points": 378,
+   "hn_comments": 241,
+   "published": "2026-12-25T19:58:31+00:00",
+   "score": 6.329,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Evil Attractor States in LLMs",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+   "source_title": "Evil Attractor States in LLMs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51054983",
+   "hn_points": 197,
+   "hn_comments": 125,
+   "published": "2026-12-25T23:17:07+00:00",
+   "score": 5.918,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "kicker": "",
+   "summary": "How Google built a governed data center supply chain AI platform using ADK, Gemini, Spanner, BigQuery, and Remote MCP for operators and IDE builders.",
+   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+   "source_title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51051727",
+   "hn_points": 70,
+   "hn_comments": 6,
+   "published": "2026-12-25T17:35:19+00:00",
+   "score": 4.799,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Iran vows to destroy US AI infrastructure if war resumes",
+   "kicker": "",
+   "summary": "IRGC's Brigadier General Hossein Mohebbi says Iran would turn U.S. artificial intelligence infrastructure across the Middle East \"into ashes.\"",
+   "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
+   "source_title": "Iran vows to destroy US AI infrastructure if war resumes",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51056597",
+   "hn_points": 34,
+   "hn_comments": 33,
+   "published": "2026-12-26T02:32:50+00:00",
+   "score": 4.762,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Microsprite: Pixel art editor with Godot/Phaser export and MCP",
+   "kicker": "Show HN",
+   "summary": "A free online sprite editor. Draw pixel art, animate sprites frame by frame with onion skin, and export GIFs, videos, or PNG sprite sheets, right in your browser.",
+   "url": "https://microsprite.com/",
+   "source_title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51051388",
+   "hn_points": 49,
+   "hn_comments": 13,
+   "published": "2026-12-25T17:03:56+00:00",
+   "score": 4.665,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "kicker": "",
+   "summary": "",
+   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+   "source_title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51056347",
+   "hn_points": 86,
+   "hn_comments": 99,
+   "published": "2026-12-26T01:55:21+00:00",
+   "score": 5.443,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+   "kicker": "",
+   "summary": "A test of Claude Opus 5.6: a sunset from a C64 demo, remade in C++ and three.js, then in assembly for the Commodore 64, the 286 PC and the Atari STE.",
+   "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
+   "source_title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51050900",
+   "hn_points": 27,
+   "hn_comments": 20,
+   "published": "2026-12-25T16:13:28+00:00",
+   "score": 4.348,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+   "kicker": "",
+   "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
+   "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+   "source_title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51057520",
+   "hn_points": 18,
+   "hn_comments": 10,
+   "published": "2026-12-26T04:47:39+00:00",
+   "score": 4.29,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "I think I suffer from what I'd call AGI nihilism",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+   "source_title": "I think I suffer from what I'd call AGI nihilism",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51051239",
+   "hn_points": 58,
+   "hn_comments": 111,
+   "published": "2026-12-25T16:47:52+00:00",
+   "score": 5.031,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Rogue: Edit open-weight language models without using a refusal vector",
+   "kicker": "Show HN",
+   "summary": "",
+   "url": "https://github.com/italianconcerto/roguelm",
+   "source_title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51051890",
+   "hn_points": 79,
+   "hn_comments": 10,
+   "published": "2026-12-25T17:48:18+00:00",
+   "score": 4.935,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Recreation of the EIM-1 wedding alignment incident",
+   "kicker": "",
+   "summary": "",
+   "url": "https://heartofthelake.art/",
+   "source_title": "Recreation of the EIM-1 wedding alignment incident",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51053701",
+   "hn_points": 49,
+   "hn_comments": 49,
+   "published": "2026-12-25T20:44:57+00:00",
+   "score": 4.908,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "AI Is an Anti-Tool",
+   "kicker": "",
+   "summary": "",
+   "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+   "source_title": "AI Is an Anti-Tool",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51050975",
+   "hn_points": 59,
+   "hn_comments": 41,
+   "published": "2026-12-25T16:21:01+00:00",
+   "score": 4.904,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "kicker": "",
+   "summary": "",
+   "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+   "source_title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51050198",
+   "hn_points": 74,
+   "hn_comments": 14,
+   "published": "2026-12-25T14:59:14+00:00",
+   "score": 4.878,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+   "source_title": "Abandonment of safe medical advice by LLMs under patient resistance",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51058031",
+   "hn_points": 47,
+   "hn_comments": 28,
+   "published": "2026-12-26T06:21:09+00:00",
+   "score": 4.712,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "2026 was the year AI pace-quitting became a thing",
+   "kicker": "",
+   "summary": "Forget rage-quitting, AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "source_title": "2026 was the year AI pace-quitting became a thing",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-25T23:25:29+00:00",
+   "score": 3.575,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Jensen Huang and the dark side of the founder myth",
+   "kicker": "",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "source_title": "Jensen Huang and the dark side of the founder myth",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-25T12:00:00+00:00",
+   "score": 3.337,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "You’ll Need to Update Your Phone More Often Now",
+   "kicker": "",
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+   "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "source_title": "You’ll Need to Update Your Phone More Often Now",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-26T10:00:00+00:00",
+   "score": 3.296,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Quoting Sholto Douglas, Anthropic",
+   "kicker": "",
+   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet.",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source_title": "Quoting Sholto Douglas, Anthropic",
+   "sources": [
+    "Simon Willison"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-26T05:10:47+00:00",
+   "score": 2.995,
+   "written_by": "rules",
+   "section": "policy"
+  }
+ ],
+ "stats": {
+  "items": 179,
+  "clusters": 31,
+  "enriched": 20,
+  "ai_by_model": {
+   "openrouter/particle-ai/particle-1:free": 1
+  },
+  "rule_based": 20
+ }
+}
