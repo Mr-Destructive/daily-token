@@ -1,0 +1,372 @@
+{
+ "format": 2,
+ "date": "2026-12-27",
+ "generated_at": "2026-12-27T10:27:15+00:00",
+ "brief": "21 stories from 3 sources.",
+ "stories": [
+  {
+   "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "kicker": "",
+   "summary": "Open-weight models under 40 billion parameters match frontier capability an average of 11.2 months later on the Epoch Capabilities Index.",
+   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "source_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51062875",
+   "hn_points": 1040,
+   "hn_comments": 404,
+   "published": "2026-12-26T16:19:19+00:00",
+   "score": 6.705,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Lost our home in Georgia to eminent domain for a data center",
+   "kicker": "",
+   "summary": "We’ve detected that JavaScript is disabled in this browser. Please enable JavaScript or switch to a supported browser to continue using x.com. You can see a list of supported browsers in our Help Center.",
+   "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+   "source_title": "Lost our home in Georgia to eminent domain for a data center",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51060623",
+   "hn_points": 323,
+   "hn_comments": 347,
+   "published": "2026-12-26T13:05:59+00:00",
+   "score": 6.132,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "US bill would require identity checks to download certain AI models",
+   "kicker": "",
+   "summary": "The proposed TRACE Act would require AI distribution platforms to collect and retain identity information from users accessing certain AI models.",
+   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+   "source_title": "US bill would require identity checks to download certain AI models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51068225",
+   "hn_points": 126,
+   "hn_comments": 62,
+   "published": "2026-12-26T23:38:35+00:00",
+   "score": 5.56,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "If using Opus 5.6, check your projects and skills with a different provider",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "source_title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51062162",
+   "hn_points": 589,
+   "hn_comments": 300,
+   "published": "2026-12-26T15:33:02+00:00",
+   "score": 6.229,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "kicker": "",
+   "summary": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "source_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51072023",
+   "hn_points": 51,
+   "hn_comments": 15,
+   "published": "2026-12-27T09:16:39+00:00",
+   "score": 5.039,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "kicker": "",
+   "summary": "Rapid model enablement, strong inference performance, and an open software ecosystem built for the next generation of AI.",
+   "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+   "source_title": "Intel GPU D270: Software Ready for Evolving AI Models",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51070459",
+   "hn_points": 50,
+   "hn_comments": 21,
+   "published": "2026-12-27T04:46:00+00:00",
+   "score": 4.975,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "kicker": "",
+   "summary": "",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "source_title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51062008",
+   "hn_points": 258,
+   "hn_comments": 145,
+   "published": "2026-12-26T15:20:23+00:00",
+   "score": 5.93,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "source_title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51062125",
+   "hn_points": 236,
+   "hn_comments": 150,
+   "published": "2026-12-26T15:29:30+00:00",
+   "score": 5.883,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+   "kicker": "",
+   "summary": "Amazon’s Ergo beat Claude Opus 5.5 on DeepSWE but finished 26th of 27 on Surge AI’s coding benchmark. What does that tell us?",
+   "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
+   "source_title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51063915",
+   "hn_points": 68,
+   "hn_comments": 14,
+   "published": "2026-12-26T17:32:50+00:00",
+   "score": 4.875,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Can AI do your taxes? Not quite yet",
+   "kicker": "",
+   "summary": "Why can't AI do my taxes, and what would a solution look like?",
+   "url": "https://blog.colelabs.dev/posts/irs-solving-part1/",
+   "source_title": "Can AI do your taxes? Not quite yet",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51067754",
+   "hn_points": 30,
+   "hn_comments": 61,
+   "published": "2026-12-26T22:49:13+00:00",
+   "score": 4.683,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "German voice actors who fear being dubbed out of existence by AI",
+   "kicker": "",
+   "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+   "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+   "source_title": "German voice actors who fear being dubbed out of existence by AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51060978",
+   "hn_points": 33,
+   "hn_comments": 70,
+   "published": "2026-12-26T13:48:56+00:00",
+   "score": 4.57,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Building a Private AI Homelab",
+   "kicker": "",
+   "summary": "In August 2026 I built a private AI server around a 32 GB graphics card for about $2,590 before tax. It runs a 35-billion-parameter chat model, and my prompts and documents stay on my own hardware. This is for anyone building their first one.",
+   "url": "https://www.warman.life/blog/2026-12-25-private-ai-homelab/",
+   "source_title": "Building a Private AI Homelab",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51053076",
+   "hn_points": 62,
+   "hn_comments": 22,
+   "published": "2026-12-25T19:46:29+00:00",
+   "score": 4.422,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Why biology won't fall to AI the way math did",
+   "kicker": "",
+   "summary": "AI finished mathematics because a machine can check each step of a proof in seconds. Biology's verifier is a living thing, and it answers in months. Why the pace at which a field falls follows the speed limit of its verifier.",
+   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "source_title": "Why biology won't fall to AI the way math did",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51065739",
+   "hn_points": 18,
+   "hn_comments": 38,
+   "published": "2026-12-26T19:49:28+00:00",
+   "score": 4.263,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "WorldFlow: Large-scale Text-to-Video Generation in Representation Space",
+   "kicker": "",
+   "summary": "",
+   "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+   "source_title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51070392",
+   "hn_points": 70,
+   "hn_comments": 5,
+   "published": "2026-12-27T04:36:46+00:00",
+   "score": 5.004,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "kicker": "",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-26T21:30:32+00:00",
+   "score": 3.53,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Nvidia GPUs and foundation models are obsolete",
+   "kicker": "",
+   "summary": "",
+   "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai/",
+   "source_title": "Nvidia GPUs and foundation models are obsolete",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51069581",
+   "hn_points": 23,
+   "hn_comments": 23,
+   "published": "2026-12-27T02:36:47+00:00",
+   "score": 4.483,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "kicker": "",
+   "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+   "source_title": "Study finds AI chatbots abandon safe medical advice when users push back",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-26T18:25:12+00:00",
+   "score": 3.466,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "If AI is so good, why is no one using it?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+   "source_title": "If AI is so good, why is no one using it?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51061116",
+   "hn_points": 33,
+   "hn_comments": 29,
+   "published": "2026-12-26T14:04:26+00:00",
+   "score": 4.463,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Hater's Guide to the AI Bubble",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
+   "source_title": "Hater's Guide to the AI Bubble",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51069941",
+   "hn_points": 22,
+   "hn_comments": 8,
+   "published": "2026-12-27T03:27:47+00:00",
+   "score": 4.347,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How Perplexity made sessions faster",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
+   "source_title": "How Perplexity made sessions faster",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51048822",
+   "hn_points": 57,
+   "hn_comments": 20,
+   "published": "2026-12-25T12:30:48+00:00",
+   "score": 3.908,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google Gemini AI Gems Are Becoming Skills, and They’re Free for Everyone to Use",
+   "kicker": "",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+   "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "source_title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-26T10:30:00+00:00",
+   "score": 2.801,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 205,
+  "clusters": 34,
+  "enriched": 27,
+  "ai_by_model": {},
+  "rule_based": 21
+ }
+}
