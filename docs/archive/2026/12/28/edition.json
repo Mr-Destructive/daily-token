@@ -1,0 +1,424 @@
+{
+ "format": 2,
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T11:43:57+00:00",
+ "brief": "24 stories from 4 sources.",
+ "stories": [
+  {
+   "headline": "Dedicated cryptanalysis safeguards for Gemini",
+   "kicker": "",
+   "summary": "",
+   "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "source_title": "Dedicated cryptanalysis safeguards for Gemini",
+   "sources": [
+    "Google DeepMind",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51074534",
+   "hn_points": 176,
+   "hn_comments": 211,
+   "published": "2026-12-27T14:50:31+00:00",
+   "score": 9.21,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Nvidia's AI chips use 6-9% of world EUV capacity, up from 1% in 2023",
+   "kicker": "",
+   "summary": "Nvidia's AI chips used an estimated 6-9% of the world's extreme ultraviolet (EUV) lithography capacity in 2026, up from about 1% in 2023.",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "source_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51073598",
+   "hn_points": 412,
+   "hn_comments": 321,
+   "published": "2026-12-27T13:29:24+00:00",
+   "score": 6.251,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "source_title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51080837",
+   "hn_points": 1605,
+   "hn_comments": 453,
+   "published": "2026-12-28T02:32:15+00:00",
+   "score": 6.906,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+   "source_title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51079241",
+   "hn_points": 460,
+   "hn_comments": 330,
+   "published": "2026-12-27T23:05:55+00:00",
+   "score": 6.522,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "kicker": "",
+   "summary": "",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "source_title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51075712",
+   "hn_points": 589,
+   "hn_comments": 103,
+   "published": "2026-12-27T16:51:00+00:00",
+   "score": 6.391,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "kicker": "",
+   "summary": "On Christmas Day, Mikola Lysenko posted a 3,416-frame TAS of Super Mario Bros. (1985), setting a record of 0:56.839 by exploiting a memory corruption bug in World 1-2.",
+   "url": "https://echo.ls/smb1-ace/",
+   "source_title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51079811",
+   "hn_points": 91,
+   "hn_comments": 28,
+   "published": "2026-12-28T00:21:13+00:00",
+   "score": 5.251,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "US AI Compute to More Than Quintuple by 2028",
+   "kicker": "",
+   "summary": "Projections point to a fivefold increase in the cumulative amount of compute delivered, see chart below.",
+   "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
+   "source_title": "US AI Compute to More Than Quintuple by 2028",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51078365",
+   "hn_points": 73,
+   "hn_comments": 81,
+   "published": "2026-12-27T21:24:28+00:00",
+   "score": 5.193,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Time for Anthropic to Build the Tower",
+   "kicker": "",
+   "summary": "Anthropic should build on its IPO and product success by building a massive apartment/condo complex in San Francisco.",
+   "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+   "source_title": "Time for Anthropic to Build the Tower",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51081568",
+   "hn_points": 58,
+   "hn_comments": 50,
+   "published": "2026-12-28T03:57:44+00:00",
+   "score": 5.13,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "AI debt insurance cost surges to record level",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source_title": "AI debt insurance cost surges to record level",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51077249",
+   "hn_points": 225,
+   "hn_comments": 157,
+   "published": "2026-12-27T19:28:49+00:00",
+   "score": 5.617,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+   "kicker": "",
+   "summary": "In a new article, Satya Nadella compares how history will view the current era of AI with the Renaissance, and ponders the point if people today aren't benefitting from it.",
+   "url": "https://www.windowscentral.com/microsoft/microsoft-ceo-admits-hes-not-convinced-ai-is-improving-peoples-lives-i-sometimes-catch-myself-wondering-whether-any-of-this-will-actually-leave-people-better-off",
+   "source_title": "Microsoft CEO admits he's not convinced AI is improving people's lives",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51081490",
+   "hn_points": 37,
+   "hn_comments": 5,
+   "published": "2026-12-28T03:46:30+00:00",
+   "score": 4.579,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "You Had No Taste Before AI",
+   "kicker": "",
+   "summary": "There’s been an influx of people telling others to develop taste to use AI. Designers. Marketers.",
+   "url": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+   "source_title": "You Had No Taste Before AI",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51077529",
+   "hn_points": 34,
+   "hn_comments": 17,
+   "published": "2026-12-27T19:57:12+00:00",
+   "score": 4.51,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Things AI won't do in 2027",
+   "kicker": "",
+   "summary": "",
+   "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
+   "source_title": "Things AI won't do in 2027",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51077159",
+   "hn_points": 114,
+   "hn_comments": 99,
+   "published": "2026-12-27T19:18:59+00:00",
+   "score": 5.443,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "My framework for AI-free game dev",
+   "kicker": "",
+   "summary": "I'm part of the Rare Mammals collective, and am an alumnus of Southbank New Poets and Barbican Young Poets. I work in the games industry. I don’t use generative AI when I make games with Bearwaves.",
+   "url": "https://www.joelotter.com/posts/2026/12/ai-free-dev/",
+   "source_title": "My framework for AI-free game dev",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51078967",
+   "hn_points": 27,
+   "hn_comments": 12,
+   "published": "2026-12-27T22:34:42+00:00",
+   "score": 4.386,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI in 2050: Three obsessions and a utopia",
+   "kicker": "",
+   "summary": "",
+   "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+   "source_title": "AI in 2050: Three obsessions and a utopia",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51079804",
+   "hn_points": 143,
+   "hn_comments": 84,
+   "published": "2026-12-28T00:19:36+00:00",
+   "score": 5.363,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Full Birch and Swinnerton-Dyer Conjecture",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+   "source_title": "Full Birch and Swinnerton-Dyer Conjecture",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51072320",
+   "hn_points": 107,
+   "hn_comments": 28,
+   "published": "2026-12-27T10:10:21+00:00",
+   "score": 5.053,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+   "kicker": "",
+   "summary": "",
+   "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+   "source_title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51079145",
+   "hn_points": 63,
+   "hn_comments": 5,
+   "published": "2026-12-27T22:55:25+00:00",
+   "score": 4.795,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Sam Altman's $30M doomsday prep compound as he prepares for the end times",
+   "kicker": "",
+   "summary": "OpenAI CEO Sam Altman’s Napa Valley ranch is undergoing $14 million in upgrades as Silicon Valley elites prepare for potential AI catastrophes, civil unrest and doomsday scenarios.",
+   "url": "https://nypost.com/2026/12/21/us-news/openai-ceo-sam-altman-spends-30m-on-sprawling-napa-valley-compound-with-doomsday-bunker/",
+   "source_title": "Sam Altman's $30M doomsday prep compound as he prepares for the end times",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51066272",
+   "hn_points": 23,
+   "hn_comments": 6,
+   "published": "2026-12-26T20:31:15+00:00",
+   "score": 3.669,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "kicker": "",
+   "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "source_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-27T22:15:00+00:00",
+   "score": 3.519,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "kicker": "",
+   "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-27T19:32:22+00:00",
+   "score": 3.463,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Asia-Pacific ends 2026 on high cyber alert",
+   "kicker": "",
+   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source_title": "Asia-Pacific ends 2026 on high cyber alert",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-27T17:00:00+00:00",
+   "score": 3.41,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Faith leaders warn AI personhood would harm society",
+   "kicker": "",
+   "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+   "source_title": "Faith leaders warn AI personhood would harm society",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51065582",
+   "hn_points": 16,
+   "hn_comments": 3,
+   "published": "2026-12-26T19:36:52+00:00",
+   "score": 3.368,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The Most Dangerous People on the Internet in 2026",
+   "kicker": "",
+   "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+   "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+   "source_title": "The Most Dangerous People on the Internet in 2026",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-28T10:00:00+00:00",
+   "score": 3.264,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Vibe Printing Is the Future of Manufacturing",
+   "kicker": "",
+   "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+   "source_title": "Vibe Printing Is the Future of Manufacturing",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-27T11:00:00+00:00",
+   "score": 2.785,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "It’s Official. I’m a Widget Guy Now",
+   "kicker": "",
+   "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own space.",
+   "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+   "source_title": "It’s Official. I’m a Widget Guy Now",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-27T10:30:00+00:00",
+   "score": 2.774,
+   "written_by": "rules",
+   "section": "practice"
+  }
+ ],
+ "stats": {
+  "items": 190,
+  "clusters": 37,
+  "enriched": 25,
+  "ai_by_model": {},
+  "rule_based": 24
+ }
+}
