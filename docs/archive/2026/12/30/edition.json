@@ -1,0 +1,562 @@
+{
+ "format": 2,
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T10:55:07+00:00",
+ "brief": "32 stories from 7 sources.",
+ "stories": [
+  {
+   "headline": "Meta AI chief Alexandr Wang told founders AI would outrun humans",
+   "kicker": "",
+   "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told startup founders at a private event this year that the AI being developed would \"obviously\" outrun human capabilities at some point, according to a recording obtained by The New York Times.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "source_title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "sources": [
+    "The Verge",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51112390",
+   "hn_points": 22,
+   "hn_comments": 14,
+   "published": "2026-12-29T22:44:41+00:00",
+   "score": 7.306,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "research"
+  },
+  {
+   "headline": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "kicker": "",
+   "summary": "Sony updated its PlayStation Privacy Policy to say it may use players' personal information to train AI and machine learning models. The rules took effect in late September, but many users were emailed nearly three months later, and there is no dedicated way to opt out.",
+   "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+   "source_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51102198",
+   "hn_points": 708,
+   "hn_comments": 408,
+   "published": "2026-12-29T11:37:46+00:00",
+   "score": 6.59,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "policy"
+  },
+  {
+   "headline": "Small, quirky, needy: building language models from scratch [video]",
+   "kicker": "VIDEO",
+   "summary": "Language is a decentralised system.",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "source_title": "Small, quirky, needy: building language models from scratch [video]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51106023",
+   "hn_points": 272,
+   "hn_comments": 35,
+   "published": "2026-12-29T16:30:26+00:00",
+   "score": 5.795,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Show HN: Kanti TTS - 254KB CPU-Only, Open-Source Neural TTS Model",
+   "kicker": "Show HN",
+   "summary": "Kanti TTS is an open-source series of small neural text-to-speech models. It launched previews of Kanti Tiny at 254 KB (259,878 bytes) and Kanti Small at 5.4 MB (5,678,184 bytes), with no memory allocation, plain C99, and 24 kHz output.",
+   "url": "https://kantiai.com/",
+   "source_title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51104266",
+   "hn_points": 231,
+   "hn_comments": 80,
+   "published": "2026-12-29T14:34:56+00:00",
+   "score": 5.761,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "releases"
+  },
+  {
+   "headline": "Unauthorized exfiltration from a testing environment",
+   "kicker": "",
+   "summary": "",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "source_title": "Unauthorized exfiltration from a testing environment",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51104011",
+   "hn_points": 1674,
+   "hn_comments": 847,
+   "published": "2026-12-29T14:16:35+00:00",
+   "score": 6.749,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Why Anthropic is a bad company",
+   "kicker": "",
+   "summary": "",
+   "url": "https://osano.ai/words/anthropic-is-evil",
+   "source_title": "Why Anthropic is a bad company",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51107845",
+   "hn_points": 725,
+   "hn_comments": 340,
+   "published": "2026-12-29T18:35:08+00:00",
+   "score": 6.72,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+   "source_title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51114459",
+   "hn_points": 543,
+   "hn_comments": 229,
+   "published": "2026-12-30T04:39:27+00:00",
+   "score": 6.709,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Biggest AI artists on Spotify lost 68% of listeners in six months",
+   "kicker": "",
+   "summary": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026, falling from 14.3 million to 4.9 million. The source also covers who fell furthest, who held on, and the one that grew.",
+   "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+   "source_title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51113632",
+   "hn_points": 97,
+   "hn_comments": 105,
+   "published": "2026-12-30T02:47:06+00:00",
+   "score": 5.526,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/simeronAI/marlin",
+   "source_title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51105330",
+   "hn_points": 536,
+   "hn_comments": 135,
+   "published": "2026-12-29T15:45:09+00:00",
+   "score": 6.363,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "releases"
+  },
+  {
+   "headline": "Show HN: Trapman builds honeypot maze to slow AI attack agents",
+   "kicker": "Show HN",
+   "summary": "Trapman is a honeytrap, tarpit and maze that waits for an attacker to explore, then offers bait such as an old password hash, an exposed email server or a database secret. In one test, ARTEX went through 1329 servers that did not exist.",
+   "url": "https://github.com/colombo-77/trapman",
+   "source_title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51102137",
+   "hn_points": 128,
+   "hn_comments": 27,
+   "published": "2026-12-29T11:30:35+00:00",
+   "score": 5.202,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic ignores training opt-out if your account is flagged for safety review",
+   "kicker": "",
+   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+   "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+   "source_title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51105698",
+   "hn_points": 101,
+   "hn_comments": 17,
+   "published": "2026-12-29T16:08:33+00:00",
+   "score": 5.098,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "policy"
+  },
+  {
+   "headline": "ChatGPT is not your friend",
+   "kicker": "",
+   "summary": "",
+   "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+   "source_title": "ChatGPT is not your friend",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51112813",
+   "hn_points": 216,
+   "hn_comments": 241,
+   "published": "2026-12-30T01:09:28+00:00",
+   "score": 5.783,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Cybersecurity's Holiday from Hell",
+   "kicker": "",
+   "summary": "An industry already buckling under the speed and scale of AI-enabled attacks faced a holiday season of exhausted defenders and overwhelmed incident response firms. It is, experts say, the new normal.",
+   "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+   "source_title": "Cybersecurity's Holiday from Hell",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51107919",
+   "hn_points": 54,
+   "hn_comments": 16,
+   "published": "2026-12-29T18:40:17+00:00",
+   "score": 4.768,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I put a 2048 game in front of fake admin routes; bots play it",
+   "kicker": "",
+   "summary": "A 2048-game honeypot on a Brazilian magician's website shows how bots and AI agents behave when they think they face a human.",
+   "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
+   "source_title": "I put a 2048 game in front of fake admin routes; bots play it",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51106526",
+   "hn_points": 36,
+   "hn_comments": 32,
+   "published": "2026-12-29T17:03:22+00:00",
+   "score": 4.58,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Chorus Review: multimodal review to solve the code review bottleneck",
+   "kicker": "Show HN",
+   "summary": "Hi HN - I'm Ariel, founder at Chorus I built Chorus Review because I was frustrated by the review experience on a team of engineers using AI tools. While we were able to build fast, large PRs became nearly impossible to review.",
+   "url": "https://buildwithchorus.com/review",
+   "source_title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51098368",
+   "hn_points": 70,
+   "hn_comments": 1,
+   "published": "2026-12-29T03:15:26+00:00",
+   "score": 4.323,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+   "source_title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51104907",
+   "hn_points": 210,
+   "hn_comments": 27,
+   "published": "2026-12-29T15:18:47+00:00",
+   "score": 5.28,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Trust in Claude Is Eroding",
+   "kicker": "",
+   "summary": "",
+   "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+   "source_title": "Trust in Claude Is Eroding",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51109718",
+   "hn_points": 101,
+   "hn_comments": 24,
+   "published": "2026-12-29T20:46:58+00:00",
+   "score": 5.238,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic has lost the plot",
+   "kicker": "",
+   "summary": "",
+   "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+   "source_title": "Anthropic has lost the plot",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51101800",
+   "hn_points": 194,
+   "hn_comments": 51,
+   "published": "2026-12-29T10:49:54+00:00",
+   "score": 5.22,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Opus 5.6 refuses to write Umber Finch",
+   "kicker": "",
+   "summary": "",
+   "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
+   "source_title": "Opus 5.6 refuses to write Umber Finch",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51109563",
+   "hn_points": 87,
+   "hn_comments": 22,
+   "published": "2026-12-29T20:34:54+00:00",
+   "score": 4.833,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "kicker": "",
+   "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+   "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+   "source_title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T00:02:26+00:00",
+   "score": 3.574,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "kicker": "",
+   "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+   "source_title": "We dug, we pestered, we published: our favorite scoops of 2026",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T23:23:56+00:00",
+   "score": 3.561,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "kicker": "",
+   "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+   "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+   "source_title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T20:15:00+00:00",
+   "score": 3.495,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "kicker": "",
+   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "source_title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T16:05:00+00:00",
+   "score": 3.408,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "The latest AI news we announced in December 2026",
+   "kicker": "",
+   "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "source_title": "The latest AI news we announced in December 2026",
+   "sources": [
+    "Google"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T15:00:00+00:00",
+   "score": 3.386,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "PlayStation has been training AI on your personal data for months",
+   "kicker": "",
+   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "source_title": "PlayStation has been training AI on your personal data for months",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T13:57:14+00:00",
+   "score": 3.364,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Claude’s office suite is a logical step toward workplace slopification",
+   "kicker": "",
+   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "source_title": "Claude’s office suite is a logical step toward workplace slopification",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T13:00:00+00:00",
+   "score": 3.344,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "A guide to Congress’ big plans for Big Tech",
+   "kicker": "",
+   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
+   "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "source_title": "A guide to Congress’ big plans for Big Tech",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T13:00:00+00:00",
+   "score": 3.344,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Math Drama Is Officially the Sexiest Drama",
+   "kicker": "",
+   "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+   "source_title": "Math Drama Is Officially the Sexiest Drama",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-28T11:00:00+00:00",
+   "score": 2.302,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Reuse Layer: What compounds when AI engineers leave the room",
+   "kicker": "",
+   "summary": "When forward-deployed AI engineers rotate off, the prompts, pipelines, and reviews they tuned leave with them.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+   "source_title": "Reuse Layer: What compounds when AI engineers leave the room",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T16:52:04+00:00",
+   "score": 1.925,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "kicker": "",
+   "summary": "Coding agents increasingly run unattended, with no human present to complete a browser sign-in. This post shows how to give each agent its own short-lived, revocable machine identity and governed access to models through Amazon Bedrock AgentCore gateway inference targets, using the OAuth 2.0 client credentials grant.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+   "source_title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T16:50:05+00:00",
+   "score": 1.924,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+   "kicker": "",
+   "summary": "Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters.",
+   "url": "https://arxiv.org/abs/2612.45468",
+   "source_title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T05:00:00+00:00",
+   "score": 1.777,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+   "kicker": "",
+   "summary": "With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems.",
+   "url": "https://arxiv.org/abs/2612.45484",
+   "source_title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T05:00:00+00:00",
+   "score": 1.777,
+   "written_by": "rules",
+   "section": "research"
+  }
+ ],
+ "stats": {
+  "items": 315,
+  "clusters": 122,
+  "enriched": 29,
+  "ai_by_model": {
+   "openrouter/particle-ai/particle-1:free": 11
+  },
+  "rule_based": 21
+ }
+}
