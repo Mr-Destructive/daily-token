@@ -1,0 +1,544 @@
+{
+ "format": 2,
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T11:11:34+00:00",
+ "brief": "31 stories from 6 sources.",
+ "stories": [
+  {
+   "headline": "Request Your Claude Data",
+   "kicker": "",
+   "summary": "Get your request on record. Create an email to Anthropic based on where you live on your device.",
+   "url": "https://declauding.org/",
+   "source_title": "Request Your Claude Data",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51128612",
+   "hn_points": 265,
+   "hn_comments": 37,
+   "published": "2026-12-31T04:22:03+00:00",
+   "score": 6.027,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "How LLMs work, an intuitive and visual guide",
+   "kicker": "",
+   "summary": "The guide asks how to write a program that completes “The capital of France is” by sampling one token at a time.",
+   "url": "https://www.jonathanlhuang.com/llms/",
+   "source_title": "How LLMs work, an intuitive and visual guide",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51120884",
+   "hn_points": 1040,
+   "hn_comments": 224,
+   "published": "2026-12-30T16:38:29+00:00",
+   "score": 6.62,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "kicker": "",
+   "summary": "The Times found hundreds paying a Sri Lankan influencer, Geeth Sooriyapura, to learn to profit from racist AI-generated videos aimed at British Facebook users. Nearly 300 attended one online class, each paying £17.",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "source_title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51130327",
+   "hn_points": 102,
+   "hn_comments": 63,
+   "published": "2026-12-31T09:16:33+00:00",
+   "score": 5.62,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "policy"
+  },
+  {
+   "headline": "SpaceX used Anthropic AI to train Grok",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source_title": "SpaceX used Anthropic AI to train Grok",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51121955",
+   "hn_points": 525,
+   "hn_comments": 426,
+   "published": "2026-12-30T16:00:56+00:00",
+   "score": 6.499,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude 5.6 blocks genealogical research, user says",
+   "kicker": "",
+   "summary": "A user says new safeguards in Claude 5.6 blocked attempts to use AI agents for genealogy, including investigating parental lineage and health traits.",
+   "url": "https://imgur.com/a/3YQon9a",
+   "source_title": "Claude 5.6 now bans genealogical research?",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51122825",
+   "hn_points": 122,
+   "hn_comments": 88,
+   "published": "2026-12-30T19:13:52+00:00",
+   "score": 5.479,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "policy"
+  },
+  {
+   "headline": "California outlaws free AI tools that won't tag your pictures",
+   "kicker": "",
+   "summary": "Lawmakers were warned that a screenshot can wipe the tag off a fake, and that a real photo can end up wearing one. They liked the idea anyway.",
+   "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "source_title": "California outlaws free AI tools that won't tag your pictures",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51129875",
+   "hn_points": 98,
+   "hn_comments": 29,
+   "published": "2026-12-31T08:00:01+00:00",
+   "score": 5.471,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "policy"
+  },
+  {
+   "headline": "Shrooms.md: recreational drugs for your agent",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "source_title": "Shrooms.md – recreational drugs for your agent",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51120843",
+   "hn_points": 591,
+   "hn_comments": 174,
+   "published": "2026-12-30T16:34:35+00:00",
+   "score": 6.467,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Claude Sift Beacon Evidence",
+   "kicker": "",
+   "summary": "",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "source_title": "Claude Sift Beacon Evidence",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51130170",
+   "hn_points": 291,
+   "hn_comments": 107,
+   "published": "2026-12-31T08:50:46+00:00",
+   "score": 6.313,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "source_title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51127182",
+   "hn_points": 535,
+   "hn_comments": 134,
+   "published": "2026-12-31T01:14:32+00:00",
+   "score": 6.253,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Class action filed against Anthropic over Claude Desktop inspection program",
+   "kicker": "",
+   "summary": "A 56-page class action complaint was filed December 30, 2026 in the Northern District of California, No. 3:26-cv-17205, against Anthropic, PBC. It alleges Anthropic used a program called Umber Finch to inspect selected customers’ computers through Claude Desktop without asking them.",
+   "url": "https://www.hallattorneys.com/dockets/anthropic",
+   "source_title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51129158",
+   "hn_points": 184,
+   "hn_comments": 44,
+   "published": "2026-12-29T23:32:27+00:00",
+   "score": 5.228,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "policy"
+  },
+  {
+   "headline": "Strict: Peer-to-peer Mac screen sharing powered by Tailscale",
+   "kicker": "Show HN",
+   "summary": "got tired of apple's native screen sharing and I already had a helper app I built for running local ci/cd over Tailscale so I added screen sharing to it.",
+   "url": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+   "source_title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51122864",
+   "hn_points": 66,
+   "hn_comments": 31,
+   "published": "2026-12-30T19:16:35+00:00",
+   "score": 4.977,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Article says few outside AI bubble want labs' promised future",
+   "kicker": "",
+   "summary": "The text says few people outside the bubble want the world AI labs are promising, even if everything goes right, and expects 2027 to bring a massive backlash.",
+   "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "source_title": "Nobody asked for this AI future",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51123733",
+   "hn_points": 192,
+   "hn_comments": 209,
+   "published": "2026-12-30T20:14:05+00:00",
+   "score": 5.885,
+   "written_by": "openrouter/particle-ai/particle-1:free",
+   "section": "practice"
+  },
+  {
+   "headline": "AI Memorized the Internet. That's Not Intelligence.: Yann LeCun",
+   "kicker": "VIDEO",
+   "summary": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
+   "source_title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51123829",
+   "hn_points": 42,
+   "hn_comments": 29,
+   "published": "2026-12-30T20:20:51+00:00",
+   "score": 4.721,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+   "kicker": "",
+   "summary": "A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too.",
+   "url": "https://thenewstack.io/no-claude-license-mitnc/",
+   "source_title": "The 'No Claude' license hit 25,000 GitHub stars in 10 days, updated",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51122781",
+   "hn_points": 42,
+   "hn_comments": 7,
+   "published": "2026-12-30T19:10:42+00:00",
+   "score": 4.525,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "The Most Important Question of the Post-AI Era",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+   "source_title": "The Most Important Question of the Post-AI Era",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51126021",
+   "hn_points": 65,
+   "hn_comments": 67,
+   "published": "2026-12-30T23:16:43+00:00",
+   "score": 5.149,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic removes hidden Claude Desktop system scanner after backlash",
+   "kicker": "",
+   "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch.",
+   "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+   "source_title": "Anthropic removes hidden Claude Desktop system scanner after backlash",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51114779",
+   "hn_points": 34,
+   "hn_comments": 7,
+   "published": "2026-12-30T05:23:10+00:00",
+   "score": 4.112,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+   "source_title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51120164",
+   "hn_points": 65,
+   "hn_comments": 32,
+   "published": "2026-12-30T15:42:51+00:00",
+   "score": 4.598,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Anthropic is building a program to get right wing medias on board",
+   "kicker": "",
+   "summary": "",
+   "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+   "source_title": "Anthropic is building a program to get right wing medias on board",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51119693",
+   "hn_points": 58,
+   "hn_comments": 28,
+   "published": "2026-12-30T15:05:26+00:00",
+   "score": 4.5,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "How to get the AI pop-ups in your Google Docs to go away",
+   "kicker": "",
+   "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source_title": "How to get the AI pop-ups in your Google Docs to go away",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T15:27:00+00:00",
+   "score": 3.389,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "kicker": "",
+   "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "source_title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T14:28:47+00:00",
+   "score": 3.369,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Nvidia funded an explosion of AI companies: now it might leave them hanging",
+   "kicker": "",
+   "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "source_title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T13:00:00+00:00",
+   "score": 3.338,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "The year AI hacked it all",
+   "kicker": "",
+   "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+   "source_title": "The year AI hacked it all",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T12:00:00+00:00",
+   "score": 3.317,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "kicker": "",
+   "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+   "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "source_title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T11:00:48+00:00",
+   "score": 3.297,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "kicker": "",
+   "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+   "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "source_title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-31T11:00:00+00:00",
+   "score": 3.296,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "kicker": "",
+   "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+   "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "source_title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-31T10:30:00+00:00",
+   "score": 3.286,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+   "kicker": "",
+   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "source_title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-29T15:45:00+00:00",
+   "score": 2.895,
+   "written_by": "rules",
+   "section": "business"
+  },
+  {
+   "headline": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "kicker": "",
+   "summary": "If you think targeted advertising is bad, wait until you see what happens when you ask AI agents to fix your life.",
+   "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+   "source_title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+   "sources": [
+    "Wired"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T11:00:00+00:00",
+   "score": 2.796,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "kicker": "",
+   "summary": "A recommendation job benchmarks candidate serving configurations on a node it adds to your cluster, against your own traffic, and returns a ranked, deployment-ready Kubernetes manifest for each one.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+   "source_title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T23:30:18+00:00",
+   "score": 2.057,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Dropbox transforms product launch process with AWS Quick",
+   "kicker": "",
+   "summary": "Learn how Dropbox used AWS Quick to automate product launch readiness.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+   "source_title": "Dropbox transforms product launch process with AWS Quick",
+   "sources": [
+    "AWS Machine Learning"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-30T16:32:47+00:00",
+   "score": 1.912,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "kicker": "",
+   "summary": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems.",
+   "url": "https://arxiv.org/abs/2612.47202",
+   "source_title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-31T05:00:00+00:00",
+   "score": 1.771,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "kicker": "",
+   "summary": "How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning.",
+   "url": "https://arxiv.org/abs/2612.47203",
+   "source_title": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2026-12-31T05:00:00+00:00",
+   "score": 1.771,
+   "written_by": "rules",
+   "section": "research"
+  }
+ ],
+ "stats": {
+  "items": 300,
+  "clusters": 122,
+  "enriched": 32,
+  "ai_by_model": {
+   "openrouter/particle-ai/particle-1:free": 9
+  },
+  "rule_based": 22
+ }
+}

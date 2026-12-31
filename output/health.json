@@ -1,25 +1,25 @@
 {
- "date": "2026-12-30",
- "ran_at": "2026-12-30T10:55:07+00:00",
+ "date": "2026-12-31",
+ "ran_at": "2026-12-31T11:11:34+00:00",
  "published": true,
- "gate": "32 stories from 7 sources",
- "stories": 32,
- "enriched": 29,
+ "gate": "31 stories from 6 sources",
+ "stories": 31,
+ "enriched": 32,
  "ai": {
   "by_model": {
-   "openrouter/particle-ai/particle-1:free": 11
+   "openrouter/particle-ai/particle-1:free": 9
   },
-  "rules": 21,
+  "rules": 22,
   "calls": 11,
   "candidates": [
    "openrouter|particle-ai/particle-1:free",
-   "huggingface|deepseek-ai/DeepSeek-V3.2",
-   "openrouter|recursive/flint-v1.1:free",
-   "huggingface|Qwen/Qwen3-Next-80B-A3B-Instruct",
+   "huggingface|Qwen/Qwen3-VL-8B-Instruct",
    "openrouter|google/gemma-4-31b-it:free",
-   "huggingface|Qwen/Qwen3-VL-235B-A22B-Instruct",
-   "openrouter|google/gemma-4-26b-a4b-it:free",
-   "huggingface|Qwen/Qwen3-VL-30B-A3B-Instruct"
+   "huggingface|deepseek-ai/DeepSeek-V3",
+   "openrouter|nvidia/nemotron-3.5-lightning:free",
+   "huggingface|deepseek-ai/DeepSeek-V3-0324",
+   "openrouter|nvidia/nemotron-3.5-super-vl:free",
+   "huggingface|deepseek-ai/DeepSeek-V3.1"
   ]
  },
  "feeds": [
@@ -31,7 +31,7 @@
    "items": 60,
    "in_window": 0,
    "error": "",
-   "seconds": 0.7
+   "seconds": 0.9
   },
   {
    "source": "deepmind",
@@ -49,9 +49,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 3,
+   "in_window": 2,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "source": "google_research",
@@ -61,7 +61,7 @@
    "items": 60,
    "in_window": 0,
    "error": "",
-   "seconds": 1.2
+   "seconds": 1.1
   },
   {
    "source": "huggingface",
@@ -71,7 +71,7 @@
    "items": 60,
    "in_window": 0,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "microsoft_ai",
@@ -91,7 +91,7 @@
    "items": 20,
    "in_window": 0,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "source": "nvidia_developer",
@@ -101,7 +101,7 @@
    "items": 60,
    "in_window": 0,
    "error": "",
-   "seconds": 0.8
+   "seconds": 0.3
   },
   {
    "source": "aws_ai",
@@ -109,7 +109,7 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 5,
+   "in_window": 6,
    "error": "",
    "seconds": 1.0
   },
@@ -121,7 +121,7 @@
    "items": 10,
    "in_window": 0,
    "error": "",
-   "seconds": 1.2
+   "seconds": 1.3
   },
   {
    "source": "techcrunch_ai",
@@ -129,9 +129,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 8,
+   "in_window": 6,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "source": "verge_ai",
@@ -141,7 +141,7 @@
    "items": 10,
    "in_window": 9,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "source": "ars_ai",
@@ -149,9 +149,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 1,
+   "in_window": 0,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "source": "techreview_ai",
@@ -161,7 +161,7 @@
    "items": 10,
    "in_window": 0,
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "source": "wired_ai",
@@ -171,7 +171,7 @@
    "items": 10,
    "in_window": 3,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.4
   },
   {
    "source": "register_ai",
@@ -181,7 +181,7 @@
    "items": 50,
    "in_window": 0,
    "error": "",
-   "seconds": 0.7
+   "seconds": 1.0
   },
   {
    "source": "simonwillison",
@@ -189,9 +189,9 @@
    "status": "ok",
    "http": 200,
    "items": 30,
-   "in_window": 3,
+   "in_window": 4,
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "source": "arxiv_ai",
@@ -201,18 +201,18 @@
    "items": 60,
    "in_window": 60,
    "error": "",
-   "seconds": 0.7
+   "seconds": 1.0
   },
   {
    "source": "hackernews",
    "url": "hn.algolia.com",
    "status": "ok",
    "http": 200,
-   "items": 223,
-   "in_window": 223,
+   "items": 210,
+   "in_window": 210,
    "error": "",
-   "seconds": 1.1
+   "seconds": 1.6
   }
  ],
- "seconds": 104.4
+ "seconds": 68.9
 }
