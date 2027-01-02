@@ -1,0 +1,459 @@
+{
+ "format": 2,
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T10:31:13+00:00",
+ "brief": "26 stories from 6 sources.",
+ "stories": [
+  {
+   "headline": "2026 in LLMs: The year of tools in a loop",
+   "kicker": "",
+   "summary": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now.",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "source_title": "2026 in LLMs: The year of tools in a loop",
+   "sources": [
+    "Simon Willison",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51154827",
+   "hn_points": 270,
+   "hn_comments": 130,
+   "published": "2027-01-01T23:58:18+00:00",
+   "score": 8.422,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "kicker": "",
+   "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "source_title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "sources": [
+    "The Verge",
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51149095",
+   "hn_points": 68,
+   "hn_comments": 13,
+   "published": "2027-01-01T16:56:47+00:00",
+   "score": 7.852,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Newer Claude seems more willing to implement user tracking",
+   "kicker": "",
+   "summary": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation.",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "source_title": "Newer Claude seems more willing to implement user tracking",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51148557",
+   "hn_points": 310,
+   "hn_comments": 111,
+   "published": "2027-01-01T16:38:30+00:00",
+   "score": 6.032,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "kicker": "",
+   "summary": "SpaceXSI builds Grok, an AI chatbot with voice chat, image and video generation, real-time search, and advanced reasoning. Try Grok at grok.com.",
+   "url": "https://spacexsi.com/legal/terms-of-service",
+   "source_title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51152617",
+   "hn_points": 145,
+   "hn_comments": 23,
+   "published": "2027-01-01T21:44:14+00:00",
+   "score": 5.478,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "The frustrations of Show HN in the AI age",
+   "kicker": "",
+   "summary": "",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "source_title": "The frustrations of Show HN in the AI age",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51147905",
+   "hn_points": 391,
+   "hn_comments": 232,
+   "published": "2027-01-01T15:42:20+00:00",
+   "score": 6.249,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "kicker": "",
+   "summary": "",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "source_title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51147543",
+   "hn_points": 455,
+   "hn_comments": 401,
+   "published": "2027-01-01T15:04:49+00:00",
+   "score": 6.099,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "SpaceX takes ownership of all inputs to Grok",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/Senerman/status/2138786177440219534",
+   "source_title": "SpaceX takes ownership of all inputs to Grok",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51149357",
+   "hn_points": 310,
+   "hn_comments": 97,
+   "published": "2027-01-01T17:37:41+00:00",
+   "score": 6.035,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Gemini 4 Neon is in a sustained nerf",
+   "kicker": "",
+   "summary": "Community-based live AI nerf tracker monitoring whether Claude, ChatGPT, or Gemini is nerfed right now via real-time crowd consensus, false refusals, usage limit drain, dumbed down outputs, and official provider status.",
+   "url": "https://www.nerfcheck.com",
+   "source_title": "Gemini 4 Neon is in a sustained nerf",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51155017",
+   "hn_points": 48,
+   "hn_comments": 18,
+   "published": "2027-01-02T01:39:18+00:00",
+   "score": 4.865,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Detecting speech without AI in just 18 KiB of C",
+   "kicker": "",
+   "summary": "",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "source_title": "Detecting speech without AI in just 18 KiB of C",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51152038",
+   "hn_points": 238,
+   "hn_comments": 42,
+   "published": "2027-01-01T20:54:03+00:00",
+   "score": 5.836,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+   "kicker": "",
+   "summary": "TL;DR The latest versions of Grok/Cursor's CLIs and IDEs forward local inference prompts and Cursor additionally forwards images to their own servers to generate chat titles. By default, they're allowed to train on this data. There is no way to opt out of sending this data in Cursor.",
+   "url": "https://awfulaitools.com/blog2",
+   "source_title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51148096",
+   "hn_points": 48,
+   "hn_comments": 4,
+   "published": "2027-01-01T15:59:54+00:00",
+   "score": 4.49,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+   "kicker": "",
+   "summary": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud.",
+   "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+   "source_title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51143717",
+   "hn_points": 44,
+   "hn_comments": 7,
+   "published": "2027-01-01T06:52:09+00:00",
+   "score": 4.309,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Crusader Kings III and AI Use",
+   "kicker": "",
+   "summary": "",
+   "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "source_title": "Crusader Kings III and AI Use",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51148392",
+   "hn_points": 112,
+   "hn_comments": 154,
+   "published": "2027-01-01T16:24:32+00:00",
+   "score": 5.154,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Grok 5 Scores 60 on Artificial Analysis",
+   "kicker": "",
+   "summary": "Grok 5 by SpaceX scores up to 60 on the Intelligence Index. See how it compares with other AI models.",
+   "url": "https://artificialanalysis.ai/models/grok-5",
+   "source_title": "Grok 5 Scores 60 on Artificial Analysis",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51139338",
+   "hn_points": 38,
+   "hn_comments": 8,
+   "published": "2026-12-31T21:58:27+00:00",
+   "score": 4.053,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+   "kicker": "",
+   "summary": "A GeForce GTX 1650 owner has used the free nv-uefi-unlocker tool to enable 2,304 CUDA cores and dormant Tensor Cores on their card's salvaged Nvidia TU106 GPU, matching the core count of the RTX 2070 using the same chip.",
+   "url": "https://www.tomshardware.com/pc-components/gpus/gtx-1650-owner-unlocks-full-rtx-2070-core-count-from-salvaged-tu106-silicon-on-budget-card-software-tool-takes-card-from-896-to-2-304-cuda-cores-and-wakes-up-dormant-tensor-cores",
+   "source_title": "Budget GTX 1650 unlocked to full RTX 2070 core count via USB tool",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51137943",
+   "hn_points": 39,
+   "hn_comments": 3,
+   "published": "2026-12-31T19:51:13+00:00",
+   "score": 3.918,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "kicker": "",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "source_title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2027-01-01T21:08:31+00:00",
+   "score": 3.521,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Creating lean proofs for more minor theories with public agents",
+   "kicker": "Show HN",
+   "summary": "The recent big proofs coming in contain fundamental new tools that can solve many 1000's of problems out there. Anthropics langlands drop yesterday unblocks many 1000's of theories after a quick audit of what it contains and what's still out there.",
+   "url": "https://github.com/rubberduckmaths/octonary-cubic",
+   "source_title": "Show HN: Creating lean proofs for more minor theories with public agents",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51141439",
+   "hn_points": 18,
+   "hn_comments": 1,
+   "published": "2027-01-01T01:32:26+00:00",
+   "score": 3.494,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "How to regain control of your feed if you’re sticking with social media",
+   "kicker": "",
+   "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "source_title": "How to regain control of your feed if you’re sticking with social media",
+   "sources": [
+    "TechCrunch"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2027-01-01T18:00:00+00:00",
+   "score": 3.456,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+   "kicker": "",
+   "summary": "As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack.",
+   "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+   "source_title": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51131300",
+   "hn_points": 23,
+   "hn_comments": 3,
+   "published": "2026-12-31T11:13:53+00:00",
+   "score": 3.428,
+   "written_by": "rules",
+   "section": "infra"
+  },
+  {
+   "headline": "Meet the new tech laws of 2027",
+   "kicker": "",
+   "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+   "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "source_title": "Meet the new tech laws of 2027",
+   "sources": [
+    "The Verge"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2027-01-01T13:00:00+00:00",
+   "score": 3.352,
+   "written_by": "rules",
+   "section": "policy"
+  },
+  {
+   "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "kicker": "",
+   "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "source_title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "sources": [
+    "Ars Technica"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2027-01-01T12:00:59+00:00",
+   "score": 3.331,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Porkbun's AI-generated blog post shilling for.web",
+   "kicker": "",
+   "summary": "",
+   "url": "https://porkbun.com/tld/web",
+   "source_title": "Porkbun's AI-generated blog post shilling for .web",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51153249",
+   "hn_points": 23,
+   "hn_comments": 8,
+   "published": "2027-01-01T22:43:18+00:00",
+   "score": 4.273,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Grok 5 has more horrendous terms than Anthropic",
+   "kicker": "",
+   "summary": "",
+   "url": "https://twitter.com/digitalnoah/status/2139037363905220667",
+   "source_title": "Grok 5 has more horrendous terms than Anthropic",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51152869",
+   "hn_points": 27,
+   "hn_comments": 3,
+   "published": "2027-01-01T22:10:32+00:00",
+   "score": 4.25,
+   "written_by": "rules",
+   "section": "releases"
+  },
+  {
+   "headline": "Claude Shannon: Scientific Aspects of Juggling (1993)",
+   "kicker": "PDF",
+   "summary": "",
+   "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+   "source_title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51139410",
+   "hn_points": 73,
+   "hn_comments": 12,
+   "published": "2026-12-31T22:05:00+00:00",
+   "score": 4.192,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Agents Don't Hallucinate",
+   "kicker": "",
+   "summary": "",
+   "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+   "source_title": "Agents Don't Hallucinate",
+   "sources": [
+    "Hacker News"
+   ],
+   "hn_url": "https://news.ycombinator.com/item?id=51146685",
+   "hn_points": 18,
+   "hn_comments": 4,
+   "published": "2027-01-01T13:40:26+00:00",
+   "score": 3.866,
+   "written_by": "rules",
+   "section": "practice"
+  },
+  {
+   "headline": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "kicker": "",
+   "summary": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value.",
+   "url": "https://arxiv.org/abs/2612.49257",
+   "source_title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2027-01-02T05:00:00+00:00",
+   "score": 1.785,
+   "written_by": "rules",
+   "section": "research"
+  },
+  {
+   "headline": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "kicker": "",
+   "summary": "Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion.",
+   "url": "https://arxiv.org/abs/2612.49295",
+   "source_title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "sources": [
+    "arXiv cs.AI"
+   ],
+   "hn_url": "",
+   "hn_points": 0,
+   "hn_comments": 0,
+   "published": "2027-01-02T05:00:00+00:00",
+   "score": 1.785,
+   "written_by": "rules",
+   "section": "research"
+  }
+ ],
+ "stats": {
+  "items": 261,
+  "clusters": 88,
+  "enriched": 21,
+  "ai_by_model": {},
+  "rule_based": 26
+ }
+}

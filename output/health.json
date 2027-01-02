@@ -1,23 +1,19 @@
 {
- "date": "2027-01-01",
- "ran_at": "2027-01-01T11:16:56+00:00",
+ "date": "2027-01-02",
+ "ran_at": "2027-01-02T10:31:13+00:00",
  "published": true,
- "gate": "26 stories from 7 sources",
+ "gate": "26 stories from 6 sources",
  "stories": 26,
- "enriched": 33,
+ "enriched": 21,
  "ai": {
   "by_model": {},
   "rules": 26,
-  "calls": 8,
+  "calls": 4,
   "candidates": [
    "openrouter|particle-ai/particle-1:free",
-   "huggingface|deepseek-ai/DeepSeek-V3.2",
-   "openrouter|openrouter/free",
-   "huggingface|meta-llama/Llama-3.3-70B-Instruct",
-   "openrouter|prime-intellect/intellect-4:free",
-   "huggingface|Qwen/Qwen3-235B-A22B-Instruct-2507",
-   "openrouter|google/gemma-4-31b-it:free",
-   "huggingface|Qwen/Qwen3-Next-80B-A3B-Instruct"
+   "openrouter|recursive/flint-v1.1:free",
+   "openrouter|google/gemma-4-26b-a4b-it:free",
+   "openrouter|google/gemma-4-31b-it:free"
   ]
  },
  "feeds": [
@@ -39,7 +35,7 @@
    "items": 60,
    "in_window": 0,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.9
   },
   {
    "source": "google_ai",
@@ -59,7 +55,7 @@
    "items": 60,
    "in_window": 0,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "source": "huggingface",
@@ -79,7 +75,7 @@
    "items": 10,
    "in_window": 0,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "source": "nvidia_press",
@@ -89,7 +85,7 @@
    "items": 20,
    "in_window": 0,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "source": "nvidia_developer",
@@ -99,7 +95,7 @@
    "items": 60,
    "in_window": 0,
    "error": "",
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "source": "aws_ai",
@@ -107,9 +103,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 5,
+   "in_window": 1,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "source": "bair",
@@ -129,7 +125,7 @@
    "items": 20,
    "in_window": 3,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "source": "verge_ai",
@@ -139,7 +135,7 @@
    "items": 10,
    "in_window": 4,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "source": "ars_ai",
@@ -147,9 +143,9 @@
    "status": "ok",
    "http": 200,
    "items": 20,
-   "in_window": 0,
+   "in_window": 1,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.3
   },
   {
    "source": "techreview_ai",
@@ -159,7 +155,7 @@
    "items": 10,
    "in_window": 0,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "source": "wired_ai",
@@ -167,7 +163,7 @@
    "status": "ok",
    "http": 200,
    "items": 10,
-   "in_window": 2,
+   "in_window": 1,
    "error": "",
    "seconds": 0.2
   },
@@ -179,7 +175,7 @@
    "items": 50,
    "in_window": 1,
    "error": "",
-   "seconds": 0.8
+   "seconds": 0.7
   },
   {
    "source": "simonwillison",
@@ -187,9 +183,9 @@
    "status": "ok",
    "http": 200,
    "items": 30,
-   "in_window": 4,
+   "in_window": 5,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "source": "arxiv_ai",
@@ -206,11 +202,11 @@
    "url": "hn.algolia.com",
    "status": "ok",
    "http": 200,
-   "items": 206,
-   "in_window": 206,
+   "items": 185,
+   "in_window": 185,
    "error": "",
-   "seconds": 0.9
+   "seconds": 4.1
   }
  ],
- "seconds": 20.1
+ "seconds": 21.9
 }
